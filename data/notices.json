@@ -110805,6 +110805,47 @@
     "Lot n°4 - arrondissement de Quimper"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-115013",
+   "source": "BOAMP",
+   "source_id": "26-115013",
+   "title": "Développement et pérennisation de la gestion de proximité des biodéchets sur le territoire de Grand Châtellerault, hors communes gérées par le SIMER",
+   "buyer": "Communauté d'Agglomération de Grand Châtellerault (86)",
+   "published": "2026-11-28",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115013",
+   "procedure_id": "eed69d8d-3b59-4265-9512-10ffe36ea2aa",
+   "description": "Développement et pérennisation de la gestion de proximité des biodéchets sur le territoire de Grand Châtellerault, hors communes gérées par le SIMER (mise en place d'animations, formations autour des biodéchets)",
+   "departments": [
+    "86"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "77120000",
+    "80540000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Sensibilisation des usagers au compostage de proximité et formation des référents de site et des guides composteurs",
+    "Mise en place, entretien de composteurs et accompagnement au compostage de proximité"
+   ],
+   "updated": ""
   }
  ]
 }

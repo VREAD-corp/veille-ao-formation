@@ -138378,6 +138378,381 @@
     "securite"
    ],
    "descriptors": []
+  },
+  {
+   "id": "boamp:26-114921",
+   "source": "BOAMP",
+   "source_id": "26-114921",
+   "title": "Prestations de nettoyage des locaux du parking Diamant",
+   "buyer": "Ville d'Ajaccio",
+   "published": "2026-11-28",
+   "deadline": "2027-01-05T11:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114921",
+   "procedure_id": "440998b9-e2e0-4d72-ace6-5627a42ab0d8",
+   "description": "La date de commencement indiquée ci-dessus est prévisionnelle. L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires",
+   "departments": [],
+   "regions": [],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-114957",
+   "source": "BOAMP",
+   "source_id": "26-114957",
+   "title": "PRESTATIONS DE NETTOYAGE DES LOCAUX ET DE LA VITRERIE SUR LES SITES DE LA VILLE DE CHAMBRAY LES TOURS",
+   "buyer": "MAIRIE DE CHAMBRAY LES TOURS",
+   "published": "2026-11-28",
+   "deadline": "2027-01-05T10:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114957",
+   "procedure_id": "be98ac6a-023f-4acc-b7f9-79fccb5c046c",
+   "description": "",
+   "departments": [
+    "37"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "90910000",
+    "90911300",
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "LOT 1 : Entretien des locaux dans les établissements scolaires, centre de Loisirs, Pôle Culturel, Yves RENAULT, Piscine Municipale et Gymnase DANGUILLAUME",
+    "LOT 2 : Entretien des locaux dans les bâtiments administratifs, culturels et sportifs",
+    "LOT 3 : Entretien de la vitrerie dans les établissements scolaires, administratifs, culturels et sportifs"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "363"
+   ]
+  },
+  {
+   "id": "boamp:26-114994",
+   "source": "BOAMP",
+   "source_id": "26-114994",
+   "title": "Prestations de surveillance et de sécurité pour la piscine municipale durant la période estivale et pour divers besoins ponctuels (liés à l'événementiel, à la levée de doutes, aux rondes de sécurité e",
+   "buyer": "Commune d'Eybens",
+   "published": "2026-11-28",
+   "deadline": "2027-01-07T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114994",
+   "procedure_id": "124395d3-4410-4e42-9790-4e437732d9b6",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants indiqués constituent le seuil maximum du marché et comprennent la totalité des périodes de reconduction (durée totale du marché de 4 ans : période initiale de un an reconductible trois fois pour la même périodicité). La date du 27/04/2027…",
+   "departments": [
+    "38"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "79710000",
+    "71700000",
+    "79714000",
+    "79713000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 308000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de surveillance et de sécurité pour la piscine municipale durant la période estivale",
+    "Prestations de surveillance et de sécurité pour des besoins ponctuels",
+    "Levée de doutes, rondes de sécurité et gardiennage"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138",
+    "331"
+   ]
+  },
+  {
+   "id": "boamp:26-115021",
+   "source": "BOAMP",
+   "source_id": "26-115021",
+   "title": "ENTRETIEN DU PATRIMOINE ARBORE DE LA VILLE DE CLICHY-LA-GARENNE ET DU DOMAINE DE MESSELAN",
+   "buyer": "Mairie de Clichy-la-Garenne",
+   "published": "2026-11-28",
+   "deadline": "2027-01-07T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115021",
+   "procedure_id": "a3acb7c0-ea5f-4a42-94b6-5070bb8a56cc",
+   "description": "",
+   "departments": [
+    "92",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77340000",
+    "77341000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 3200000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-115032",
+   "source": "BOAMP",
+   "source_id": "26-115032",
+   "title": "PRESTATIONS DE SERVICE POUR L'EXPLOITATION DE LA PROPRETE ET L'HYGIENE DE LA MEDIATHEQUE ET DES ARCHIVES MUNICIPALES DE MELUN",
+   "buyer": "Ville de MELUN",
+   "published": "2026-11-28",
+   "deadline": "2026-12-14T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115032",
+   "procedure_id": "652b0213-2037-4af0-9ee3-5e04c58ff75f",
+   "description": "Le présent marché consiste à effectuer toutes les prestations de propreté, d'hygiène et d'entretien dans les conditions économiques, techniques et sociales les plus favorables pour apporter une qualité de service visant dans le temps le maintien de l'état et des performances des équipements et installations proches de celles d'origine et définis dans le présent marché.",
+   "departments": [
+    "77"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-105290"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-115036",
+   "source": "BOAMP",
+   "source_id": "26-115036",
+   "title": "Interventions d'entretien des arbres et boisements implantés sur les terrains gérés par le Département des Bouches-du-Rhône - Relance Lot 1 Secteur Arles Est",
+   "buyer": "Conseil Départemental des Bouches du Rhône",
+   "published": "2026-11-28",
+   "deadline": "2027-01-15T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115036",
+   "procedure_id": "0d76cbd6-f495-4849-8117-6df656fdc9b0",
+   "description": "Interventions d'entretien des arbres et boisements implantés sur les terrains gérés par le Département des Bouches du Rhône - Secteur Arles Est",
+   "departments": [
+    "13"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77211400",
+    "77211500"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 652586.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116",
+    "350"
+   ]
+  },
+  {
+   "id": "boamp:26-115046",
+   "source": "BOAMP",
+   "source_id": "26-115046",
+   "title": "Prestations de nettoyage des locaux - lot n°3 \"Nettoyage des locaux de petite enfance\"",
+   "buyer": "Commune de Montfermeil",
+   "published": "2026-11-28",
+   "deadline": "2026-12-31T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115046",
+   "procedure_id": "80516b83-a18e-444f-9595-65fe43784796",
+   "description": "Le présent marché a pour objet le nettoyage de locaux de petite enfance. Une visite obligatoire des sites est organisé le 8 décembre 2026 (voir paragraphe 2.1.2 - informations complémentaires du présent avis et le règlement de la consultation).",
+   "departments": [
+    "93"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-115060",
+   "source": "BOAMP",
+   "source_id": "26-115060",
+   "title": "Accords-cadres pour les prestations agricoles sur les espaces naturels du Département",
+   "buyer": "Conseil départemental Loire Atlantique",
+   "published": "2026-11-28",
+   "deadline": "2027-01-08T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115060",
+   "procedure_id": "756a13ba-773c-4b7b-ae17-810323c211f6",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires",
+   "departments": [
+    "44"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "77314000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1220000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de fauche et broyage sur les espaces naturels de la délégation Châteaubriant",
+    "Prestations de fauche et broyage sur les espaces naturels de la délégation Ancenis",
+    "Prestations de fauche et broyage sur les espaces naturels de la délégation Vignoble",
+    "Prestations de fauche sur les espaces naturels de la délégation Pays de Retz",
+    "Prestations de broyage sur les espaces naturels de la délégation Pays de Retz et l'estuaire de la Loire",
+    "Prestations de fauche et broyage sur les espaces naturels de la délégation Nantes",
+    "Prestations de fauche et broyage sur les espaces naturels de la délégation Saint-Nazaire",
+    "Prestation de fauche et broyage sur les espaces naturels à faible portance"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "274",
+    "116"
+   ]
   }
  ]
 }
