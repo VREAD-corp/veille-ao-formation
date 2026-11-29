@@ -138753,6 +138753,303 @@
     "274",
     "116"
    ]
+  },
+  {
+   "id": "boamp:26-115158",
+   "source": "BOAMP",
+   "source_id": "26-115158",
+   "title": "Entretien des équipements sportifs de la commune de Meximieux",
+   "buyer": "Mairie de MEXIMIEUX",
+   "published": "2026-11-29",
+   "deadline": "2027-01-11T09:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115158",
+   "procedure_id": "2d68e59b-872e-4d79-8140-90517dd38128",
+   "description": "La présente consultation concerne : Entretien des équipements sportifs de la commune de Meximieux (prestation de ménage) Le détail des prestations demandé est défini dans le CCTP. Lieux d’intervention : - Maison des arts martiaux - Halle des sports - Vestiaires du stade de la Prairie - Gymnase Berthier - Complexe sportif de la Trefilerie",
+   "departments": [
+    "01"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90900000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-115160",
+   "source": "BOAMP",
+   "source_id": "26-115160",
+   "title": "PRESTATIONS D’ENTRETIEN DES ESPACES VERTS SUR LA VILLE DE LORMONT",
+   "buyer": "Mairie de LORMONT",
+   "published": "2026-11-29",
+   "deadline": "2026-12-28T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115160",
+   "procedure_id": "5b942ff8-abc1-42e1-979c-e38135115dba",
+   "description": "PRESTATIONS D’ENTRETIEN DES ESPACES VERTS SUR LA VILLE DE LORMONT MARCHÉ RÉSERVÉ AUX STRUCTURES D’INSERTION PAR L’ACTIVITÉ ÉCONOMIQUE (SIAE) et AUX ENTREPRISES ADAPTÉES ET AUX ÉTABLISSEMENTS ET SERVICES D’AIDE PAR LE TRAVAIL (EA et ESAT)",
+   "departments": [
+    "33"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "secteur Ouest, Vieux Bourg",
+    "Grands espaces",
+    "Espaces urbains",
+    "ECOLES"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-115245",
+   "source": "BOAMP",
+   "source_id": "26-115245",
+   "title": "Entretien des espaces verts des sites d'eau potable sur le territoire de Thonon Agglomération",
+   "buyer": "THONON AGGLOMERATION",
+   "published": "2026-11-29",
+   "deadline": "2027-01-07T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115245",
+   "procedure_id": "fa01a3f0-c60a-4383-ba44-011440955e31",
+   "description": "La présente consultation a pour objet la réalisation de prestations d'entretien des espaces verts des sites d'eau potable sur le territoire de Thonon Agglomération. Les travaux concernent l'entretien des pelouses, abords, haies, arbustes et arbres d'ornements, ainsi que les clôtures, sur 88 sites répartis sur le territoire de Thonon Agglomération",
+   "departments": [
+    "74"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77310000",
+    "77312000",
+    "77314000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 320000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-115261",
+   "source": "BOAMP",
+   "source_id": "26-115261",
+   "title": "La consultation concerne les prestations de sécurité incendie (SSIAP), de surveillance, de sûreté et de contrôle des accès de l’ENSA Paris-Est.",
+   "buyer": "ENSA PARIS EST",
+   "published": "2026-11-29",
+   "deadline": "2027-01-11T15:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115261",
+   "procedure_id": "cd1d10ce-0dcf-461c-8acd-fc506956be75",
+   "description": "",
+   "departments": [
+    "75",
+    "77",
+    "78",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79710000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 500000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138",
+    "331",
+    "332"
+   ]
+  },
+  {
+   "id": "boamp:26-115387",
+   "source": "BOAMP",
+   "source_id": "26-115387",
+   "title": "NETTOYAGE DES LOCAUX ET SURFACES VITREES DES BATIMENTS COMMUNAUX DE LA COMMUNE LE MEE-SUR-SEINE",
+   "buyer": "HOTEL DE VILLE",
+   "published": "2026-11-29",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115387",
+   "procedure_id": "730f91b8-6f63-4025-8a87-ab52ca5b4cd4",
+   "description": "Prestations de nettoyage des locaux et surfaces vitrées des bâtiments communaux de la Ville de Le Mée-sur-Seine",
+   "departments": [
+    "77"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90900000",
+    "90911300",
+    "39800000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Nettoyage des locaux",
+    "Nettoyage des vitres"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-115392",
+   "source": "BOAMP",
+   "source_id": "26-115392",
+   "title": "Exécution de prestations de propreté, d’entretien, de collecte, de traitement, de caractérisation de déchets, de sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille",
+   "buyer": "Ville de Marseille",
+   "published": "2026-11-29",
+   "deadline": "2026-12-07T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115392",
+   "procedure_id": "d2190e69-63a1-44b3-9fb8-c8aba27236e5",
+   "description": "Exécution de prestations de propreté, d’entretien, de collecte, de traitement, de caractérisation de déchets, de sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille, sans préjudice des compétences de la Métropole, et exceptionnellement, dans le cadre des pouvoirs de salubrité publique du Maire (5 lots)",
+   "departments": [
+    "13"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "90500000",
+    "90900000",
+    "90510000",
+    "90910000",
+    "80000000",
+    "79341400",
+    "90513000",
+    "90511000",
+    "90713000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-105184"
+   ],
+   "summary": "",
+   "lots": [
+    "Prestations de nettoiement des sites municipaux (hors domaine public maritime concédé)",
+    "Prestations de nettoiement des plages de la commune de Marseille",
+    "Prestations de collecte des déchets tout flux des sites de la Ville de Marseille",
+    "Traitement et valorisation des déchets des sites de la Ville de Marseille",
+    "Sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "404"
+   ]
   }
  ]
 }

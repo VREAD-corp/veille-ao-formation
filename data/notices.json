@@ -110846,6 +110846,139 @@
     "Mise en place, entretien de composteurs et accompagnement au compostage de proximité"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-115283",
+   "source": "BOAMP",
+   "source_id": "26-115283",
+   "title": "Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
+   "buyer": "Ministère de l'Europe et des Affaires étrangères",
+   "published": "2026-11-29",
+   "deadline": "2026-11-30T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115283",
+   "procedure_id": "d70dead3-b447-4453-9099-5585a33e3597",
+   "description": "Accord-cadre portant sur la Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-106758"
+   ],
+   "summary": "",
+   "lots": [
+    "Préparation à distance aux épreuves écrites",
+    "Préparation à distance aux épreuves orales"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-115359",
+   "source": "BOAMP",
+   "source_id": "26-115359",
+   "title": "Formations professionnelles aux métiers de la sécurité privée",
+   "buyer": "Tisséo Voyageurs",
+   "published": "2026-11-29",
+   "deadline": "2026-12-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115359",
+   "procedure_id": "9cb4979f-94f6-4a48-81c5-1b67d4db02ad",
+   "description": "Cette consultation a pour objet des formations professionnelles aux métiers de la sécurité privée. Dans le cadre de la création d'un Service Interne de Sécurité (SIS), TISSEO souhaite former ses agents aux métiers de la sécurité privé (agents armés de catégorie D ou non armés). Il s'agit d'un accord-cadre mono-attributaire à bons de commande avec un seuil maximum de commande en application des articles L2125-1 1°…",
+   "departments": [
+    "31"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "80511000",
+    "80330000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 750000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-115392",
+   "source": "BOAMP",
+   "source_id": "26-115392",
+   "title": "Exécution de prestations de propreté, d’entretien, de collecte, de traitement, de caractérisation de déchets, de sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille",
+   "buyer": "Ville de Marseille",
+   "published": "2026-11-29",
+   "deadline": "2026-12-07T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115392",
+   "procedure_id": "d2190e69-63a1-44b3-9fb8-c8aba27236e5",
+   "description": "Exécution de prestations de propreté, d’entretien, de collecte, de traitement, de caractérisation de déchets, de sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille, sans préjudice des compétences de la Métropole, et exceptionnellement, dans le cadre des pouvoirs de salubrité publique du Maire (5 lots)",
+   "departments": [
+    "13"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "90500000",
+    "90900000",
+    "90510000",
+    "90910000",
+    "80000000",
+    "79341400",
+    "90513000",
+    "90511000",
+    "90713000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-105184"
+   ],
+   "summary": "",
+   "lots": [
+    "Prestations de nettoiement des sites municipaux (hors domaine public maritime concédé)",
+    "Prestations de nettoiement des plages de la commune de Marseille",
+    "Prestations de collecte des déchets tout flux des sites de la Ville de Marseille",
+    "Traitement et valorisation des déchets des sites de la Ville de Marseille",
+    "Sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille"
+   ],
+   "updated": ""
   }
  ]
 }
