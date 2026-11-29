@@ -110979,6 +110979,295 @@
     "Sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-115402",
+   "source": "BOAMP",
+   "source_id": "26-115402",
+   "title": "MARCHE DE FORMATION AU MANAGEMENT",
+   "buyer": "Hauts-de-Seine Habitat - OPH",
+   "published": "2026-11-29",
+   "deadline": "2026-12-16T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115402",
+   "procedure_id": "7032c02a-c993-4fc1-944c-28b7209b6234",
+   "description": "Le présent marché de services a pour objet le déploiement d'un parcours de formation global à destination de tous ses managers pour s'approprier et incarner cette nouvelle charte au quotidien mais également pour homogénéiser les pratiques au sein de l'office, créer des synergies, créer une communauté de partage de bonnes pratiques d'expériences, et diffuser une culture managériale commune. Cette formation sera…",
+   "departments": [
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-105695"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-115523",
+   "source": "BOAMP",
+   "source_id": "26-115523",
+   "title": "Accord-cadre de services de supervision individuelle et collective pour l'accompagnement à la transformation des organisations",
+   "buyer": "Département de la Seine-Maritime",
+   "published": "2026-11-29",
+   "deadline": "2027-01-04T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115523",
+   "procedure_id": "c694c798-3ed9-47a6-abcd-541e27fbaa21",
+   "description": "La supervision est un dispositif d'accompagnement professionnel individuel ou collectif animé par un intervenant extérieur à la collectivité, permettant aux agents de prendre du recul sur leur pratique, d'analyser les situations rencontrées dans l'exercice de leurs missions et de développer leurs ressources professionnelles. Elle constitue un espace de réflexion, d'élaboration et de soutien ayant pour finalité de…",
+   "departments": [
+    "76"
+   ],
+   "regions": [
+    "Normandie"
+   ],
+   "cpv": [
+    "80530000",
+    "79998000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Travailleurs sociaux",
+    "Professionnels de santé (sage-femme, IDE…)",
+    "Psychologues",
+    "Personnels administratifs (ainsi que les encadrants)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-115545",
+   "source": "BOAMP",
+   "source_id": "26-115545",
+   "title": "Acquisition d’une solution de formation digitale en libre accès",
+   "buyer": "ASNR FONTENAY",
+   "published": "2026-11-29",
+   "deadline": "2026-12-08T14:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115545",
+   "procedure_id": "df8f310f-b0b0-4ef2-96c9-4f34d481a6fb",
+   "description": "Le présent marché a pour objet l’acquisition d’une solution de formation digitale en libre accès.",
+   "departments": [
+    "92"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80420000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-104701"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:828915-2026",
+   "source": "TED",
+   "source_id": "828915-2026",
+   "title": "Accord-cadre portant sur la Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
+   "buyer": "Ministère de l'Europe et des Affaires étrangères",
+   "published": "2026-11-30",
+   "deadline": "2026-11-30T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/828915-2026",
+   "procedure_id": "d70dead3-b447-4453-9099-5585a33e3597",
+   "description": "Accord-cadre portant sur la Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Préparation à distance aux épreuves écrites",
+    "Préparation à distance aux épreuves orales"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:830189-2026",
+   "source": "TED",
+   "source_id": "830189-2026",
+   "title": "Exécution de prestations de propreté, d’entretien, de collecte, de traitement, de caractérisation de déchets, de sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille (5 lots)",
+   "buyer": "Ville de Marseille",
+   "published": "2026-11-30",
+   "deadline": "2026-12-07T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/830189-2026",
+   "procedure_id": "d2190e69-63a1-44b3-9fb8-c8aba27236e5",
+   "description": "Exécution de prestations de propreté, d’entretien, de collecte, de traitement, de caractérisation de déchets, de sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille, sans préjudice des compétences de la Métropole, et exceptionnellement, dans le cadre des pouvoirs de salubrité publique du Maire (5 lots)",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "90500000",
+    "90900000",
+    "90510000",
+    "90910000",
+    "80000000",
+    "79341400",
+    "90513000",
+    "90511000",
+    "90713000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de nettoiement des sites municipaux (hors domaine public maritime concédé)",
+    "Prestations de nettoiement des plages de la commune de Marseille",
+    "Prestations de collecte des déchets tout flux des sites de la Ville de Marseille",
+    "Traitement et valorisation des déchets des sites de la Ville de Marseille",
+    "Sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:830682-2026",
+   "source": "TED",
+   "source_id": "830682-2026",
+   "title": "Développement et pérennisation de la gestion de proximité des biodéchets sur le territoire de Grand Châtellerault, hors communes gérées par le SIMER",
+   "buyer": "Communauté d'Agglomération de Grand Châtellerault (86)",
+   "published": "2026-11-30",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/830682-2026",
+   "procedure_id": "eed69d8d-3b59-4265-9512-10ffe36ea2aa",
+   "description": "Développement et pérennisation de la gestion de proximité des biodéchets sur le territoire de Grand Châtellerault, hors communes gérées par le SIMER (mise en place d'animations, formations autour des biodéchets)",
+   "departments": [],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "77120000",
+    "80540000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Sensibilisation des usagers au compostage de proximité et formation des référents de site et des guides composteurs",
+    "Mise en place, entretien de composteurs et accompagnement au compostage de proximité"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:830994-2026",
+   "source": "TED",
+   "source_id": "830994-2026",
+   "title": "Formations professionnelles aux métiers de la sécurité privée",
+   "buyer": "Tisséo Voyageurs",
+   "published": "2026-11-30",
+   "deadline": "2026-12-22T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/830994-2026",
+   "procedure_id": "9cb4979f-94f6-4a48-81c5-1b67d4db02ad",
+   "description": "Cette consultation a pour objet des formations professionnelles aux métiers de la sécurité privée. Dans le cadre de la création d'un Service Interne de Sécurité (SIS), TISSEO souhaite former ses agents aux métiers de la sécurité privé (agents armés de catégorie D ou non armés). Il s'agit d'un accord-cadre mono-attributaire à bons de commande avec un seuil maximum de commande en application des articles L2125-1 1°…",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "80511000",
+    "80330000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 750000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
   }
  ]
 }

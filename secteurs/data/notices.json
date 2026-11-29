@@ -139050,6 +139050,832 @@
    "descriptors": [
     "404"
    ]
+  },
+  {
+   "id": "boamp:26-115406",
+   "source": "BOAMP",
+   "source_id": "26-115406",
+   "title": "NETTOYAGE DES LOCAUX DES CENTRES HOSPITALIERS DE CARCASSONNE, DE LIMOUX, ET DE LEURS SITES EXTERNES",
+   "buyer": "Centre Hospitalier de Carcassonne",
+   "published": "2026-11-29",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115406",
+   "procedure_id": "1186db78-0cbc-4e27-ac8d-b2393dec8625",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires et forfaitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction. Le présent appel d'offres ouvert concerne la prestation de nettoyage des locaux du Centre hospitalier de Carcassonne, du Centre…",
+   "departments": [
+    "11"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "90911000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 11150000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Centre Hospitalier de Carcassonne et ses sites externes",
+    "Centre Hospitalier de Limoux et ses sites externes"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-115416",
+   "source": "BOAMP",
+   "source_id": "26-115416",
+   "title": "Travaux de débroussaillage et entretien des parcelles végétalisées selon secteurs",
+   "buyer": "Commune de la Londe Les Maures",
+   "published": "2026-11-29",
+   "deadline": "2027-01-05T11:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115416",
+   "procedure_id": "84fce5c5-b745-4439-9fbc-9a07827c2251",
+   "description": "",
+   "departments": [
+    "83"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77314000",
+    "45111220"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "274",
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-115433",
+   "source": "BOAMP",
+   "source_id": "26-115433",
+   "title": "Nettoyage des locaux de la CCI des Landes",
+   "buyer": "CCI des Landes",
+   "published": "2026-11-29",
+   "deadline": "2027-01-04T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115433",
+   "procedure_id": "e90c6188-bbf4-40f7-b6f9-bcdff40e80a5",
+   "description": "Prestation de ménage des bureaux de la CCI des Landes à Mont-de-Marsan (2216m²) et Dax (852m²)",
+   "departments": [
+    "40"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 Mont de Marsan",
+    "Lot 2 Dax"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-115440",
+   "source": "BOAMP",
+   "source_id": "26-115440",
+   "title": "Prestations de surveillance des bâtiments et lieux publics municipaux",
+   "buyer": "COMMUNE D AMBERIEU EN BUGEY",
+   "published": "2026-11-29",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115440",
+   "procedure_id": "af70b2d0-65d7-4aa3-beb8-07d3554454fb",
+   "description": "",
+   "departments": [
+    "01"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "79714000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "331"
+   ]
+  },
+  {
+   "id": "boamp:26-115560",
+   "source": "BOAMP",
+   "source_id": "26-115560",
+   "title": "Entretien des espaces verts Sites TISSEO",
+   "buyer": "Tisséo Voyageurs",
+   "published": "2026-11-29",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115560",
+   "procedure_id": "fceeddd9-84fe-4bba-9de1-c677447fa377",
+   "description": "Le marché a pour objet l'entretien (tonte, nettoyage, etc.) des espaces verts et de leurs équipements associés sur les sites actuels et futurs (nouveau dépôts, extensions de gares d'échange, etc.) du Patrimoine de Tisséo Il s'agit d'un marché à prix mixtes, conclu pour une période initiale de 3 ans à compter du 06/04/2027, ou de sa date de notification si celle-ci est postérieure. Le marché est reconduit tacitement…",
+   "departments": [
+    "31"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Négociée",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1265000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "ted:828460-2026",
+   "source": "TED",
+   "source_id": "828460-2026",
+   "title": "ENTRETIEN DU PATRIMOINE ARBORE DE LA VILLE DE CLICHY-LA-GARENNE ET DU DOMAINE DE MESSELAN",
+   "buyer": "Mairie de Clichy-la-Garenne",
+   "published": "2026-11-30",
+   "deadline": "2027-01-07T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/828460-2026",
+   "procedure_id": "a3acb7c0-ea5f-4a42-94b6-5070bb8a56cc",
+   "description": "ENTRETIEN DU PATRIMOINE ARBORE DE LA VILLE DE CLICHY-LA-GARENNE ET DU DOMAINE DE MESSELAN",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77340000",
+    "77341000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 3200000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:828504-2026",
+   "source": "TED",
+   "source_id": "828504-2026",
+   "title": "Entretien des espaces verts des sites d'eau potable sur le territoire de Thonon Agglomération",
+   "buyer": "THONON AGGLOMERATION",
+   "published": "2026-11-30",
+   "deadline": "2027-01-07T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/828504-2026",
+   "procedure_id": "fa01a3f0-c60a-4383-ba44-011440955e31",
+   "description": "La présente consultation a pour objet la réalisation de prestations d'entretien des espaces verts des sites d'eau potable sur le territoire de Thonon Agglomération. Les travaux concernent l'entretien des pelouses, abords, haies, arbustes et arbres d'ornements, ainsi que les clôtures, sur 88 sites répartis sur le territoire de Thonon Agglomération",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77310000",
+    "77312000",
+    "77314000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 320000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:828717-2026",
+   "source": "TED",
+   "source_id": "828717-2026",
+   "title": "PRESTATIONS DE SERVICE POUR L'EXPLOITATION DE LA PROPRETE ET L'HYGIENE DE LA MEDIATHEQUE ET DES ARCHIVES MUNICIPALES DE MELUN",
+   "buyer": "Ville de MELUN",
+   "published": "2026-11-30",
+   "deadline": "2026-12-14T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/828717-2026",
+   "procedure_id": "652b0213-2037-4af0-9ee3-5e04c58ff75f",
+   "description": "Le présent marché consiste à effectuer toutes les prestations de propreté, d'hygiène et d'entretien dans les conditions économiques, techniques et sociales les plus favorables pour apporter une qualité de service visant dans le temps le maintien de l'état et des performances des équipements et installations proches de celles d'origine et définis dans le présent marché.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:829168-2026",
+   "source": "TED",
+   "source_id": "829168-2026",
+   "title": "PRESTATIONS DE NETTOYAGE DES LOCAUX ET DE LA VITRERIE SUR LES SITES DE LA VILLE DE CHAMBRAY LES TOURS",
+   "buyer": "MAIRIE DE CHAMBRAY LES TOURS",
+   "published": "2026-11-30",
+   "deadline": "2027-01-05T10:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/829168-2026",
+   "procedure_id": "be98ac6a-023f-4acc-b7f9-79fccb5c046c",
+   "description": "PRESTATIONS DE NETTOYAGE DES LOCAUX ET DE LA VITRERIE SUR LES SITES DE LA VILLE DE CHAMBRAY LES TOURS",
+   "departments": [],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "90910000",
+    "90911300",
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "LOT 1 : Entretien des locaux dans les établissements scolaires, centre de Loisirs, Pôle Culturel, Yves RENAULT, Piscine Municipale et Gymnase DANGUILLAUME",
+    "LOT 2 : Entretien des locaux dans les bâtiments administratifs, culturels et sportifs",
+    "LOT 3 : Entretien de la vitrerie dans les établissements scolaires, administratifs, culturels et sportifs"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:829476-2026",
+   "source": "TED",
+   "source_id": "829476-2026",
+   "title": "Prestations de nettoyage des locaux - lot n°3 \"Nettoyage des locaux de petite enfance\"",
+   "buyer": "Commune de Montfermeil",
+   "published": "2026-11-30",
+   "deadline": "2026-12-31T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/829476-2026",
+   "procedure_id": "80516b83-a18e-444f-9595-65fe43784796",
+   "description": "Le présent marché a pour objet le nettoyage de locaux de petite enfance. Une visite obligatoire des sites est organisé le 8 décembre 2026 (voir paragraphe 2.1.2 - informations complémentaires du présent avis et le règlement de la consultation).",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:829611-2026",
+   "source": "TED",
+   "source_id": "829611-2026",
+   "title": "Remplacement des agents de proximité de l'OPAC Saône et Loire absents conjoncturellement et en charge du nettoyage courant des parties communes et abords du patrimoine de l'OPAC Saône et Loire",
+   "buyer": "OPAC Saône & Loire",
+   "published": "2026-11-30",
+   "deadline": "2026-12-16T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/829611-2026",
+   "procedure_id": "7d328a49-318f-4456-aea6-30c785ee58e1",
+   "description": "Remplacement des agents de proximité de l'OPAC Saône et Loire absents conjoncturellement et en charge du nettoyage courant des parties communes et abords du patrimoine de l'OPAC Saône et Loire",
+   "departments": [],
+   "regions": [
+    "Bourgogne-Franche-Comté"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1291525.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n°1 : CHALON OUEST",
+    "Lot n°2 : CHALON EST",
+    "Lot n°3 : CHALON DIFFUS",
+    "Lot n°4 : LA CLAYETTE - CHAROLLES",
+    "Lot n°5 : PARAY LE MONIAL - DIGOIN",
+    "Lot n°6 : BOURBON LANCY - GUEUGNON",
+    "Lot n°7 : TOURNUS",
+    "Lot n°8 : CLUNY",
+    "Lot n°9 : LOUHANS"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:829912-2026",
+   "source": "TED",
+   "source_id": "829912-2026",
+   "title": "Accords-cadres pour les prestations agricoles sur les espaces naturels du Département",
+   "buyer": "Conseil départemental Loire Atlantique",
+   "published": "2026-11-30",
+   "deadline": "2027-01-08T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/829912-2026",
+   "procedure_id": "756a13ba-773c-4b7b-ae17-810323c211f6",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires",
+   "departments": [],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "77314000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1220000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de fauche et broyage sur les espaces naturels de la délégation Châteaubriant",
+    "Prestations de fauche et broyage sur les espaces naturels de la délégation Ancenis",
+    "Prestations de fauche et broyage sur les espaces naturels de la délégation Vignoble",
+    "Prestations de fauche sur les espaces naturels de la délégation Pays de Retz",
+    "Prestations de broyage sur les espaces naturels de la délégation Pays de Retz et l'estuaire de la Loire",
+    "Prestations de fauche et broyage sur les espaces naturels de la délégation Nantes",
+    "Prestations de fauche et broyage sur les espaces naturels de la délégation Saint-Nazaire",
+    "Prestation de fauche et broyage sur les espaces naturels à faible portance"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:830017-2026",
+   "source": "TED",
+   "source_id": "830017-2026",
+   "title": "Interventions d'entretien des arbres et boisements implantés sur les terrains gérés par le Département des Bouches-du-Rhône - Lot 1 Secteur Arles Est",
+   "buyer": "Conseil Départemental des Bouches du Rhône",
+   "published": "2026-11-30",
+   "deadline": "2027-01-15T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/830017-2026",
+   "procedure_id": "0d76cbd6-f495-4849-8117-6df656fdc9b0",
+   "description": "Interventions d'entretien des arbres et boisements implantés sur les terrains gérés par le Département des Bouches du Rhône - Secteur Arles Est",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77211400",
+    "77211500"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 652586.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:830087-2026",
+   "source": "TED",
+   "source_id": "830087-2026",
+   "title": "Prestations de surveillance et de sécurité pour la piscine municipale durant la période estivale et pour divers besoins ponctuels (liés à l'événementiel, à la levée de doutes, aux rondes de sécurité et au gardiennage) de la commune d'Eybens",
+   "buyer": "Commune d'Eybens",
+   "published": "2026-11-30",
+   "deadline": "2027-01-07T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/830087-2026",
+   "procedure_id": "124395d3-4410-4e42-9790-4e437732d9b6",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants indiqués constituent le seuil maximum du marché et comprennent la totalité des périodes de reconduction (durée totale du marché de 4 ans : période initiale de un an reconductible trois fois pour la même périodicité). La date du 27/04/2027…",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "79710000",
+    "71700000",
+    "79714000",
+    "79713000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 308000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de surveillance et de sécurité pour la piscine municipale durant la période estivale",
+    "Prestations de surveillance et de sécurité pour des besoins ponctuels",
+    "Levée de doutes, rondes de sécurité et gardiennage"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:830189-2026",
+   "source": "TED",
+   "source_id": "830189-2026",
+   "title": "Exécution de prestations de propreté, d’entretien, de collecte, de traitement, de caractérisation de déchets, de sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille (5 lots)",
+   "buyer": "Ville de Marseille",
+   "published": "2026-11-30",
+   "deadline": "2026-12-07T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/830189-2026",
+   "procedure_id": "d2190e69-63a1-44b3-9fb8-c8aba27236e5",
+   "description": "Exécution de prestations de propreté, d’entretien, de collecte, de traitement, de caractérisation de déchets, de sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille, sans préjudice des compétences de la Métropole, et exceptionnellement, dans le cadre des pouvoirs de salubrité publique du Maire (5 lots)",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "90500000",
+    "90900000",
+    "90510000",
+    "90910000",
+    "80000000",
+    "79341400",
+    "90513000",
+    "90511000",
+    "90713000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de nettoiement des sites municipaux (hors domaine public maritime concédé)",
+    "Prestations de nettoiement des plages de la commune de Marseille",
+    "Prestations de collecte des déchets tout flux des sites de la Ville de Marseille",
+    "Traitement et valorisation des déchets des sites de la Ville de Marseille",
+    "Sensibilisation à la réduction et au tri des déchets des sites de la Ville de Marseille"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:830781-2026",
+   "source": "TED",
+   "source_id": "830781-2026",
+   "title": "Prestations de nettoyage des locaux du parking Diamant",
+   "buyer": "Ville d'Ajaccio",
+   "published": "2026-11-30",
+   "deadline": "2027-01-05T11:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/830781-2026",
+   "procedure_id": "440998b9-e2e0-4d72-ace6-5627a42ab0d8",
+   "description": "La date de commencement indiquée ci-dessus est prévisionnelle. L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires",
+   "departments": [],
+   "regions": [
+    "Corse"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:831050-2026",
+   "source": "TED",
+   "source_id": "831050-2026",
+   "title": "Prestations de sécurité incendie, de surveillance et de sûreté de l’ENSA Paris-Est",
+   "buyer": "ENSA PARIS EST",
+   "published": "2026-11-30",
+   "deadline": "2027-01-11T15:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/831050-2026",
+   "procedure_id": "cd1d10ce-0dcf-461c-8acd-fc506956be75",
+   "description": "La consultation concerne les prestations de sécurité incendie (SSIAP), de surveillance, de sûreté et de contrôle des accès de l’ENSA Paris-Est.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79710000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 500000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:831182-2026",
+   "source": "TED",
+   "source_id": "831182-2026",
+   "title": "NETTOYAGE DES LOCAUX ET SURFACES VITREES DES BATIMENTS COMMUNAUX DE LA COMMUNE LE MEE-SUR-SEINE",
+   "buyer": "HOTEL DE VILLE",
+   "published": "2026-11-30",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/831182-2026",
+   "procedure_id": "730f91b8-6f63-4025-8a87-ab52ca5b4cd4",
+   "description": "Prestations de nettoyage des locaux et surfaces vitrées des bâtiments communaux de la Ville de Le Mée-sur-Seine",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90900000",
+    "90911300",
+    "39800000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Nettoyage des locaux",
+    "Nettoyage des vitres"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:831756-2026",
+   "source": "TED",
+   "source_id": "831756-2026",
+   "title": "PRESTATIONS D’ENTRETIEN DES ESPACES VERTS SUR LA VILLE DE LORMONT",
+   "buyer": "Mairie de LORMONT",
+   "published": "2026-11-30",
+   "deadline": "2026-12-28T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/831756-2026",
+   "procedure_id": "5b942ff8-abc1-42e1-979c-e38135115dba",
+   "description": "PRESTATIONS D’ENTRETIEN DES ESPACES VERTS SUR LA VILLE DE LORMONT MARCHÉ RÉSERVÉ AUX STRUCTURES D’INSERTION PAR L’ACTIVITÉ ÉCONOMIQUE (SIAE) et AUX ENTREPRISES ADAPTÉES ET AUX ÉTABLISSEMENTS ET SERVICES D’AIDE PAR LE TRAVAIL (EA et ESAT)",
+   "departments": [],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "secteur Ouest, Vieux Bourg",
+    "Grands espaces",
+    "Espaces urbains",
+    "ECOLES"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
   }
  ]
 }
