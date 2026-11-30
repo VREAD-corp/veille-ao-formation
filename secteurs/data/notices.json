@@ -139279,6 +139279,288 @@
    ]
   },
   {
+   "id": "boamp:26-115592",
+   "source": "BOAMP",
+   "source_id": "26-115592",
+   "title": "Prestations de sûreté et sécurité incendie",
+   "buyer": "Avignon Université",
+   "published": "2026-11-30",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115592",
+   "procedure_id": "61628202-f2f9-4565-8161-ea45937ea466",
+   "description": "Accord-cadre à bons de commande mono-attributaire de services pour des prestations de sûreté et sécurité incendie, divisé en 3 lots.",
+   "departments": [
+    "13",
+    "30",
+    "84"
+   ],
+   "regions": [
+    "Occitanie",
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "79713000",
+    "79710000",
+    "79714000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Mise à disposition récurrente d'agents SSIAP 1 et 2",
+    "Réalisation de missions ponctuelles de sécurité et de sûreté",
+    "Astreinte téléphonique et interventions"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138",
+    "332"
+   ]
+  },
+  {
+   "id": "boamp:26-115832",
+   "source": "BOAMP",
+   "source_id": "26-115832",
+   "title": "Télésurveillance et maintenance des installations d'alarme anti-intrusion dans les divers bâtiments communaux.",
+   "buyer": "Mairie de Brétigny-sur-Orge",
+   "published": "2026-11-30",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115832",
+   "procedure_id": null,
+   "description": "Accord-cadre à bons de commandes mono-attributaire de services pour la télésurveillance et la maintenance des installations d'alarme anti-intrusion dans les divers bâtiments communaux.",
+   "departments": [
+    "91"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79711000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "5",
+    "196"
+   ]
+  },
+  {
+   "id": "boamp:26-115913",
+   "source": "BOAMP",
+   "source_id": "26-115913",
+   "title": "Prestations de tonte",
+   "buyer": "Commune d'Auxonne",
+   "published": "2026-11-30",
+   "deadline": "2027-01-15T11:30",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115913",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "21"
+   ],
+   "regions": [
+    "Bourgogne-Franche-Comté"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-115922",
+   "source": "BOAMP",
+   "source_id": "26-115922",
+   "title": "Réalisation de prestations de nettoyage courant des locaux et des surfaces vitrées des bâtiments de la Ville de Pibrac",
+   "buyer": "Ville de Pibrac",
+   "published": "2026-11-30",
+   "deadline": "2027-01-04T12:30",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115922",
+   "procedure_id": null,
+   "description": "Le contrat prend la forme d'un accord-cadre mixte à bons de commande, conclu avec un montant maximum, conformément aux articles L.2125-1, R.2162-1 à R.2162-6 et R.2162-13 à R.2162-14 du Code de la commande publique. Il comprend deux (2) parties : 1. Une partie à prix forfaitaire annuel, qui couvre les prestations de nettoyage régulières et courantes des sites ; 2. Une partie à prix unitaires, qui concerne les…",
+   "departments": [
+    "31"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "90911200",
+    "90910000",
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 74400.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "1 : Entretien et nettoyage du Théâtre Musical de Pibrac (Tmp) . En récurrence du lundi du vendredi, du 1er septembre au 10 juillet entre 8h et 10h…",
+    "2 (réservé : Nettoyage surfaces vitrées en hauteur et enlèvement des toiles d'araignées sur les bâtiments communaux . deux (2) fois par an pour les bâtiments…"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "363"
+   ]
+  },
+  {
+   "id": "boamp:26-115949",
+   "source": "BOAMP",
+   "source_id": "26-115949",
+   "title": "Taille des arbres, élagage, abattage, dessouchage et délierage.",
+   "buyer": "Ville de Saint-Amand-les-Eaux",
+   "published": "2026-11-30",
+   "deadline": "2026-12-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115949",
+   "procedure_id": null,
+   "description": "Taille des arbres, élagage, abattage, dessouchage, délierage. marché accord cadre à bons de commande mono attributaire maxi annuel : 107 000€ pour une durée de 12 mois renouvelable une fois pour la même période",
+   "departments": [
+    "59"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "77211500"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-115952",
+   "source": "BOAMP",
+   "source_id": "26-115952",
+   "title": "Entretien des espaces verts dans les lotissements et la transfontenaysienne",
+   "buyer": "Commune de Fontenay Le Comte",
+   "published": "2026-11-30",
+   "deadline": "2027-01-07T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115952",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "85"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien des lotissements",
+    "Entretien de la Transfontenaysienne"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
    "id": "ted:828460-2026",
    "source": "TED",
    "source_id": "828460-2026",

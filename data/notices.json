@@ -111110,6 +111110,175 @@
    "updated": ""
   },
   {
+   "id": "boamp:26-115649",
+   "source": "BOAMP",
+   "source_id": "26-115649",
+   "title": "Prestation de formation des Assistants maternels",
+   "buyer": "Département de l'Ardèche",
+   "published": "2026-11-30",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115649",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "07"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "80510000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-108836"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-115816",
+   "source": "BOAMP",
+   "source_id": "26-115816",
+   "title": "Conception et mise en oeuvre d'un dispositif d'accompagnement \"bien vivre ensemble en entreprise\"",
+   "buyer": "Brest en vue",
+   "published": "2026-11-30",
+   "deadline": "2027-01-06T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115816",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "29"
+   ],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "79998000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-115891",
+   "source": "BOAMP",
+   "source_id": "26-115891",
+   "title": "REALISATION DE FORMATIONS CATALOGUE ET SUR MESURE « CŒUR DE METIER » DE L’AMF",
+   "buyer": "AMF..",
+   "published": "2026-11-30",
+   "deadline": "2027-01-29T15:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115891",
+   "procedure_id": null,
+   "description": "REALISATION DE FORMATIONS CATALOGUE ET SUR MESURE « COEUR DE METIER » DE L’AMF",
+   "departments": [
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 450000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Finance sur mesure, finance catalogue et finance durable catalogue",
+    "Comptabilité/audit sur mesure et Comptabilité/audit catalogue"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-115982",
+   "source": "BOAMP",
+   "source_id": "26-115982",
+   "title": "REALISATION DE FORMATIONS CATALOGUE ET SUR MESURE « CŒUR DE METIER » DE L’AMF",
+   "buyer": "AMF..",
+   "published": "2026-11-30",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115982",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-115891"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
    "id": "ted:828915-2026",
    "source": "TED",
    "source_id": "828915-2026",
