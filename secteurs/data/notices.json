@@ -140158,6 +140158,948 @@
     "espaces-verts"
    ],
    "descriptors": []
+  },
+  {
+   "id": "boamp:26-115607",
+   "source": "BOAMP",
+   "source_id": "26-115607",
+   "title": "Nettoyage des locaux de la Chambre d'Agriculture du Var",
+   "buyer": "Chambre Régionale d'Agriculture de Bourgogne-Franche-Comté",
+   "published": "2026-12-01",
+   "deadline": "2026-12-31T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115607",
+   "procedure_id": "d5218ca1-2563-476b-81d3-129ae236b436",
+   "description": "",
+   "departments": [
+    "21"
+   ],
+   "regions": [
+    "Bourgogne-Franche-Comté"
+   ],
+   "cpv": [
+    "90919200",
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 184500.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Locaux Chambre Agriculture du Var – Siège social bd Jean Jaurès : Ménage et vitrerie",
+    "Locaux Chambre Agriculture du Var – Site de Hyères - Ménage et vitrerie",
+    "Locaux Chambre Agriculture du Var – Site de Vidauban – 70 boulevard du Président Wilson – 83550 Vidauban - Ménage et Vitrerie"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-115651",
+   "source": "BOAMP",
+   "source_id": "26-115651",
+   "title": "Mise en oeuvre du 3ème plan de gestion de l'ENS Forêt de la Comté : 2027-2031",
+   "buyer": "Département du Puy-de-Dôme",
+   "published": "2026-12-01",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115651",
+   "procedure_id": "01b3935c-bc17-4d20-ac09-9483ed781821",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires",
+   "departments": [
+    "63"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77314000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-113888"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-115672",
+   "source": "BOAMP",
+   "source_id": "26-115672",
+   "title": "Prestations d’amélioration et d’entretien des voiries communales d'intérêt communautaire et du patrimoine non bâti.",
+   "buyer": "REDON Agglomération",
+   "published": "2026-12-01",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115672",
+   "procedure_id": "495932eb-d693-4f4d-9d6b-6cf6d0e08b0f",
+   "description": "",
+   "departments": [
+    "35",
+    "44",
+    "56"
+   ],
+   "regions": [
+    "Bretagne",
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90611000",
+    "77312000",
+    "77310000",
+    "50232100",
+    "90470000",
+    "90610000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Débroussaillage des réserves foncières",
+    "Amélioration et entretien des espaces verts",
+    "Amélioration et entretien de m'éclairage public",
+    "Balayage mécanique voirie",
+    "Entretien des ouvrages et réseaux d'assainissement"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "365"
+   ]
+  },
+  {
+   "id": "boamp:26-115685",
+   "source": "BOAMP",
+   "source_id": "26-115685",
+   "title": "Nettoyage des bâtiments de l'Arche de la Nature, un an à compter du 1er juin 2027, renouvelable 3 fois un an",
+   "buyer": "Le Mans Métropole",
+   "published": "2026-12-01",
+   "deadline": "2027-01-11T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115685",
+   "procedure_id": "b357b646-fafa-4a94-9465-f74fc6a851d9",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Le délai d'exécution maximal des bons de commande est de un an. Les prestations sont réglées par des prix unitaires. Pour la période initiale les montants minimum et maximum sont de 42 500,00 et 67 500,00 euro(s) HT. Les montants sont identiques pour chaque période de reconduction. En application des dispositions de l'article L2112-2 du Code de la…",
+   "departments": [
+    "72"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 270000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-115717",
+   "source": "BOAMP",
+   "source_id": "26-115717",
+   "title": "MARCHÉ RELATIF AU NETTOYAGE DES LOCAUX ET DES SURFACES VITREES DES BÂTIMENTS DE LA VILLE DE CREUTZWALD",
+   "buyer": "Mairie de Creutzwald",
+   "published": "2026-12-01",
+   "deadline": "2026-12-28T10:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115717",
+   "procedure_id": "4fdb8b18-cd81-43be-94e4-e91bcf169967",
+   "description": "Le marché a pour objet le nettoyage des locaux et surfaces vitrées des bâtiments de la Ville de Creutzwald.",
+   "departments": [
+    "57"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-114182"
+   ],
+   "summary": "",
+   "lots": [
+    "NETTOYAGE DES LOCAUX",
+    "NETTOYAGE DES SURFACES VITREES DES BÂTIMENTS DE LA VILLE DE CREUTZWALD"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-115787",
+   "source": "BOAMP",
+   "source_id": "26-115787",
+   "title": "Entretien agricole de parcelles sur sols portants",
+   "buyer": "Département de l'Isère",
+   "published": "2026-12-01",
+   "deadline": "2027-01-12T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115787",
+   "procedure_id": "d09521b1-b9e5-408a-b323-a2b4004a2451",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Entretien agricole des Espaces naturels sensibles sur sol portant Dans ce cadre, le Département doit réaliser des travaux d'entretien de la végétation par fauche et/ou broyage mécanique de prairies. Sur certains sites, les travaux peuvent également…",
+   "departments": [
+    "38"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77314000",
+    "45111220",
+    "77100000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien agricole de parcelles sur sols portants - Méandre des Oves",
+    "Entretien agricole de parcelles sur sols portants - Lemps Save et Billonay",
+    "Entretien agricole de parcelles sur sols portants - Marais du Val d'Ainan",
+    "Entretien agricole de parcelles sur sols portants - Marais de la Véronnière",
+    "Entretien agricole de parcelles sur sols portants - Les Ecouges",
+    "Entretien agricole de parcelles sur sols portants - Bois de la Bâtie",
+    "Entretien agricole de parcelles sur sols portants- Marais de Montfort",
+    "Entretien agricole de parcelles sur sols portants - Centre Isère"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-115813",
+   "source": "BOAMP",
+   "source_id": "26-115813",
+   "title": "Gardiennage des bâtiments du Conseil Départemental du Gard",
+   "buyer": "Conseil départemental du Gard",
+   "published": "2026-12-01",
+   "deadline": "2026-12-21T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115813",
+   "procedure_id": "998b17a1-30cf-43c0-a5e6-7103b294e492",
+   "description": "Accord-cadre avec montant annuel maximum exécuté par l'émission de bons de commande. Les prestations doivent permettre d'assurer la surveillance de l'accès aux bâtiments du Département du Gard, de prévenir, filtrer, intervenir et contrôler toute action suspecte sur le site et le cas échéant (SSIAP), secourir tout individu en difficulté et assurer la sécurité incendie",
+   "departments": [
+    "30"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "79713000",
+    "79710000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 2000000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-109568"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138",
+    "274"
+   ]
+  },
+  {
+   "id": "ted:832176-2026",
+   "source": "TED",
+   "source_id": "832176-2026",
+   "title": "Marché Full FM Sanary La Gorguette",
+   "buyer": "Société nationale SNCF",
+   "published": "2026-12-01",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/832176-2026",
+   "procedure_id": "cdf96c10-2f84-45b6-b350-57c10aa348c1",
+   "description": "L'objet du présent marché, est de définir le contenu, ainsi que les modalités de réalisation des missions de FM Multitechnique et Serviciel pour l'établissement d’accueil temporaire de personnes âgées et de séjour de répit pour salariés, situé à Sanary-Sur-Mer (83) 173 avenue du Prado, lieu-dit La Gorguette. L'objectif est l'attribution du marché à un prestataire unique qui sera le Coordinateur opérationnel, en vue…",
+   "departments": [
+    "93"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "50000000",
+    "77310000",
+    "79713000",
+    "90910000"
+   ],
+   "procedure": "Procédure négociée avec mise en concurrence",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage",
+    "espaces-verts",
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:832511-2026",
+   "source": "TED",
+   "source_id": "832511-2026",
+   "title": "MARCHÉ RELATIF AU NETTOYAGE DES LOCAUX ET DES SURFACES VITREES DES BÂTIMENTS DE LA VILLE DE CREUTZWALD",
+   "buyer": "Mairie de Creutzwald",
+   "published": "2026-12-01",
+   "deadline": "2026-12-28T10:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/832511-2026",
+   "procedure_id": "4fdb8b18-cd81-43be-94e4-e91bcf169967",
+   "description": "Le marché a pour objet le nettoyage des locaux et surfaces vitrées des bâtiments de la Ville de Creutzwald.",
+   "departments": [],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "NETTOYAGE DES LOCAUX",
+    "NETTOYAGE DES SURFACES VITREES DES BÂTIMENTS DE LA VILLE DE CREUTZWALD"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:833250-2026",
+   "source": "TED",
+   "source_id": "833250-2026",
+   "title": "Nettoyage des locaux de la CCI des Landes",
+   "buyer": "CCI des Landes",
+   "published": "2026-12-01",
+   "deadline": "2027-01-04T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/833250-2026",
+   "procedure_id": "e90c6188-bbf4-40f7-b6f9-bcdff40e80a5",
+   "description": "Prestation de ménage des bureaux de la CCI des Landes à Mont-de-Marsan (2216m²) et Dax (852m²)",
+   "departments": [],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 Mont de Marsan",
+    "Lot 2 Dax"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:833307-2026",
+   "source": "TED",
+   "source_id": "833307-2026",
+   "title": "EXTERNALISATION DES PRESTATIONS DE NETTOYAGE DE LOCAUX HOTELLIERS, DE LA PLONGE DE L'ESPACE DE RESTAURATION COLLECTIVE ET DU HALL D'ACCEUIL",
+   "buyer": "CERCLE MIXTE DE GENDARMERIE DE MELUN",
+   "published": "2026-12-01",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/833307-2026",
+   "procedure_id": "c50c3db0-7e6d-47b4-9804-c30fa0a2deb9",
+   "description": "Prestation de nettoyage des chambres et des parties communes de l'hôtel du cercle mixte ainsi que la laverie et hall accueil des espaces restauration.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1040000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:833526-2026",
+   "source": "TED",
+   "source_id": "833526-2026",
+   "title": "NETTOYAGE DES LOCAUX DES CENTRES HOSPITALIERS DE CARCASSONNE, DE LIMOUX, ET DE LEURS SITES EXTERNES",
+   "buyer": "Centre Hospitalier de Carcassonne",
+   "published": "2026-12-01",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/833526-2026",
+   "procedure_id": "1186db78-0cbc-4e27-ac8d-b2393dec8625",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires et forfaitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction. Le présent appel d'offres ouvert concerne la prestation de nettoyage des locaux du Centre hospitalier de Carcassonne, du Centre…",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "90911000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 11150000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Centre Hospitalier de Carcassonne et ses sites externes",
+    "Centre Hospitalier de Limoux et ses sites externes"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:834091-2026",
+   "source": "TED",
+   "source_id": "834091-2026",
+   "title": "Travaux de débroussaillage et entretien des parcelles végétalisées selon secteurs",
+   "buyer": "Commune de la Londe Les Maures",
+   "published": "2026-12-01",
+   "deadline": "2027-01-05T11:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834091-2026",
+   "procedure_id": "84fce5c5-b745-4439-9fbc-9a07827c2251",
+   "description": "Travaux de débroussaillage et entretien des parcelles végétalisées selon secteurs",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77314000",
+    "45111220"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:834204-2026",
+   "source": "TED",
+   "source_id": "834204-2026",
+   "title": "Prestations d’amélioration et d’entretien des voiries communales d'intérêt communautaire et du patrimoine non bâti.",
+   "buyer": "REDON Agglomération",
+   "published": "2026-12-01",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834204-2026",
+   "procedure_id": "495932eb-d693-4f4d-9d6b-6cf6d0e08b0f",
+   "description": "Prestations d’amélioration et d’entretien des voiries communales d'intérêt communautaire et du patrimoine non bâti.",
+   "departments": [],
+   "regions": [
+    "Bretagne",
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90611000",
+    "77312000",
+    "77310000",
+    "50232100",
+    "90470000",
+    "90610000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Débroussaillage des réserves foncières",
+    "Amélioration et entretien des espaces verts",
+    "Amélioration et entretien de m'éclairage public",
+    "Balayage mécanique voirie",
+    "Entretien des ouvrages et réseaux d'assainissement"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:834220-2026",
+   "source": "TED",
+   "source_id": "834220-2026",
+   "title": "Nettoyage des locaux de la Chambre d'Agriculture du Var",
+   "buyer": "Chambre Régionale d'Agriculture de Bourgogne-Franche-Comté",
+   "published": "2026-12-01",
+   "deadline": "2026-12-31T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834220-2026",
+   "procedure_id": "d5218ca1-2563-476b-81d3-129ae236b436",
+   "description": "Nettoyage des locaux de la Chambre d'Agriculture du Var",
+   "departments": [],
+   "regions": [
+    "Bourgogne-Franche-Comté",
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "90919200",
+    "90910000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 184500.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Locaux Chambre Agriculture du Var – Siège social bd Jean Jaurès : Ménage et vitrerie",
+    "Locaux Chambre Agriculture du Var – Site de Hyères - Ménage et vitrerie",
+    "Locaux Chambre Agriculture du Var – Site de Vidauban – 70 boulevard du Président Wilson – 83550 Vidauban - Ménage et Vitrerie"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:834464-2026",
+   "source": "TED",
+   "source_id": "834464-2026",
+   "title": "Nettoyage des bâtiments de l'Arche de la Nature, un an à compter du 1er juin 2027, renouvelable 3 fois un an",
+   "buyer": "Le Mans Métropole",
+   "published": "2026-12-01",
+   "deadline": "2027-01-11T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834464-2026",
+   "procedure_id": "b357b646-fafa-4a94-9465-f74fc6a851d9",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Le délai d'exécution maximal des bons de commande est de un an. Les prestations sont réglées par des prix unitaires. Pour la période initiale les montants minimum et maximum sont de 42 500,00 et 67 500,00 euro(s) HT. Les montants sont identiques pour chaque période de reconduction. En application des dispositions de l'article L2112-2 du Code de la…",
+   "departments": [],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 270000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:834497-2026",
+   "source": "TED",
+   "source_id": "834497-2026",
+   "title": "Mise en oeuvre du 3ème plan de gestion de l'ENS Forêt de la Comté : 2027-2031",
+   "buyer": "Département du Puy-de-Dôme",
+   "published": "2026-12-01",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834497-2026",
+   "procedure_id": "01b3935c-bc17-4d20-ac09-9483ed781821",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77314000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:834702-2026",
+   "source": "TED",
+   "source_id": "834702-2026",
+   "title": "Gardiennage des bâtiments du Conseil Départemental du Gard",
+   "buyer": "Conseil départemental du Gard",
+   "published": "2026-12-01",
+   "deadline": "2026-12-21T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834702-2026",
+   "procedure_id": "998b17a1-30cf-43c0-a5e6-7103b294e492",
+   "description": "Accord-cadre avec montant annuel maximum exécuté par l'émission de bons de commande. Les prestations doivent permettre d'assurer la surveillance de l'accès aux bâtiments du Département du Gard, de prévenir, filtrer, intervenir et contrôler toute action suspecte sur le site et le cas échéant (SSIAP), secourir tout individu en difficulté et assurer la sécurité incendie",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "79713000",
+    "79710000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 2000000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:834824-2026",
+   "source": "TED",
+   "source_id": "834824-2026",
+   "title": "Prestations de sûreté et sécurité incendie",
+   "buyer": "Avignon Université",
+   "published": "2026-12-01",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834824-2026",
+   "procedure_id": "61628202-f2f9-4565-8161-ea45937ea466",
+   "description": "Accord-cadre à bons de commande mono-attributaire de services pour des prestations de sûreté et sécurité incendie, divisé en 3 lots.",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "79713000",
+    "79710000",
+    "79714000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Mise à disposition récurrente d'agents SSIAP 1 et 2",
+    "Réalisation de missions ponctuelles de sécurité et de sûreté",
+    "Astreinte téléphonique et interventions"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:834881-2026",
+   "source": "TED",
+   "source_id": "834881-2026",
+   "title": "Entretien des espaces verts Sites TISSEO",
+   "buyer": "Tisséo Voyageurs",
+   "published": "2026-12-01",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834881-2026",
+   "procedure_id": "fceeddd9-84fe-4bba-9de1-c677447fa377",
+   "description": "Le marché a pour objet l'entretien (tonte, nettoyage, etc.) des espaces verts et de leurs équipements associés sur les sites actuels et futurs (nouveau dépôts, extensions de gares d'échange, etc.) du Patrimoine de Tisséo Il s'agit d'un marché à prix mixtes, conclu pour une période initiale de 3 ans à compter du 06/04/2027, ou de sa date de notification si celle-ci est postérieure. Le marché est reconduit tacitement…",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure négociée avec mise en concurrence",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1265000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:834998-2026",
+   "source": "TED",
+   "source_id": "834998-2026",
+   "title": "Entretien agricole de parcelles sur sols portants",
+   "buyer": "Département de l'Isère",
+   "published": "2026-12-01",
+   "deadline": "2027-01-12T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834998-2026",
+   "procedure_id": "d09521b1-b9e5-408a-b323-a2b4004a2451",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Entretien agricole des Espaces naturels sensibles sur sol portant Dans ce cadre, le Département doit réaliser des travaux d'entretien de la végétation par fauche et/ou broyage mécanique de prairies. Sur certains sites, les travaux peuvent également…",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77314000",
+    "45111220",
+    "77100000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien agricole de parcelles sur sols portants - Méandre des Oves",
+    "Entretien agricole de parcelles sur sols portants - Lemps Save et Billonay",
+    "Entretien agricole de parcelles sur sols portants - Marais du Val d'Ainan",
+    "Entretien agricole de parcelles sur sols portants - Marais de la Véronnière",
+    "Entretien agricole de parcelles sur sols portants - Les Ecouges",
+    "Entretien agricole de parcelles sur sols portants - Bois de la Bâtie",
+    "Entretien agricole de parcelles sur sols portants- Marais de Montfort",
+    "Entretien agricole de parcelles sur sols portants - Centre Isère"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
   }
  ]
 }

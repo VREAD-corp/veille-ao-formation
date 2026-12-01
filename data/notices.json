@@ -105533,7 +105533,7 @@
    "title": "Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
    "buyer": "Ministère de l'Europe et des Affaires étrangères",
    "published": "2026-11-04",
-   "deadline": "2026-11-30T12:00",
+   "deadline": "2026-12-31T12:00",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106758",
    "procedure_id": "d70dead3-b447-4453-9099-5585a33e3597",
    "description": "Accord-cadre portant sur la Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
@@ -105776,7 +105776,7 @@
    "title": "Accord-cadre portant sur la Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
    "buyer": "Ministère de l'Europe et des Affaires étrangères",
    "published": "2026-11-04",
-   "deadline": "2026-11-30T12:00",
+   "deadline": "2026-12-31T12:00",
    "url": "https://ted.europa.eu/fr/notice/-/detail/765733-2026",
    "procedure_id": "d70dead3-b447-4453-9099-5585a33e3597",
    "description": "Accord-cadre portant sur la Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
@@ -110854,7 +110854,7 @@
    "title": "Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
    "buyer": "Ministère de l'Europe et des Affaires étrangères",
    "published": "2026-11-29",
-   "deadline": "2026-11-30T12:00",
+   "deadline": "2026-12-31T12:00",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115283",
    "procedure_id": "d70dead3-b447-4453-9099-5585a33e3597",
    "description": "Accord-cadre portant sur la Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
@@ -111285,7 +111285,7 @@
    "title": "Accord-cadre portant sur la Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
    "buyer": "Ministère de l'Europe et des Affaires étrangères",
    "published": "2026-11-30",
-   "deadline": "2026-11-30T12:00",
+   "deadline": "2026-12-31T12:00",
    "url": "https://ted.europa.eu/fr/notice/-/detail/828915-2026",
    "procedure_id": "d70dead3-b447-4453-9099-5585a33e3597",
    "description": "Accord-cadre portant sur la Conception et animation de préparations à distance aux épreuves écrites et orales des examens professionnels et concours internes du ministère de l’Europe et des Affaires étrangères.",
@@ -111427,6 +111427,226 @@
     "Services"
    ],
    "estimated_value": 750000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-115823",
+   "source": "BOAMP",
+   "source_id": "26-115823",
+   "title": "Marché de services d’insertion professionnelle auprès des personnes à la recherche d’un emploi « VALORISER SON IMAGE PRO »",
+   "buyer": "FRANCE TRAVAIL",
+   "published": "2026-12-01",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115823",
+   "procedure_id": "253900a1-ff65-4715-9156-c91983138d17",
+   "description": "La prestation « Valoriser son image pro » a pour objectif de permettre au bénéficiaire de travailler la dimension des savoir-être professionnels dans ses démarches d’accès à l’emploi et notamment sa préparation aux entretiens de recrutement, de lui permettre de mieux connaître, de développer et/ou valoriser ses propres savoir-être professionnels et, in fine, d’être capable avec l’appui de méthodes pédagogiques…",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "LOT n°1 : VS3 – DR Martinique - CACEM",
+    "LOT n°2 : VS3 - DR Martinique - CAESM",
+    "LOT n°3 : VS3 – DR Martinique - CAP NORD",
+    "LOT n°4 : VS3 – DR Corse – Corse du Sud",
+    "LOT n°5 : VS3 – DR Corse – Haute-Corse",
+    "LOT n°6 : VS3 – DR Guadeloupe – Grande-Terre",
+    "LOT n°7 : VS3 - DR Guadeloupe– Basse-Terre / Saint-Martin",
+    "LOT n°8 : VS3 – DR Hauts-de-France – Départements de l’Aisne, de l’Oise et de la Somme",
+    "LOT n°9 : VS3 - DR Hauts-de-France – Département du Nord",
+    "LOT n°10 : VS3 - DR Hauts-de-France – Département du Pas-de-Calais",
+    "LOT n°11 : VS3 – DR Bretagne – Départements de la Côtes d'Armor et d’Ille et Vilaine",
+    "LOT n°12 : VS3 - DR Bretagne – Départements du Finistère et du Morbihan"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:833233-2026",
+   "source": "TED",
+   "source_id": "833233-2026",
+   "title": "Marché de services d’insertion professionnelle auprès des personnes à la recherche d’un emploi « VALORISER SON IMAGE PRO »",
+   "buyer": "FRANCE TRAVAIL",
+   "published": "2026-12-01",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/833233-2026",
+   "procedure_id": "253900a1-ff65-4715-9156-c91983138d17",
+   "description": "La prestation « Valoriser son image pro » a pour objectif de permettre au bénéficiaire de travailler la dimension des savoir-être professionnels dans ses démarches d’accès à l’emploi et notamment sa préparation aux entretiens de recrutement, de lui permettre de mieux connaître, de développer et/ou valoriser ses propres savoir-être professionnels et, in fine, d’être capable avec l’appui de méthodes pédagogiques…",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes",
+    "Bourgogne-Franche-Comté",
+    "Bretagne",
+    "Centre-Val de Loire",
+    "Corse",
+    "Grand Est",
+    "Hauts-de-France",
+    "Normandie",
+    "Nouvelle-Aquitaine",
+    "Occitanie",
+    "Outre-mer",
+    "Pays de la Loire",
+    "Provence-Alpes-Côte d'Azur",
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "LOT n°1 : VS3 – DR Martinique - CACEM",
+    "LOT n°2 : VS3 - DR Martinique - CAESM",
+    "LOT n°3 : VS3 – DR Martinique - CAP NORD",
+    "LOT n°4 : VS3 – DR Corse – Corse du Sud",
+    "LOT n°5 : VS3 – DR Corse – Haute-Corse",
+    "LOT n°6 : VS3 – DR Guadeloupe – Grande-Terre",
+    "LOT n°7 : VS3 - DR Guadeloupe– Basse-Terre / Saint-Martin",
+    "LOT n°8 : VS3 – DR Hauts-de-France – Départements de l’Aisne, de l’Oise et de la Somme",
+    "LOT n°9 : VS3 - DR Hauts-de-France – Département du Nord",
+    "LOT n°10 : VS3 - DR Hauts-de-France – Département du Pas-de-Calais",
+    "LOT n°11 : VS3 – DR Bretagne – Départements de la Côtes d'Armor et d’Ille et Vilaine",
+    "LOT n°12 : VS3 - DR Bretagne – Départements du Finistère et du Morbihan"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:833244-2026",
+   "source": "TED",
+   "source_id": "833244-2026",
+   "title": "MARCHE DE FORMATION AU MANAGEMENT",
+   "buyer": "Hauts-de-Seine Habitat - OPH",
+   "published": "2026-12-01",
+   "deadline": "2026-12-16T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/833244-2026",
+   "procedure_id": "7032c02a-c993-4fc1-944c-28b7209b6234",
+   "description": "Le présent marché de services a pour objet le déploiement d'un parcours de formation global à destination de tous ses managers pour s'approprier et incarner cette nouvelle charte au quotidien mais également pour homogénéiser les pratiques au sein de l'office, créer des synergies, créer une communauté de partage de bonnes pratiques d'expériences, et diffuser une culture managériale commune. Cette formation sera…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:833886-2026",
+   "source": "TED",
+   "source_id": "833886-2026",
+   "title": "Accord-cadre de services de supervision individuelle et collective pour l'accompagnement à la transformation des organisations",
+   "buyer": "Département de la Seine-Maritime",
+   "published": "2026-12-01",
+   "deadline": "2027-01-04T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/833886-2026",
+   "procedure_id": "c694c798-3ed9-47a6-abcd-541e27fbaa21",
+   "description": "La supervision est un dispositif d'accompagnement professionnel individuel ou collectif animé par un intervenant extérieur à la collectivité, permettant aux agents de prendre du recul sur leur pratique, d'analyser les situations rencontrées dans l'exercice de leurs missions et de développer leurs ressources professionnelles. Elle constitue un espace de réflexion, d'élaboration et de soutien ayant pour finalité de…",
+   "departments": [],
+   "regions": [
+    "Normandie"
+   ],
+   "cpv": [
+    "80530000",
+    "79998000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Travailleurs sociaux",
+    "Professionnels de santé (sage-femme, IDE…)",
+    "Psychologues",
+    "Personnels administratifs (ainsi que les encadrants)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:834995-2026",
+   "source": "TED",
+   "source_id": "834995-2026",
+   "title": "Acquisition d’une solution de formation digitale en libre accès",
+   "buyer": "AUTORITE DE SURETE NUCLEAIRE ET DE RADIOPROTECTION",
+   "published": "2026-12-01",
+   "deadline": "2026-12-08T14:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834995-2026",
+   "procedure_id": "df8f310f-b0b0-4ef2-96c9-4f34d481a6fb",
+   "description": "Le présent marché a pour objet l’acquisition d’une solution de formation digitale en libre accès.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80420000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
    "status": "initial",
    "match": [
     "cpv",
