@@ -111489,6 +111489,53 @@
    "updated": ""
   },
   {
+   "id": "boamp:26-116251",
+   "source": "BOAMP",
+   "source_id": "26-116251",
+   "title": "REALISATION DE FORMATIONS CATALOGUE ET SUR MESURE « CŒUR DE METIER » DE L’AMF",
+   "buyer": "AMF..",
+   "published": "2026-12-01",
+   "deadline": "2027-01-29T15:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116251",
+   "procedure_id": null,
+   "description": "REALISATION DE FORMATIONS CATALOGUE ET SUR MESURE « COEUR DE METIER » DE L’AMF",
+   "departments": [
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 450000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Finance sur mesure, finance catalogue et finance durable catalogue",
+    "Comptabilité/audit sur mesure et Comptabilité/audit catalogue"
+   ],
+   "updated": ""
+  },
+  {
    "id": "ted:833233-2026",
    "source": "TED",
    "source_id": "833233-2026",
@@ -111656,6 +111703,135 @@
    "supersedes": [],
    "summary": "",
    "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-116111",
+   "source": "BOAMP",
+   "source_id": "26-116111",
+   "title": "Formation sécurité pour le personnel de la Métropole Rouen Normandie",
+   "buyer": "Metropole Rouen Normandie",
+   "published": "2026-12-02",
+   "deadline": "2026-12-14T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116111",
+   "procedure_id": "fde3971d-cff0-4375-8bdc-1dbde3bc722f",
+   "description": "Les prestations sont réparties en 7 Lots. Chaque lot fera l'objet d'un accord-cadre",
+   "departments": [
+    "76"
+   ],
+   "regions": [
+    "Normandie"
+   ],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1140000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-109409"
+   ],
+   "summary": "",
+   "lots": [
+    "Formation CACES engins de chantier, chariots, grues auxiliaires, plateformes élévatrices, chariots gerbeurs initiale et recyclage",
+    "Formation PERMIS BE, C ET CE avec ou sans passage de code de la route",
+    "Formation Initiale Minimale Obligatoire et Formation Continue Obligatoire",
+    "Formation habilitation électrique électricien et non électricien initiale et recyclage",
+    "Formation PREREQUIS CATEC + CATEC et MAC CATEC",
+    "Formation Autorisation d'Intervention à Proximité des Réseaux Encadrant, Concepteur et Opérateur",
+    "Formation Equipier de Première Intervention"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-116711",
+   "source": "BOAMP",
+   "source_id": "26-116711",
+   "title": "MAPA 2026-063 Acquisition de formation en vue de l'obtention BPJEPS et ASEC",
+   "buyer": "Ville du Cannet (06)",
+   "published": "2026-12-02",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116711",
+   "procedure_id": null,
+   "description": "Les stipulations du présent marché concernent l'acquisition d'une action de formation professionnelle à destination des agents du Service Éducation de la Ville du Cannet en vue de l'obtention du Brevet Professionnel de la Jeunesse, de l'Éducation Populaire et du Sport (BPJEPS) spécialité Animateur, mention Animation Socio-Éducative et Culturelle (ASEC) y compris la phase préalable d'évaluation des candidats…",
+   "departments": [
+    "06"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "80510000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 100000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:837004-2026",
+   "source": "TED",
+   "source_id": "837004-2026",
+   "title": "Formation sécurité pour le personnel de la Métropole Rouen Normandie",
+   "buyer": "Metropole Rouen Normandie",
+   "published": "2026-12-02",
+   "deadline": "2026-12-14T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/837004-2026",
+   "procedure_id": "fde3971d-cff0-4375-8bdc-1dbde3bc722f",
+   "description": "Les prestations sont réparties en 7 Lots. Chaque lot fera l'objet d'un accord-cadre",
+   "departments": [],
+   "regions": [
+    "Normandie"
+   ],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1140000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Formation CACES engins de chantier, chariots, grues auxiliaires, plateformes élévatrices, chariots gerbeurs initiale et recyclage",
+    "Formation PERMIS BE, C ET CE avec ou sans passage de code de la route",
+    "Formation Initiale Minimale Obligatoire et Formation Continue Obligatoire",
+    "Formation habilitation électrique électricien et non électricien initiale et recyclage",
+    "Formation PREREQUIS CATEC + CATEC et MAC CATEC",
+    "Formation Autorisation d'Intervention à Proximité des Réseaux Encadrant, Concepteur et Opérateur",
+    "Formation Equipier de Première Intervention"
+   ],
    "updated": ""
   }
  ]
