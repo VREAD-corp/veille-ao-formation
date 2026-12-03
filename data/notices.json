@@ -111833,6 +111833,650 @@
     "Formation Equipier de Première Intervention"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-116508",
+   "source": "BOAMP",
+   "source_id": "26-116508",
+   "title": "Formation aux permis poids-lourds et remorques",
+   "buyer": "SDIS 74",
+   "published": "2026-12-03",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116508",
+   "procedure_id": "da72c05e-b69d-4712-bad4-3f02d3e92d62",
+   "description": "",
+   "departments": [
+    "74"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "80411000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Formation aux permis C",
+    "Formation au permis BE"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-116678",
+   "source": "BOAMP",
+   "source_id": "26-116678",
+   "title": "Mise en œuvre d’un dispositif de soutien scolaire pour des jeunes confiés à l’Aide Sociale à l’Enfance du département du Val-de-Marne",
+   "buyer": "DÉPARTEMENT DU VAL DE MARNE",
+   "published": "2026-12-03",
+   "deadline": "2027-01-11T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116678",
+   "procedure_id": "cbb83953-41c4-479d-af30-b5ac325b3cd3",
+   "description": "Mise en oeuvre d'un dispositif de soutien scolaire pour des jeunes confiés à l'Aide Sociale à l'Enfance du département du Val-de-Marne",
+   "departments": [
+    "94"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80590000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 160000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-116726",
+   "source": "BOAMP",
+   "source_id": "26-116726",
+   "title": "Sélection des partenaires Click&Form, portail de formations référencées pour les entreprises adhérentes à l'Opcommerce - Catalogue branches",
+   "buyer": "L'OPCOMMERCE",
+   "published": "2026-12-03",
+   "deadline": "2027-01-07T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116726",
+   "procedure_id": "88f2473b-4299-4865-bfb6-e0b2b3390548",
+   "description": "Le présent marché concerne la sélection de partenaires référencés sur le portail de formation Click&Form pour les entreprises adhérentes à l'Opcommerce. Click&Form est une plateforme de réservation en ligne de formations, à destination des entreprises adhérentes à l'Opcommerce. Par le référencement de ses partenaires, l'Opcommerce souhaite : Garantir la qualité des formations référencées, Faciliter l'accès à la…",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000",
+    "80511000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Cloud, virtualisation et infrastructure [A distance]",
+    "Administration Microsoft 365 et poste de travail [A distance]",
+    "Virtualisation : solutions alternatives et migration [A distance]",
+    "Données, business intelligence et intelligence artificielle [A distance]",
+    "Microsoft power platform [A distance]",
+    "Gouvernance des services IT et gestion de projet [A distance]",
+    "Numérique responsable [A distance]",
+    "Sécurité de l'écosystème Microsoft et azure [A distance]",
+    "Cloud, virtualisation et infrastructure [Présentiel]",
+    "Administration Microsoft 365 et poste de travail [Présentiel]",
+    "Virtualisation : solutions alternatives et migration [Présentiel]",
+    "Données, business intelligence et intelligence artificielle [Présentiel]"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-116734",
+   "source": "BOAMP",
+   "source_id": "26-116734",
+   "title": "Sélection des partenaires Click&Form, portail de formations référencées pour les entreprises adhérentes à L'Opcommerce - Catalogue formations de branches »",
+   "buyer": "L'OPCOMMERCE",
+   "published": "2026-12-03",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116734",
+   "procedure_id": "82073d89-d0c8-4ac6-9f80-07c3aae15c26",
+   "description": "Le présent accord-cadre a pour objet la sélection d'organismes de formation partenaires destinés à proposer des actions de formation répondant aux besoins des entreprises relevant des deux branches professionnelles suivantes : Commerces de détail alimentaire non spécialisé - IDCC 1505 ; Métiers du commerce de détail alimentaire spécialisé - IDCC 3237. Ces formations ont vocation à être intégrées aux catalogues de…",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Réglementation de la vente des boissons alcoolisées en Guadeloupe",
+    "Réglementation de la vente des boissons alcoolisées en Martinique",
+    "Réglementation de la vente des boissons alcoolisées en Guyane",
+    "Réglementation de la vente des boissons alcoolisées à la Réunion",
+    "Réglementation de la vente des boissons alcoolisées en Hexagone",
+    "Réglementation de la vente des boissons alcoolisées en Corse",
+    "Management",
+    "Hygiène et sécurité au travail",
+    "Développement du point de vente",
+    "Les fruits et légumes bio",
+    "Les produits de l'épicerie bio",
+    "La nutrition et la bio"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-117127",
+   "source": "BOAMP",
+   "source_id": "26-117127",
+   "title": "Actions spécifiques du Programme pour la 2ème Chance.",
+   "buyer": "COMMUNAUTE D AGGLOMERATION DU PAYS DE MEAUX",
+   "published": "2026-12-03",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117127",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "77"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "75231240"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Reprise de confiance en soi, remobilisation face à la recherche d’emploi",
+    "Bilan d’orientation",
+    "Simulation d’entretien d’embauche",
+    "Journées de professionnalisation pour les acteurs locaux",
+    "Accès à la mobilité (apprentissage adapté pour l’obtention du permis de conduire)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-117197",
+   "source": "BOAMP",
+   "source_id": "26-117197",
+   "title": "Formations des agents du Département aux concours et examens de la fonction publique territoriale suivant un parcours individualisé : Lecture rapide et préparation à la note de syn",
+   "buyer": "Département de la Loire",
+   "published": "2026-12-03",
+   "deadline": "2026-12-24T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117197",
+   "procedure_id": null,
+   "description": "La présente consultation a pour objet de proposer aux agents du Département une formation à la lecture rapide et une préparation à la note de synthèse avec propositions ou rapport. Elle est passée au moyen d'un accord-cadre mono-attributaire sans montant minimum et avec un montant maximum annuel de 27 000 euro(s) HT, exécuté par bons de commande. L'accord-cadre prend effet à compter de la date de sa notification…",
+   "departments": [
+    "42"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-117208",
+   "source": "BOAMP",
+   "source_id": "26-117208",
+   "title": "SUPERVISION ET ANALYSE DES PRATIQUES PROFESSIONNELLES",
+   "buyer": "Conseil départemental de la Nièvre",
+   "published": "2026-12-03",
+   "deadline": "2027-01-12T11:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117208",
+   "procedure_id": null,
+   "description": "Accord-cadre de services portant sur des prestations de supervision et analyse des pratiques professionnelles.",
+   "departments": [
+    "21",
+    "58",
+    "75"
+   ],
+   "regions": [
+    "Bourgogne-Franche-Comté",
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80000000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Analyse des pratiques professionnelles des travailleurs médico-sociaux des sites et de la MADEF et des assistants familiaux",
+    "Supervision des psychologues et supervision à la demande",
+    "Supervision pour groupes de cadres"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-117219",
+   "source": "BOAMP",
+   "source_id": "26-117219",
+   "title": "Actions courtes de professionnalisation",
+   "buyer": "COMMUNAUTE D AGGLOMERATION DU PAYS DE MEAUX",
+   "published": "2026-12-03",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117219",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "77"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "75231240"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Femmes en Action : De l’Oser au Réussir pour un emploi",
+    "Révéler ses Forces et Booster ses Compétences sur le Marché du Travail"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-117304",
+   "source": "BOAMP",
+   "source_id": "26-117304",
+   "title": "PRESTATIONS DE CHANTIERS - PLIE",
+   "buyer": "COMMUNAUTE D AGGLOMERATION DU PAYS DE MEAUX",
+   "published": "2026-12-03",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117304",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "77"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "75231240"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Chantier d’insertion par l’activité économique : collecte, tri et vente de meubles anciens, de livres et vêtements, tri du papier, maraichage bio",
+    "Accueil, gestion et prêt de vélos"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:839513-2026",
+   "source": "TED",
+   "source_id": "839513-2026",
+   "title": "Formation aux permis poids-lourds et remorques",
+   "buyer": "SDIS 74",
+   "published": "2026-12-03",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/839513-2026",
+   "procedure_id": "da72c05e-b69d-4712-bad4-3f02d3e92d62",
+   "description": "Formation aux permis poids-lourds et remorques",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "80411000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Formation aux permis C",
+    "Formation au permis BE"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:839759-2026",
+   "source": "TED",
+   "source_id": "839759-2026",
+   "title": "Mise en œuvre d’un dispositif de soutien scolaire pour des jeunes confiés à l’Aide Sociale à l’Enfance du département du Val-de-Marne",
+   "buyer": "DÉPARTEMENT DU VAL DE MARNE",
+   "published": "2026-12-03",
+   "deadline": "2027-01-11T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/839759-2026",
+   "procedure_id": "cbb83953-41c4-479d-af30-b5ac325b3cd3",
+   "description": "Mise en oeuvre d'un dispositif de soutien scolaire pour des jeunes confiés à l'Aide Sociale à l'Enfance du département du Val-de-Marne",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80590000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 160000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:840531-2026",
+   "source": "TED",
+   "source_id": "840531-2026",
+   "title": "Sélection des partenaires Click&Form, portail de formations référencées pour les entreprises adhérentes à L'Opcommerce - Catalogue formations de branches »",
+   "buyer": "L'OPCOMMERCE",
+   "published": "2026-12-03",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/840531-2026",
+   "procedure_id": "82073d89-d0c8-4ac6-9f80-07c3aae15c26",
+   "description": "Le présent accord-cadre a pour objet la sélection d'organismes de formation partenaires destinés à proposer des actions de formation répondant aux besoins des entreprises relevant des deux branches professionnelles suivantes : Commerces de détail alimentaire non spécialisé - IDCC 1505 ; Métiers du commerce de détail alimentaire spécialisé - IDCC 3237. Ces formations ont vocation à être intégrées aux catalogues de…",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Autre procédure (une étape)",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Réglementation de la vente des boissons alcoolisées en Guadeloupe",
+    "Réglementation de la vente des boissons alcoolisées en Martinique",
+    "Réglementation de la vente des boissons alcoolisées en Guyane",
+    "Réglementation de la vente des boissons alcoolisées à la Réunion",
+    "Réglementation de la vente des boissons alcoolisées en Hexagone",
+    "Réglementation de la vente des boissons alcoolisées en Corse",
+    "Management",
+    "Hygiène et sécurité au travail",
+    "Développement du point de vente",
+    "Les fruits et légumes bio",
+    "Les produits de l'épicerie bio",
+    "La nutrition et la bio"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:840735-2026",
+   "source": "TED",
+   "source_id": "840735-2026",
+   "title": "Marché de formations de détection des réseaux de Distribution Publique - ENEDIS",
+   "buyer": "EDF SA",
+   "published": "2026-12-03",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/840735-2026",
+   "procedure_id": "95477a90-bae2-449f-923a-a607a18fd466",
+   "description": "L'objet du marché porte sur l'animation et l'accès aux réseaux pour la réalisation des formations de détection des réseaux de Distribution Publique pour le compte de la Direction de la Formation et de la Professionnalisation d’Enedis. EDF SA émet cet avis pour le compte d'ENEDIS SA.",
+   "departments": [
+    "54"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "80000000"
+   ],
+   "procedure": "Autre procédure (plusieurs étapes)",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:840873-2026",
+   "source": "TED",
+   "source_id": "840873-2026",
+   "title": "Accord Cadre pour des prestations liées aux risques psychosociaux et à l’ergonomie (l’ergonomie concerne les Troubles Musculo-Squelettiques) pour l’ensemble du groupe EDF.",
+   "buyer": "EDF SA",
+   "published": "2026-12-03",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/840873-2026",
+   "procedure_id": "73832b17-21b7-42df-b5ef-cb70748d4e15",
+   "description": "Cet Appel d’offres fera l’objet de marchés d’une durée longue de 8 ans : 4 ans ferme avec 4 années optionnelles (4 X 1 an). Cet Appel d'offre est décomposé en 3 plaques. Plaque M – Métropole/Corse/Saint Pierre et Miquelon: o Lot M1 : RPS : Réaliser un diagnostic flash sur les démarches RPS/QVCT-- Métropole/Corse/Saint Pierre et Miquelon o Lot M2 : RPS : Former les unités et transférer les méthodologies…",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79414000",
+    "85121270",
+    "80561000"
+   ],
+   "procedure": "Autre procédure (plusieurs étapes)",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot M1 - RPS - Réaliser un diagnostic flash sur les démarches RPS - QVCT",
+    "Lot M2 : RPS – Former les unités et transférer les méthodologies",
+    "Lot M3 : RPS – Favoriser le retour au travail dans de bonnes conditions",
+    "Lot M4 : RPS – Accompagner les unités en cas de situation post traumatique",
+    "Lot M5 : RPS – Accompagner un collectif (les équipe ou les individus) en cas de difficultés",
+    "Lot M6 : RPS – Accompagnement de salariés exprimant une situation de mal-être au travail dont l’origine semble être en lien avec leur activité professionnelle",
+    "Lot M7 : RPS – Investiguer et accompagner dans le cadre d'une alerte éthique",
+    "Lot M8 : Ergonomie – Etude ergonomie et analyse de poste de travail tertiaire et industriel",
+    "Lot M9 : Ergonomie – Actions collectives de prévention des TMS (Ateliers, routines collectives, sensibilisation)",
+    "Lot M10 : Ergonomie – Suivi individuel personnalisé de la santé physique (solution digitale et accompagnement professionnel)",
+    "Lot A1: RPS: Diagnostic & formation & Favoriser le retour au travail dans de bonnes conditions – Antilles/Guyane",
+    "Lot A2: RPS: Accompagnements des individus et des collectifs – Antilles/Guyane"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:841031-2026",
+   "source": "TED",
+   "source_id": "841031-2026",
+   "title": "Sélection des partenaires Click&Form, portail de formations référencées pour les entreprises adhérentes à l'Opcommerce - Catalogue branches",
+   "buyer": "L'OPCOMMERCE",
+   "published": "2026-12-03",
+   "deadline": "2027-01-07T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/841031-2026",
+   "procedure_id": "88f2473b-4299-4865-bfb6-e0b2b3390548",
+   "description": "Le présent marché concerne la sélection de partenaires référencés sur le portail de formation Click&Form pour les entreprises adhérentes à l'Opcommerce. Click&Form est une plateforme de réservation en ligne de formations, à destination des entreprises adhérentes à l'Opcommerce. Par le référencement de ses partenaires, l'Opcommerce souhaite : Garantir la qualité des formations référencées, Faciliter l'accès à la…",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000",
+    "80511000"
+   ],
+   "procedure": "Autre procédure (une étape)",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Cloud, virtualisation et infrastructure [A distance]",
+    "Administration Microsoft 365 et poste de travail [A distance]",
+    "Virtualisation : solutions alternatives et migration [A distance]",
+    "Données, business intelligence et intelligence artificielle [A distance]",
+    "Microsoft power platform [A distance]",
+    "Gouvernance des services IT et gestion de projet [A distance]",
+    "Numérique responsable [A distance]",
+    "Sécurité de l'écosystème Microsoft et azure [A distance]",
+    "Cloud, virtualisation et infrastructure [Présentiel]",
+    "Administration Microsoft 365 et poste de travail [Présentiel]",
+    "Virtualisation : solutions alternatives et migration [Présentiel]",
+    "Données, business intelligence et intelligence artificielle [Présentiel]"
+   ],
+   "updated": ""
   }
  ]
 }
