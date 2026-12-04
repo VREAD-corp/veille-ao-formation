@@ -144652,6 +144652,840 @@
     "securite"
    ],
    "descriptors": []
+  },
+  {
+   "id": "boamp:26-116893",
+   "source": "BOAMP",
+   "source_id": "26-116893",
+   "title": "Prestation de surveillance et de sécurité pour le centre de tri interdepartemental de Masseube",
+   "buyer": "SPL TRI-O (32)",
+   "published": "2026-12-04",
+   "deadline": "2027-01-06T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116893",
+   "procedure_id": "0c853e0d-72f8-4dac-b304-6480433cfba8",
+   "description": "Surveillance humaine, sûreté et sécurité incendie du site TRI-O hors exploitation, situé au 84 avenue Jules Duffort, 32140 Masseube",
+   "departments": [
+    "32"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "79713000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "331",
+    "90",
+    "138"
+   ]
+  },
+  {
+   "id": "boamp:26-116957",
+   "source": "BOAMP",
+   "source_id": "26-116957",
+   "title": "Prestations d'hygiène et d'entretien des locaux pour Royat Thermotonic",
+   "buyer": "ROYAT THERMOTONIC",
+   "published": "2026-12-04",
+   "deadline": "2027-01-08T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116957",
+   "procedure_id": "5f55ab55-08db-4718-a31b-ad38e50e11a1",
+   "description": "Accord-cadre de fournitures et services pour l'hygiène et l'entretien des locaux de Royat Thermotonic, incluant deux lots : Service d'entretien des Thermes (Lot 01) et Service d'entretien de Royatonic (Lot 02)",
+   "departments": [
+    "63"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90900000",
+    "85142300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1200000.0,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Service d'entretien des Thermes",
+    "Service d'entretien de Royatonic"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-116984",
+   "source": "BOAMP",
+   "source_id": "26-116984",
+   "title": "NETTOYAGE DES LOCAUX TERTIAIRES, D’HEBERGEMENT, D’HOTELLERIE, DE PLONGE ET PRESTATION DE PLONGE AU PROFIT DES UNITÉS OU FORMATIONS BÉNÉFICIAIRES SOUTENUES PAR LE GSC DE SAINT DIZIER",
+   "buyer": "PLATE-FORME COMMISSARIAT EST",
+   "published": "2026-12-04",
+   "deadline": "2027-01-20T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116984",
+   "procedure_id": "054071ca-d6d1-4ec7-83ce-02c4310aaebe",
+   "description": "NETTOYAGE DES LOCAUX TERTIAIRES, D'HEBERGEMENT, D'HÔTELLERIE, DE PLONGE ET PRESTATION DE PLONGE AU PROFIT DES UNITÉS OU FORMATIONS BÉNÉFICIAIRES SOUTENUES PAR LE GSC DE SAINT DIZIER",
+   "departments": [
+    "10",
+    "51",
+    "52",
+    "57"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "90911000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "SAINT-DIZIER",
+    "CHAUMONT",
+    "MAROLLES"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-117007",
+   "source": "BOAMP",
+   "source_id": "26-117007",
+   "title": "PRESTATION DE NETTOYAGE ET ENTRETIEN DES LOCAUX DANS LES IMMEUBLES DU CENTRE HOSPITALIER D'ANGOULEME LEURS EHPADS ET DU CENTRE HOSPITALIER DE LA ROCHEFOUCAULD",
+   "buyer": "Centre Hospitalier Angoulème",
+   "published": "2026-12-04",
+   "deadline": "2026-12-07T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117007",
+   "procedure_id": "581b2f75-7774-4c45-bca2-3e764cf8174d",
+   "description": "La présente consultation concerne : la prestation de nettoyage et entretien des locaux du centre hospitalier d'Angoulême, du centre hospitalier de la Rochefoucauld et de leurs Ehpads.",
+   "departments": [
+    "16"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "90522400"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-105861"
+   ],
+   "summary": "",
+   "lots": [
+    "Nettoyage et entretien de locaux du Centre Hospitalier d'Angoulême (CHA), de l'unité sanitaire maison d'arrêt et de ses EHPAD",
+    "Nettoyage et entretien de locaux du Centre Hospitalier de La Rochefoucauld (CHL)"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-117022",
+   "source": "BOAMP",
+   "source_id": "26-117022",
+   "title": "Entretien d'espaces verts Ville de Nantes",
+   "buyer": "VILLE DE NANTES",
+   "published": "2026-12-04",
+   "deadline": "2027-01-14T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117022",
+   "procedure_id": "4e3f86b4-97fc-4c3c-ae88-dfea5741e049",
+   "description": "",
+   "departments": [
+    "44"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien d'espaces verts d'accompagnement de collectifs d'habitation - site de Port Boyer (Marché réservé EA-ESAT)",
+    "Entretien d'espaces verts d'accompagnement de voiries et des bâtiments publics TERRITOIRE OUEST et TERRITOIRE NORD",
+    "Entretien d'espaces verts d'accompagnement des voiries et des bâtiments publics - TERRITOIRE SUD/EST et TERRITOIRE CENTRE",
+    "Entretien d'espaces verts de réserves foncières, prairies naturelles et entretien des cimetières",
+    "Prestations d'entretien d'espaces verts - TERRITOIRE NORD et OUEST (Marché réservé SIAE)",
+    "Prestations d'entretien d'espaces verts - TERRITOIRE CENTRE, EST et SUD (Marché réservé SIAE)"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-117087",
+   "source": "BOAMP",
+   "source_id": "26-117087",
+   "title": "Entretien des espaces verts Sites TISSEO",
+   "buyer": "Tisséo Voyageurs",
+   "published": "2026-12-04",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117087",
+   "procedure_id": "fceeddd9-84fe-4bba-9de1-c677447fa377",
+   "description": "Le marché a pour objet l'entretien (tonte, nettoyage, etc.) des espaces verts et de leurs équipements associés sur les sites actuels et futurs (nouveau dépôts, extensions de gares d'échange, etc.) du Patrimoine de Tisséo Il s'agit d'un marché à prix mixtes, conclu pour une période initiale de 3 ans à compter du 06/04/2027, ou de sa date de notification si celle-ci est postérieure. Le marché est reconduit tacitement…",
+   "departments": [
+    "31"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Négociée",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1265000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-115560"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-117103",
+   "source": "BOAMP",
+   "source_id": "26-117103",
+   "title": "Prestations de nettoyage de locaux",
+   "buyer": "CA DU GRAND DAX",
+   "published": "2026-12-04",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117103",
+   "procedure_id": "a7ef2643-72fa-4ac6-ae21-bf3e72a948f6",
+   "description": "Le présent marché public a pour objet la réalisation de prestations de nettoyage de locaux administratifs dans différents bâtiments de la Communauté d'agglomération du Grand Dax. Dans un souci de cohérence territoriale et pour faire face aux volumes d’heures et de besoin en personnel, Il est divisé en trois lots géographiques : - Lot 1 : bâtiment du Siège au 20 avenue de la Gare, 40100 Dax : 1367 m2 ; - Lot 2…",
+   "departments": [
+    "40"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "90911000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-116468"
+   ],
+   "summary": "",
+   "lots": [
+    "Prestations de nettoyage du bâtiment du Siège",
+    "Prestations de nettoyage du bâtiment du service Aménagement",
+    "Prestations de nettoyage du bâtiment du Centre Technique Opérationnel (CTO)"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-117586",
+   "source": "BOAMP",
+   "source_id": "26-117586",
+   "title": "Entretien courant des vitres",
+   "buyer": "Communaute De Communes De La Plaine Dijonnaise",
+   "published": "2026-12-04",
+   "deadline": "2027-01-13T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117586",
+   "procedure_id": null,
+   "description": "Consultation lancée par un groupement de commandes. L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Le contrat est susceptible d'être reconduit dans les conditions du cahier des charges. Les prestations sont réglées par des prix unitaires. La valeur estimée HT du contrat mentionné dans le présent avis comprend la totalité des périodes de reconduction…",
+   "departments": [
+    "21",
+    "25",
+    "39",
+    "52",
+    "70",
+    "71",
+    "89"
+   ],
+   "regions": [
+    "Bourgogne-Franche-Comté",
+    "Grand Est"
+   ],
+   "cpv": [
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "01 : Entretien des vitres. Entretien des vitres",
+    "02 : Entretien des vitres en hauteur. Entretien des vitres en hauteur"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "363"
+   ]
+  },
+  {
+   "id": "ted:843230-2026",
+   "source": "TED",
+   "source_id": "843230-2026",
+   "title": "Marché de débroussaillement réservé aux structures d'insertion par l'activité économique et secteur du travail protégé et adapté (département 04)",
+   "buyer": "Enedis SA",
+   "published": "2026-12-04",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/843230-2026",
+   "procedure_id": "00b9a34f-6a13-4fa7-b447-fb715e913bf8",
+   "description": "Le marché concerne la réalisation de prestations de débroussaillement aux abords des réseaux publics de distribution d'électricité sur le département 04 Alpes de Haute Provence. Ce marché est réservé aux structures d'insertion par l'activité économique et secteur du travail protégé et adapté",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77211500"
+   ],
+   "procedure": "Procédure négociée avec mise en concurrence",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 600000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:843325-2026",
+   "source": "TED",
+   "source_id": "843325-2026",
+   "title": "Entretien des espaces verts des CNPE de Cruas et Tricastin",
+   "buyer": "EDF SA",
+   "published": "2026-12-04",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/843325-2026",
+   "procedure_id": "4b2f5c57-4772-4af3-a10e-f5e87bd601c4",
+   "description": "L'objet du marché porte sur l'entretien des espaces verts des Centres Nucléaires de Production d'Electricité de Cruas et Tricastin pour une durée de 8 ans dont 3 ans fermes et 5 périodes optionnelles d'un an chacune.",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure négociée avec mise en concurrence",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien des espaces verts des CNPE de Cruas et Tricastin secteur ordinaire - lot 1",
+    "Entretien des espaces verts des CNPE de Cruas et Tricastin - secteur protégé - lot 2"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:843473-2026",
+   "source": "TED",
+   "source_id": "843473-2026",
+   "title": "Prestation de surveillance et de sécurité",
+   "buyer": "SPL TRI-O (32)",
+   "published": "2026-12-04",
+   "deadline": "2027-01-06T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/843473-2026",
+   "procedure_id": "0c853e0d-72f8-4dac-b304-6480433cfba8",
+   "description": "Surveillance humaine, sûreté et sécurité incendie du site TRI-O hors exploitation, situé au 84 avenue Jules Duffort, 32140 Masseube",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "79713000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:845098-2026",
+   "source": "TED",
+   "source_id": "845098-2026",
+   "title": "Marché de prestations de services d'entretien ménager des parties communes, de gestion des conteneurs et des encombrants des immeubles d'habitation et bureaux et des prestations associées",
+   "buyer": "1001 VIES HABITAT",
+   "published": "2026-12-04",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/845098-2026",
+   "procedure_id": "b72e4701-219f-469b-93e7-6b2419dca1ae",
+   "description": "Prestations de services d'entretien ménager des parties communes, de gestion des conteneurs et des encombrants des immeubles d'habitation et bureaux et des prestations associées.",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure négociée avec mise en concurrence",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Direction Territoriale Métropole Grand Paris",
+    "Direction Territoriale Grand Est",
+    "Direction Territoriale Grand Ouest",
+    "Direction Nouvelle Aquitaine",
+    "Direction Territoriale Grand Est Nièvre",
+    "Direction Var - Agence Hyères",
+    "Direction Var - Agence Fréjus",
+    "Direction Alpes-Maritimes",
+    "Direction Bouches-du-Rhône - Agence Marseille",
+    "Direction Bouches-du-Rhône - Agence Vitrolles",
+    "Direction Rhône-Alpes - A80A, A80B, A80D",
+    "Direction Rhône-Alpes - A80E, A80F"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:845910-2026",
+   "source": "TED",
+   "source_id": "845910-2026",
+   "title": "Entretien d'espaces verts Ville de Nantes",
+   "buyer": "VILLE DE NANTES",
+   "published": "2026-12-04",
+   "deadline": "2027-01-14T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/845910-2026",
+   "procedure_id": "4e3f86b4-97fc-4c3c-ae88-dfea5741e049",
+   "description": "Entretien d'espaces verts Ville de Nantes",
+   "departments": [],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien d'espaces verts d'accompagnement de collectifs d'habitation - site de Port Boyer (Marché réservé EA-ESAT)",
+    "Entretien d'espaces verts d'accompagnement de voiries et des bâtiments publics TERRITOIRE OUEST et TERRITOIRE NORD",
+    "Entretien d'espaces verts d'accompagnement des voiries et des bâtiments publics - TERRITOIRE SUD/EST et TERRITOIRE CENTRE",
+    "Entretien d'espaces verts de réserves foncières, prairies naturelles et entretien des cimetières",
+    "Prestations d'entretien d'espaces verts - TERRITOIRE NORD et OUEST (Marché réservé SIAE)",
+    "Prestations d'entretien d'espaces verts - TERRITOIRE CENTRE, EST et SUD (Marché réservé SIAE)"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:846090-2026",
+   "source": "TED",
+   "source_id": "846090-2026",
+   "title": "Prestations de nettoyage de locaux",
+   "buyer": "Communauté d'Agglomération du Grand Dax",
+   "published": "2026-12-04",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/846090-2026",
+   "procedure_id": "a7ef2643-72fa-4ac6-ae21-bf3e72a948f6",
+   "description": "Le présent marché public a pour objet la réalisation de prestations de nettoyage de locaux administratifs dans différents bâtiments de la Communauté d'agglomération du Grand Dax. Dans un souci de cohérence territoriale et pour faire face aux volumes d’heures et de besoin en personnel, Il est divisé en trois lots géographiques : - Lot 1 : bâtiment du Siège au 20 avenue de la Gare, 40100 Dax : 1367 m2 ; - Lot 2…",
+   "departments": [],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "90911000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de nettoyage du bâtiment du Siège",
+    "Prestations de nettoyage du bâtiment du service Aménagement",
+    "Prestations de nettoyage du bâtiment du Centre Technique Opérationnel (CTO)"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:846155-2026",
+   "source": "TED",
+   "source_id": "846155-2026",
+   "title": "Entretien des espaces verts Sites TISSEO",
+   "buyer": "Tisséo Voyageurs",
+   "published": "2026-12-04",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/846155-2026",
+   "procedure_id": "fceeddd9-84fe-4bba-9de1-c677447fa377",
+   "description": "Le marché a pour objet l'entretien (tonte, nettoyage, etc.) des espaces verts et de leurs équipements associés sur les sites actuels et futurs (nouveau dépôts, extensions de gares d'échange, etc.) du Patrimoine de Tisséo Il s'agit d'un marché à prix mixtes, conclu pour une période initiale de 3 ans à compter du 06/04/2027, ou de sa date de notification si celle-ci est postérieure. Le marché est reconduit tacitement…",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure négociée avec mise en concurrence",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1265000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:846162-2026",
+   "source": "TED",
+   "source_id": "846162-2026",
+   "title": "NETTOYAGE DES LOCAUX TERTIAIRES, D'HEBERGEMENT, D'HÔTELLERIE, DE PLONGE ET PRESTATION DE PLONGE AU PROFIT DES UNITÉS OU FORMATIONS BÉNÉFICIAIRES SOUTENUES PAR LE GSC DE SAINT DIZIER",
+   "buyer": "PLATE-FORME COMMISSARIAT EST",
+   "published": "2026-12-04",
+   "deadline": "2027-01-20T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/846162-2026",
+   "procedure_id": "054071ca-d6d1-4ec7-83ce-02c4310aaebe",
+   "description": "NETTOYAGE DES LOCAUX TERTIAIRES, D'HEBERGEMENT, D'HÔTELLERIE, DE PLONGE ET PRESTATION DE PLONGE AU PROFIT DES UNITÉS OU FORMATIONS BÉNÉFICIAIRES SOUTENUES PAR LE GSC DE SAINT DIZIER",
+   "departments": [
+    "57"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "90911000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "SAINT-DIZIER",
+    "CHAUMONT",
+    "MAROLLES"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:846230-2026",
+   "source": "TED",
+   "source_id": "846230-2026",
+   "title": "Marché de prestations de services d'entretien ménager des parties communes, de gestion des conteneurs et des encombrants des immeubles d'habitation et bureaux et des prestations associées",
+   "buyer": "1001 Vies Habitat",
+   "published": "2026-12-04",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/846230-2026",
+   "procedure_id": "28b11a92-ee9f-4732-9d1a-5cca6161d451",
+   "description": "Marché de prestations de services d'entretien ménager des parties communes, de gestion des conteneurs et des encombrants des immeubles d'habitation et bureaux et des prestations associées. Le marché est passé à prix mixtes, avec une part à prix global et forfaitaire et une part à prix unitaires exécutée au moyen de bons de commande émis au fur et à mesure de la survenance des besoins.",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure négociée avec mise en concurrence",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 - Direction Territoriale Métropole Grand Paris",
+    "Lot 10 - Direction Bouches-du-Rhône - Agence Vitrolles",
+    "Lot 11 - Direction Rhône-Alpes - A80A, A80B, A80D",
+    "Lot 12 - Direction Rhône-Alpes - A80E, A80F",
+    "Lot 13 - Direction Rhône-Alpes - A80E",
+    "Lot 14 - Direction Rhône-Alpes - A80B",
+    "Lot 15 - Direction Rhône-Alpes - A80E",
+    "Lot 16 - Lot réservé - Viry-Châtillon (91)",
+    "Lot 17 - Lot réservé - Savigny-sur-Orge (91)",
+    "Lot 18 - Lot réservé - Paris (75)",
+    "Lot 2 - Direction Territoriale Grand Est",
+    "Lot 3 - Direction Territoriale Grand Ouest"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:846545-2026",
+   "source": "TED",
+   "source_id": "846545-2026",
+   "title": "ACCORD-CADRE TRAVAUX DIVERS SUR L'ENSEMBLE DES OPERATIONS DE LA SORGEM",
+   "buyer": "SORGEM",
+   "published": "2026-12-04",
+   "deadline": "2027-01-04T15:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/846545-2026",
+   "procedure_id": "be8c33ab-cedd-4682-a625-ce34ff49f049",
+   "description": "Accord-cadre à bons de commande pour une mission de travaux divers (entretien/débroussaillage, évacuations, nettoyage de voiries etc.). Le présent marché est alloti en 3 lots.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77310000",
+    "90500000",
+    "77341000",
+    "77211400",
+    "90513000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 2000000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Débroussaillage et entretien des espaces verts",
+    "Transport et évacuation de terres/déchets",
+    "Prestations diverses d'entretien, de signalisation et de sécurisation chantier"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
   }
  ]
 }

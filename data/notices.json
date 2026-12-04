@@ -112477,6 +112477,177 @@
     "Données, business intelligence et intelligence artificielle [Présentiel]"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-116920",
+   "source": "BOAMP",
+   "source_id": "26-116920",
+   "title": "Accord-cadre de services de supervision individuelle et collective pour l'accompagnement à la transformation des organisations",
+   "buyer": "Département de la Seine-Maritime",
+   "published": "2026-12-04",
+   "deadline": "2027-01-04T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116920",
+   "procedure_id": "c694c798-3ed9-47a6-abcd-541e27fbaa21",
+   "description": "La supervision est un dispositif d'accompagnement professionnel individuel ou collectif animé par un intervenant extérieur à la collectivité, permettant aux agents de prendre du recul sur leur pratique, d'analyser les situations rencontrées dans l'exercice de leurs missions et de développer leurs ressources professionnelles. Elle constitue un espace de réflexion, d'élaboration et de soutien ayant pour finalité de…",
+   "departments": [
+    "76"
+   ],
+   "regions": [
+    "Normandie"
+   ],
+   "cpv": [
+    "80530000",
+    "79998000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-115523"
+   ],
+   "summary": "",
+   "lots": [
+    "Travailleurs sociaux",
+    "Professionnels de santé (sage-femme, IDE…)",
+    "Psychologues",
+    "Personnels administratifs (ainsi que les encadrants)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-117691",
+   "source": "BOAMP",
+   "source_id": "26-117691",
+   "title": "Formations professionnelles pour les collaborateurs de la Plateforme des données de santé (article R.2123-1 3° du Code de la commande publique)",
+   "buyer": "Plateforme Des Donnees De Sante",
+   "published": "2026-12-04",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117691",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-113889"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:844815-2026",
+   "source": "TED",
+   "source_id": "844815-2026",
+   "title": "Fourniture de matériel de captation, de logiciels et de prestations de formation dans le cadre du CPER Bio Alternative",
+   "buyer": "Université de Bretagne Occidentale",
+   "published": "2026-12-04",
+   "deadline": "2027-01-14T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/844815-2026",
+   "procedure_id": "fbbc5b76-3112-4689-8337-fd287235030f",
+   "description": "Fourniture de matériel de captation, de logiciels et de prestations de formation dans le cadre du CPER Bio Alternative pour la création du laboratoire virtuel LEGO IMMERSION",
+   "departments": [],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "48900000",
+    "72212322",
+    "80531200",
+    "33120000",
+    "48320000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Supplies",
+    "Services"
+   ],
+   "estimated_value": 71000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Matériel de captation comportementale",
+    "Solution de création de contenus interactifs en réalité mixte",
+    "Solution de création de contenus interactifs en réalité virtuelle",
+    "Développement de contenus interactifs sur mesure",
+    "Formation d'acculturation aux équipements immersifs",
+    "Formation à la captation 360°"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:844893-2026",
+   "source": "TED",
+   "source_id": "844893-2026",
+   "title": "Accord-cadre de services de supervision individuelle et collective pour l'accompagnement à la transformation des organisations",
+   "buyer": "Département de la Seine-Maritime",
+   "published": "2026-12-04",
+   "deadline": "2027-01-04T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/844893-2026",
+   "procedure_id": "c694c798-3ed9-47a6-abcd-541e27fbaa21",
+   "description": "La supervision est un dispositif d'accompagnement professionnel individuel ou collectif animé par un intervenant extérieur à la collectivité, permettant aux agents de prendre du recul sur leur pratique, d'analyser les situations rencontrées dans l'exercice de leurs missions et de développer leurs ressources professionnelles. Elle constitue un espace de réflexion, d'élaboration et de soutien ayant pour finalité de…",
+   "departments": [],
+   "regions": [
+    "Normandie"
+   ],
+   "cpv": [
+    "80530000",
+    "79998000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Travailleurs sociaux",
+    "Professionnels de santé (sage-femme, IDE…)",
+    "Psychologues",
+    "Personnels administratifs (ainsi que les encadrants)"
+   ],
+   "updated": ""
   }
  ]
 }
