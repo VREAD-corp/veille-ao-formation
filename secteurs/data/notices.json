@@ -145044,6 +145044,91 @@
    ]
   },
   {
+   "id": "boamp:26-117786",
+   "source": "BOAMP",
+   "source_id": "26-117786",
+   "title": "PRESTATIONS DE SECURITE INCENDIE POUR LE CENTRE HOSPITALIER COMMINGES PYRENEES",
+   "buyer": "31 CHU",
+   "published": "2026-12-04",
+   "deadline": "2027-01-06T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117786",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "31"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "75251110"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138",
+    "332"
+   ]
+  },
+  {
+   "id": "boamp:26-117928",
+   "source": "BOAMP",
+   "source_id": "26-117928",
+   "title": "Réalisation des opérations du plan annuel de gestion des plantes exotiques envahissantes du bassin versant des Dranses et de l'Est lémanique",
+   "buyer": "Syndicat Intercommunal d'Aménagement du Chablais",
+   "published": "2026-12-04",
+   "deadline": "2027-01-20T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117928",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "74"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116",
+    "274"
+   ]
+  },
+  {
    "id": "ted:843230-2026",
    "source": "TED",
    "source_id": "843230-2026",
