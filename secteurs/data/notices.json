@@ -145571,6 +145571,540 @@
     "espaces-verts"
    ],
    "descriptors": []
+  },
+  {
+   "id": "boamp:26-117254",
+   "source": "BOAMP",
+   "source_id": "26-117254",
+   "title": "Nettoyage des locaux de la SEPD - Port de Calais et Boulogne sur mer",
+   "buyer": "Société d'Exploitation des Ports du Détroit",
+   "published": "2026-12-05",
+   "deadline": "2027-01-15T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117254",
+   "procedure_id": "0689ac3c-c2b9-4ede-9bf8-74d0a8e3bb3a",
+   "description": "L'accord-cadre sera exécuté par la conclusion de marchés subséquents et l'émission de bons de commande dans les conditions du cahier des charges. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction",
+   "departments": [
+    "62"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 7400000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Nettoyage locaux Port de Calais",
+    "Nettoyage vitrerie Port de Calais",
+    "Nettoyage locaux et vitrerie Port de Boulogne sur mer"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-117256",
+   "source": "BOAMP",
+   "source_id": "26-117256",
+   "title": "Voiries communautaires dans les Communes de la CCCE - Entretien des espaces verts - Taille des plantations - Période 2027-2030",
+   "buyer": "C de Cattenom et Environs",
+   "published": "2026-12-05",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117256",
+   "procedure_id": "3b847f75-efd5-447c-98cb-4ff23184244e",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Il s'agit d'entretenir les espaces verts, arbres et arbustes des voiries d'intérêt communautaire (VICC) de la CCCE",
+   "departments": [
+    "57"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "77310000",
+    "77342000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1200000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien des Espaces verts",
+    "Taille"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-117314",
+   "source": "BOAMP",
+   "source_id": "26-117314",
+   "title": "Nettoyage des bâtiments d'hébergements, vitrerie et blanchisserie de l'INTEFP",
+   "buyer": "INTEFP",
+   "published": "2026-12-05",
+   "deadline": "2027-01-09T18:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117314",
+   "procedure_id": "8950c0a2-a12d-445d-b5e3-1cb0bab4c063",
+   "description": "Nettoyage des bâtiments d'hébergements, vitreries et blanchisserie de l'INTEFP",
+   "departments": [
+    "69"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90911000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 575000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-117316",
+   "source": "BOAMP",
+   "source_id": "26-117316",
+   "title": "Désherbage de la voirie et des espaces publics",
+   "buyer": "Mairie de Brive",
+   "published": "2026-12-05",
+   "deadline": "2027-01-07T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117316",
+   "procedure_id": "28b7be51-4ce9-461e-8d25-b4765298931f",
+   "description": "Prestation de service pour le désherbage par quartier géographique de la voirie et des espaces publics de la commune de Brive La Gaillarde Marché à bons de commande passé en 2027 reconductible en 2028, 2029, et 2030 Lot 1 maxi annuel 95 000 euro(s) HT/Lot 2 maxi annuel 125 000 euro(s) HT/Lot 3 maxi annuel 80 000 euro(s) HT Ce marché est exclusivement réservé aux Structures d'Insertion par l'Activité Economique…",
+   "departments": [
+    "19"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "77312100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 265000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n°1 Désherbage des quartiers n°4-5-15-16",
+    "Lot n°2 Désherbage des quartiers n°2-3-6-7-10-11-13-14",
+    "Lot n°3 Désherbage des quartiers n°8-9-10-11-12-17"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-117319",
+   "source": "BOAMP",
+   "source_id": "26-117319",
+   "title": "NETTOYAGE DES PARTIES COMMUNES DE L'ENSEMBLE DES RÉSIDENCES DE L'OPH 05",
+   "buyer": "OPH 05",
+   "published": "2026-12-05",
+   "deadline": "2027-01-06T11:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117319",
+   "procedure_id": "52eb4d00-5ab6-454e-b056-076aeb3b1c9d",
+   "description": "L'objet du présent marché est la réalisation de prestations de nettoyage hebdomadaire des parties communes de l'ensemble des résidences gérées par l'Office Public de l'Habitat des Hautes-Alpes (OPH 05). Ces prestations visent à garantir un environnement propre, hygiénique et agréable pour les résidents, tout en préservant l'intégrité des surfaces et équipements traités",
+   "departments": [
+    "05"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "90911200",
+    "90911300",
+    "90911100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "BRIANCON - GUISANE",
+    "BRIANCON - CLAREE",
+    "GUILLESTRE - QUEYRAS",
+    "ARGENTIEROIS",
+    "EMBRUNAIS",
+    "CHORGES - GAP NORD",
+    "GAP 1",
+    "GAP 2",
+    "GAP 3",
+    "GAP - TALLARD - LA SAULCE",
+    "CHAMPSAUR - VALGAUDEMAR",
+    "BUECH"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-117363",
+   "source": "BOAMP",
+   "source_id": "26-117363",
+   "title": "Marché de nettoyage des locaux, de la vitrerie ainsi que la fourniture des consommables sanitaires et l’évacuation des déchets",
+   "buyer": "FRANCE TRAVAIL - BFC",
+   "published": "2026-12-05",
+   "deadline": "2027-01-04T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117363",
+   "procedure_id": "21814f72-f38f-4e93-b703-6904fe8a35b1",
+   "description": "Marché de nettoyage des locaux, de la vitrerie ainsi que la fourniture des consommables sanitaires et l’évacuation des déchets pour les sites de la direction régionale Bourgogne – Franche-Comté de France Travail",
+   "departments": [
+    "21",
+    "25",
+    "39",
+    "58",
+    "70",
+    "71",
+    "89",
+    "90"
+   ],
+   "regions": [
+    "Bourgogne-Franche-Comté"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-114714"
+   ],
+   "summary": "",
+   "lots": [
+    "Marché de nettoyage des locaux, de la vitrerie ainsi que la fourniture des consommables sanitaires et l’évacuation des déchets pour les sites bourguignons de…",
+    "Marché de nettoyage des locaux, de la vitrerie ainsi que la fourniture des consommables sanitaires et l’évacuation des déchets pour les sites francs-comtois de…"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-117371",
+   "source": "BOAMP",
+   "source_id": "26-117371",
+   "title": "Prestation de nettoyage des bâtiments du Domaine de Chantilly",
+   "buyer": "Domaine de Chantilly - Fondation d'Aumale",
+   "published": "2026-12-05",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117371",
+   "procedure_id": "87d06b0f-89ac-459f-9c05-1e388a3b3e00",
+   "description": "Le présent marché a pour objet les prestations de nettoyage d’une partie des bâtiments du Domaine de Chantilly. Ces bâtiments, affectés à des fonctions muséales, administratives, pédagogiques et événementielles, accueillent ou non du public. Le détail des prestations attendues figure dans les documents techniques (CCTP et ses annexes).",
+   "departments": [
+    "60",
+    "75"
+   ],
+   "regions": [
+    "Hauts-de-France",
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-117378",
+   "source": "BOAMP",
+   "source_id": "26-117378",
+   "title": "Prestations de service de gardiennage, vidéosurveillance / télésurveillance et alarme anti-intrusion dans les bâtiments et sur le site de l’ancien CHU Nord d’Amiens, ainsi que des prestations d’alarme",
+   "buyer": "SPL Vallée idéale développement",
+   "published": "2026-12-05",
+   "deadline": "2027-01-07T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117378",
+   "procedure_id": "7dafc388-b9c8-4591-9cbb-5b4bf19a7632",
+   "description": "Accord-cadre mono-attributaire à bons de commande pour des prestations de service de gardiennage, vidéosurveillance / télésurveillance et alarme anti-intrusion dans les bâtiments et sur le site de l’ancien CHU Nord d’Amiens, ainsi que des prestations d’alarme anti-intrusion dans les pavillons situés aux 46, 52 et 56 rue Terral à Amiens.",
+   "departments": [
+    "80"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "79713000",
+    "79711000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138",
+    "415",
+    "5",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-117383",
+   "source": "BOAMP",
+   "source_id": "26-117383",
+   "title": "Mission de Responsable Unique de Sécurité - Pôle Social Simone Veil à Loches",
+   "buyer": "Conseil départemental d'Indre et Loire",
+   "published": "2026-12-05",
+   "deadline": "2027-01-15T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117383",
+   "procedure_id": "e18783b7-195e-45b1-bd57-384975cbfa5a",
+   "description": "Le contrat porte sur une mission de Responsable Unique de Sécurité pour le Pôle Social Simone Veil à Loches, hébergeant des services du Conseil départemental et de la Communauté de Communes Loches Sud Touraine. Le Responsable Unique de Sécurité sera responsable auprès des autorités publiques de toutes les demandes d'autorisation de travaux et de l'observation des conditions de sécurité pour l'ensemble de l'immeuble",
+   "departments": [
+    "37"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "79711000",
+    "79417000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 40000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "274",
+    "5",
+    "332"
+   ]
+  },
+  {
+   "id": "boamp:26-117386",
+   "source": "BOAMP",
+   "source_id": "26-117386",
+   "title": "PRESTATION DE NETTOYAGE DES LOCAUX DES SITES DU SMTVD",
+   "buyer": "Syndicat Martiniquais de Traitement et de Valorisation des Déchets",
+   "published": "2026-12-05",
+   "deadline": "2027-01-11T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117386",
+   "procedure_id": "5a149732-ecef-4fc6-9e46-e64b2e591fda",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent les prestations similaires envisagées. Prestations de nettoyage des locaux de tous les sites du SMTVD. Le marché compte 4 lots répartis suivant un allotissement géographique",
+   "departments": [
+    "972"
+   ],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "90919200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1",
+    "Lot 2",
+    "Lot 3",
+    "Lot 4"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-117455",
+   "source": "BOAMP",
+   "source_id": "26-117455",
+   "title": "Prestations d'entretien et de nettoyage des locaux, de vitrerie et services associés du Foyer Territorial de l'Enfance de Martinique (FTEM)",
+   "buyer": "Foyer Territorial de l'Enfance de Martinique",
+   "published": "2026-12-05",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117455",
+   "procedure_id": "2d9d7313-13bf-4a64-8e4e-70910bb9809f",
+   "description": "",
+   "departments": [
+    "972"
+   ],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "90919200",
+    "90911300",
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
   }
  ]
 }

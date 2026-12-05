@@ -112648,6 +112648,94 @@
     "Personnels administratifs (ainsi que les encadrants)"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-117245",
+   "source": "BOAMP",
+   "source_id": "26-117245",
+   "title": "Actions collectives de formation dans le cadre de campusAtlas « Ingénierie DevOps & Cloud Native »",
+   "buyer": "OPCO Atlas",
+   "published": "2026-12-05",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117245",
+   "procedure_id": "828cd38f-673c-4e36-a313-7e1ad5901ca4",
+   "description": "",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 - Ingénierie DevOps & Cloud Native - Hexagone - Classe virtuelle",
+    "Lot 2 - Ingénierie DevOps & Cloud Native - Hexagone - présentiel",
+    "Lot 3 - Ingénierie DevOps & Cloud Native - DROM 1",
+    "Lot 4 - Ingénierie DevOps & Cloud Native - DROM 2"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-117246",
+   "source": "BOAMP",
+   "source_id": "26-117246",
+   "title": "PRESTATIONS DE FORMATION LINGUISTIQUE, CIVIQUE ET POSITIONNEMENT LINGUISITIQUE ASSOCIES AU CONTRAT D’INTEGRATION REPUBLICAINE A LA REUNION",
+   "buyer": "OFFICE FRANCAIS DE L'IMMIGRATION ET DE L'INTEGRATION",
+   "published": "2026-12-05",
+   "deadline": "2026-12-23T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117246",
+   "procedure_id": "e706a64c-01c5-4edd-a11a-7c723e8ea221",
+   "description": "",
+   "departments": [
+    "75",
+    "974"
+   ],
+   "regions": [
+    "Outre-mer",
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80000000",
+    "80400000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 787500.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Formations linguistiques du contrat d’intégration républicaine à la Réunion",
+    "Formations civiques du contrat d’intégration républicaine à La Réunion",
+    "Positionnement linguistique dans le cadre du contrat d’intégration républicaine à La Réunion"
+   ],
+   "updated": ""
   }
  ]
 }

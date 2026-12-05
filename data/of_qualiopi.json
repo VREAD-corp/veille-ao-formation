@@ -2,88 +2,88 @@
  "source": "Liste publique des organismes de formation (L.6351-7-1 du Code du travail)",
  "dataset": "https://www.data.gouv.fr/datasets/582c8978c751df788ec0bb7e/",
  "licence": "Licence Ouverte / Open Licence (Etalab)",
- "extracted": "2026-11-11",
- "rows": 154954,
- "qualiopi_total": 44615,
+ "extracted": "2026-12-06",
+ "rows": 158141,
+ "qualiopi_total": 44836,
  "unplaced": 0,
  "regions": {
   "Auvergne-Rhône-Alpes": {
-   "declared": 21693,
-   "qualiopi": 5896
+   "declared": 22120,
+   "qualiopi": 5922
   },
   "Bourgogne-Franche-Comté": {
-   "declared": 4267,
-   "qualiopi": 1213
+   "declared": 4358,
+   "qualiopi": 1221
   },
   "Bretagne": {
-   "declared": 5764,
-   "qualiopi": 1611
+   "declared": 5884,
+   "qualiopi": 1613
   },
   "Centre-Val de Loire": {
-   "declared": 4282,
-   "qualiopi": 1077
+   "declared": 4346,
+   "qualiopi": 1079
   },
   "Corse": {
-   "declared": 532,
-   "qualiopi": 195
+   "declared": 543,
+   "qualiopi": 196
   },
   "Grand Est": {
-   "declared": 8331,
-   "qualiopi": 2462
+   "declared": 8462,
+   "qualiopi": 2470
   },
   "Hauts-de-France": {
-   "declared": 8106,
-   "qualiopi": 2386
+   "declared": 8336,
+   "qualiopi": 2397
   },
   "Normandie": {
-   "declared": 5338,
-   "qualiopi": 1399
+   "declared": 5422,
+   "qualiopi": 1397
   },
   "Nouvelle-Aquitaine": {
-   "declared": 12779,
-   "qualiopi": 3482
+   "declared": 13037,
+   "qualiopi": 3504
   },
   "Occitanie": {
-   "declared": 16380,
-   "qualiopi": 4218
+   "declared": 16568,
+   "qualiopi": 4226
   },
   "Outre-mer": {
-   "declared": 5680,
-   "qualiopi": 1640
+   "declared": 5785,
+   "qualiopi": 1651
   },
   "Pays de la Loire": {
-   "declared": 8739,
-   "qualiopi": 2235
+   "declared": 8920,
+   "qualiopi": 2239
   },
   "Provence-Alpes-Côte d'Azur": {
-   "declared": 12840,
-   "qualiopi": 3790
+   "declared": 13173,
+   "qualiopi": 3816
   },
   "Île-de-France": {
-   "declared": 40223,
-   "qualiopi": 13011
+   "declared": 41187,
+   "qualiopi": 13105
   }
  },
  "territories": {
   "Guadeloupe": {
-   "declared": 1287,
-   "qualiopi": 389
+   "declared": 1319,
+   "qualiopi": 394
   },
   "Guyane": {
-   "declared": 629,
-   "qualiopi": 163
+   "declared": 635,
+   "qualiopi": 166
   },
   "La Réunion": {
-   "declared": 2710,
-   "qualiopi": 687
+   "declared": 2750,
+   "qualiopi": 684
   },
   "Martinique": {
-   "declared": 875,
-   "qualiopi": 296
+   "declared": 899,
+   "qualiopi": 299
   },
   "Mayotte": {
-   "declared": 172,
-   "qualiopi": 102
+   "declared": 175,
+   "qualiopi": 105
   },
   "Saint-Pierre-et-Miquelon": {
    "declared": 7,
