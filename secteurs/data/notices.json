@@ -146105,6 +146105,374 @@
    "descriptors": [
     "239"
    ]
+  },
+  {
+   "id": "boamp:26-117523",
+   "source": "BOAMP",
+   "source_id": "26-117523",
+   "title": "Prestation de nettoyage des locaux du Siège de l'EPCI de Corse",
+   "buyer": "Etablissement Public du Commerce et de l'Industrie de Corse",
+   "published": "2026-12-06",
+   "deadline": "2026-12-28T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117523",
+   "procedure_id": "733033f8-3240-4945-8b84-a86b50acb8b7",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction",
+   "departments": [],
+   "regions": [],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 200000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-113642"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-117559",
+   "source": "BOAMP",
+   "source_id": "26-117559",
+   "title": "Entretien et gestion des espaces vert du Crous Bretagne",
+   "buyer": "CROUS de Rennes-Bretagne",
+   "published": "2026-12-06",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117559",
+   "procedure_id": "c7906ae6-48eb-4f39-9f54-e1b7bfe1c2e7",
+   "description": "Accord Cadre à Bons de Commande pour l’entretien et la gestion des espaces vert des cités universitaires, restaurants universitaires et bâtiments administratifs du Crous de Bretagne",
+   "departments": [
+    "22",
+    "29",
+    "35",
+    "56"
+   ],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 3140000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-117578",
+   "source": "BOAMP",
+   "source_id": "26-117578",
+   "title": "Marché de prestations d’entretien des espaces verts sur le site d’Inria Siège",
+   "buyer": "Inria - Service achats marchés",
+   "published": "2026-12-06",
+   "deadline": "2026-12-10T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117578",
+   "procedure_id": "5a204c85-eb0e-4c5f-a839-d26585982c5b",
+   "description": "Le présent marché a pour objet des prestations d’entretien des espaces verts sur le site d’Inria Siège à Rocquencourt.",
+   "departments": [
+    "78"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 200000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-107680"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-117599",
+   "source": "BOAMP",
+   "source_id": "26-117599",
+   "title": "LUTTE CONTRE LES NUISIBLESET MISSIONS DE SALUBRITÉ",
+   "buyer": "Ville de Courbevoie",
+   "published": "2026-12-06",
+   "deadline": "2026-12-10T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117599",
+   "procedure_id": "0876bd3a-37a4-4928-99d1-a976659a3980",
+   "description": "Le marché a pour objet la mission de lutte contre les nuisibles (insectes, arthropodes, rongeurs et autres animaux nuisibles) ainsi que certaines missions de salubrité pour l'ensemble du territoire communal, aussi bien à l'intérieur qu'à l'extérieur des bâtiments, sur le domaine public ou privé, y compris dans les parcs et jardins publics",
+   "departments": [
+    "92"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90923000",
+    "90922000",
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 420000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-101024",
+    "boamp:26-109283"
+   ],
+   "summary": "",
+   "lots": [
+    "Prestations de lutte contre les nuisibles (rongeurs, arthropodes et animaux dits nuisibles)",
+    "Traitement avec chasse animale (furets et chiens)",
+    "3 - Missions de désinfection de locaux, débarras et nettoyage"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "274",
+    "89"
+   ]
+  },
+  {
+   "id": "boamp:26-117679",
+   "source": "BOAMP",
+   "source_id": "26-117679",
+   "title": "Prestation de nettoyage des locaux et de la vitrerie des locaux d’ATLAS à Bordeaux",
+   "buyer": "OPCO ATLAS",
+   "published": "2026-12-06",
+   "deadline": "2027-01-13T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117679",
+   "procedure_id": "e3c5dff9-a119-4a76-b914-0dde9ea729c1",
+   "description": "Le présent marché concerne l'exécution des prestations de nettoyage des locaux, des vitreries et de traitement des déchets des locaux d'Atlas, situés Quai 8.2 - Bât. 2, 14 Allée Corail 33800 BORDEAUX au 6ème étage d'une surface de 178 m2 (10 personnes).",
+   "departments": [
+    "33",
+    "75"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine",
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90900000",
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-117686",
+   "source": "BOAMP",
+   "source_id": "26-117686",
+   "title": "MISSION DE NETTOYAGE D'UNE PARTIE DES LOCAUX DE LA COMMUNE DE LA GRAND'CROIX (42320)",
+   "buyer": "Mairie La Grand'Croix",
+   "published": "2026-12-06",
+   "deadline": "2026-12-21T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117686",
+   "procedure_id": "b3063bf4-c474-4753-b73b-67a9555ef2dc",
+   "description": "Les prestations consistent à la mise en oeuvre d'un ensemble d'opérations régulières ou ponctuelles de nettoyage conformes aux préconisations et descriptions du cahier des charges techniques en vue de maintenir des locaux propres",
+   "departments": [
+    "42"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90910000",
+    "90900000",
+    "90911000",
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 600000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-109473"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-117687",
+   "source": "BOAMP",
+   "source_id": "26-117687",
+   "title": "Nettoyage des quartiers de la ville d'Allonnes - Durée de 4 ans",
+   "buyer": "Le Mans Métropole",
+   "published": "2026-12-06",
+   "deadline": "2027-01-12T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117687",
+   "procedure_id": "e43472a2-c438-478b-932f-85a9e0ebb0ad",
+   "description": "Accord-cadre à bons de commande avec un montant minimum de 300 000 euro(s) H.T. et un montant maximum de 600 000 euro(s) H.T. Les prestations sont réglées par des prix unitaires. Délai maximum d'exécution des bons de commande : 12 mois",
+   "departments": [
+    "72"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 465000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "240"
+   ]
+  },
+  {
+   "id": "boamp:26-117736",
+   "source": "BOAMP",
+   "source_id": "26-117736",
+   "title": "PRESTATIONS DE NETOYAGE ET ENTRETIEN DES BATIMENTS COMMUNAUX DE LA VILLE DE FOURMIES",
+   "buyer": "Commune de Fourmies (59)",
+   "published": "2026-12-06",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117736",
+   "procedure_id": "7acad0b9-b8e9-4e91-bb68-e7cc53ba6d83",
+   "description": "Le présent marché vise à la conclusion d'un marché de prestations de service pour le Nettoyage et l'entretien des bâtiments communaux. La description des prestations, la nature et les spécificités techniques des travaux sont décrites au Cahier des Clauses Administratives Particulières CCAP et au Cahier des Clauses Techniques Particulières CCTP. Il prend la forme d'un accord-cadre mono-attributaire à bons de commande…",
+   "departments": [
+    "59"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "90900000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 300000.0,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
   }
  ]
 }
