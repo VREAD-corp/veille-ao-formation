@@ -112736,6 +112736,162 @@
     "Positionnement linguistique dans le cadre du contrat d’intégration républicaine à La Réunion"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-117929",
+   "source": "BOAMP",
+   "source_id": "26-117929",
+   "title": "REALISATION DE PRESTATIONS D’EXPERTISE, DE CONSEIL, ET D’ACCOMPAGNEMENT DU GIP SESAN ET DE SES ADHERENTS EN MATIERE DE CONTINUITE D’ACTIVITE – PAR DES EXPERTS EXPERIMENTES DU SECTEUR DE LA SANTE (SANI",
+   "buyer": "GIP SESAN",
+   "published": "2026-12-06",
+   "deadline": "2027-01-08T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117929",
+   "procedure_id": "27536593-15fd-4df3-b1b6-a02c00a172bb",
+   "description": "REALISATION DE PRESTATIONS D’EXPERTISE, DE CONSEIL, ET D’ACCOMPAGNEMENT DU GIP SESAN ET DE SES ADHERENTS EN MATIERE DE CONTINUITE D’ACTIVITE – PAR DES EXPERTS EXPERIMENTES DU SECTEUR DE LA SANTE (SANITAIRE ET MEDICO-SOCIAL.). Il s'agit d'un accord-cadre à bon de commandes sans minimum et avec maximum d'une durée initiale de 2 ans renouvelable 2 fois par période successive de 12 mois sans que la durée maximale ne…",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79411000",
+    "80511000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 500000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:847578-2026",
+   "source": "TED",
+   "source_id": "847578-2026",
+   "title": "Actions collectives de formation dans le cadre de campusAtlas « Ingénierie DevOps & Cloud Native »",
+   "buyer": "OPCO Atlas",
+   "published": "2026-12-07",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/847578-2026",
+   "procedure_id": "828cd38f-673c-4e36-a313-7e1ad5901ca4",
+   "description": "Actions collectives de formation dans le cadre de campusAtlas « Ingénierie DevOps & Cloud Native »",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 - Ingénierie DevOps & Cloud Native - Hexagone - Classe virtuelle",
+    "Lot 2 - Ingénierie DevOps & Cloud Native - Hexagone - présentiel",
+    "Lot 3 - Ingénierie DevOps & Cloud Native - DROM 1",
+    "Lot 4 - Ingénierie DevOps & Cloud Native - DROM 2"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:848897-2026",
+   "source": "TED",
+   "source_id": "848897-2026",
+   "title": "Prestations globales en prévention et accompagnement de la gestion des Risques Psychosociaux",
+   "buyer": "Constructys Siège",
+   "published": "2026-12-07",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/848897-2026",
+   "procedure_id": "6c59ae6c-d5cd-498f-addb-088c739285b4",
+   "description": "Le présent marché a pour objet la mise en oeuvre de prestations d'accompagnement à la prévention et à la gestion des risques psychosociaux pour les collaborateurs de Constructys. La procédure de passation utilisée est la procédure d'appel d'offres ouvert conformément à l'article L.2124-2 ainsi qu'aux articles R.2124-1, R.2124-2, R.2161-2 et R.2161-4 du code de la commande publique. Le marché public issu de la…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "71317210",
+    "79998000",
+    "80511000",
+    "85121270"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:849080-2026",
+   "source": "TED",
+   "source_id": "849080-2026",
+   "title": "PRESTATIONS DE FORMATION LINGUISTIQUE, CIVIQUE ET POSITIONNEMENT LINGUISITIQUE ASSOCIES AU CONTRAT D’INTEGRATION REPUBLICAINE A LA REUNION",
+   "buyer": "OFFICE FRANCAIS DE L'IMMIGRATION ET DE L'INTEGRATION",
+   "published": "2026-12-07",
+   "deadline": "2026-12-23T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/849080-2026",
+   "procedure_id": "e706a64c-01c5-4edd-a11a-7c723e8ea221",
+   "description": "PRESTATIONS DE FORMATION LINGUISTIQUE, CIVIQUE ET POSITIONNEMENT LINGUISITIQUE ASSOCIES AU CONTRAT D’INTEGRATION REPUBLICAINE A LA REUNION",
+   "departments": [],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "80000000",
+    "80400000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 787500.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Formations linguistiques du contrat d’intégration républicaine à la Réunion",
+    "Formations civiques du contrat d’intégration républicaine à La Réunion",
+    "Positionnement linguistique dans le cadre du contrat d’intégration républicaine à La Réunion"
+   ],
+   "updated": ""
   }
  ]
 }
