@@ -146766,6 +146766,52 @@
    ]
   },
   {
+   "id": "boamp:26-118083",
+   "source": "BOAMP",
+   "source_id": "26-118083",
+   "title": "Marche Des Prestations De Nettoyage Des Locaux Et De La Vitrerie Du Syndicat Des Mobilites De Touraine",
+   "buyer": "Syndicat des Mobilités de Touraine",
+   "published": "2026-12-07",
+   "deadline": "2027-01-06T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118083",
+   "procedure_id": null,
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Il est conclu pour une période initiale de 2 ans. La durée total de l'accord-cadre est de 4 ans L'accord-cadre est conclu à compter de la date de notification du contrat. Le début de l'exécution des prestations est marqué par le bon de commande fixant début des prestations. Il s'agit du marché de nettoyage pour les sites relevant du SMT (le plateau du…",
+   "departments": [
+    "37"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "274",
+    "363"
+   ]
+  },
+  {
    "id": "ted:846753-2026",
    "source": "TED",
    "source_id": "846753-2026",

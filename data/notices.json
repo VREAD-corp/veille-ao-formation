@@ -112775,6 +112775,170 @@
    "updated": ""
   },
   {
+   "id": "boamp:26-118047",
+   "source": "BOAMP",
+   "source_id": "26-118047",
+   "title": "Achats de prestations de formation sur le thème \"Propreté de l'espace public\" pour la délégation Hauts-de-France du Cnfpt",
+   "buyer": "Cnfpt - Délégation Hauts de France",
+   "published": "2026-12-07",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118047",
+   "procedure_id": null,
+   "description": "Cette mise en concurrence fait suite à la déclaration sans suite du lot « nettoiement de l'espace public » lors d'une précédente consultation sur la thématique objet du marché",
+   "departments": [
+    "59"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-118159",
+   "source": "BOAMP",
+   "source_id": "26-118159",
+   "title": "Mise en place d’une action de formation : SUPERVISION au CAMSP de THIONVILLE",
+   "buyer": "CHR METZ-THIONVILLE",
+   "published": "2026-12-07",
+   "deadline": "2026-12-29T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118159",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "54",
+    "57"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-118272",
+   "source": "BOAMP",
+   "source_id": "26-118272",
+   "title": "FORMATIONS_AMI_IFS",
+   "buyer": "Rectorat d'Aix-Marseille",
+   "published": "2026-12-07",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118272",
+   "procedure_id": null,
+   "description": "Réalisation de prestations de formation à destination des équipes éducatives composées d’enseignants, animateurs et personnels municipaux des écoles marseillaises ayant déposé un projet partenarial dans le cadre de l’appel à manifestation d’intérêt Innovation dans la forme scolaire (AMI IFS) « Les temps de l’enfant »porté par la DSDEN 13.",
+   "departments": [
+    "04",
+    "05",
+    "06",
+    "13",
+    "83",
+    "84"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "1- Formations sur le bien-être et la prise en charge des enfants à besoins particuliers sur tous les temps de l’enfant",
+    "2- formations concernant l’aménagement, l’entretien et l’animation d’un jardin pédagogique sur tous les temps de l’enfant ;",
+    "3- Formations concernant la construction et l’animation d’un projet éducatif autour de l’éducation au développement durable (EDD)",
+    "4- Formations à l’animation d’un projet éducatif visant l’amélioration du climat scolaire",
+    "5- Formations à l’animation d’un espace dédié aux jeux : ludopédagogie, aménagement de l’espace, déclinaison des activités sur les différents temps de…",
+    "6- Formations à l’animation d’activités artistiques et culturelles réalisées en extérieur",
+    "7- Formations à l’animation d’une chorale sur tous les temps de l’enfant",
+    "8- Formations à l’animation d’activités sportives inclusives dans le cadre d’un projet partenarial",
+    "9- Formations à l’animation de jeux et activités sportives favorisant la coopération sur tous les temps de l’enfant",
+    "10- Formations à la prévention des violences éducatives ordinaires en milieu scolaire"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-118302",
+   "source": "BOAMP",
+   "source_id": "26-118302",
+   "title": "Conception Et Correction De Sujets D'Epreuves Pour Divers Concours",
+   "buyer": "Centre Hospitalier Annecy Genevois",
+   "published": "2026-12-07",
+   "deadline": "2027-01-07T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118302",
+   "procedure_id": null,
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Le contrat est susceptible d'être reconduit dans les conditions du cahier des charges. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction. Le présent marché concerne des prestations de conception et correction de sujets d'épreuves d'admissibilité et…",
+   "departments": [
+    "74"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "79821100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
    "id": "ted:847578-2026",
    "source": "TED",
    "source_id": "847578-2026",
