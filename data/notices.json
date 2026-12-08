@@ -113056,6 +113056,253 @@
     "Positionnement linguistique dans le cadre du contrat d’intégration républicaine à La Réunion"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-118043",
+   "source": "BOAMP",
+   "source_id": "26-118043",
+   "title": "ACCOMPAGNEMENT MANAGERIAL POUR LES BESOINS DU DEPARTEMENT DE LA SARTHE",
+   "buyer": "Département de la Sarthe",
+   "published": "2026-12-08",
+   "deadline": "2027-01-07T11:30",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118043",
+   "procedure_id": "15d7199a-b640-4e17-a9c5-b97d0b030269",
+   "description": "Les prestations feront l'objet de 3 accords-cadres mono-attributaires sans minimum, avec maximum, exécutés par émission de bons de commande suivant la définition des articles R2162-2, R2162-4 à R2162-6, R2162-13 et R2162-14 du Code de la Commande Publique. Cette démarche vise à professionnaliser les managers dans un contexte propre au département de la Sarthe (les managers nouveaux entrants et tous les managers déjà…",
+   "departments": [
+    "72"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 410000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Accompagnement au développement et à l'approfondissement de compétences managériales",
+    "Accompagnement individuel (coaching)",
+    "Accompagnement collectif et interpersonnel des relations de travail (régulation d'équipe, gestion de conflits, co-développement …)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:851236-2026",
+   "source": "TED",
+   "source_id": "851236-2026",
+   "title": "Réalisation de formations pour la préparation aux concours de la filière technique et formation pour la préparation des jurys",
+   "buyer": "PFC OUEST",
+   "published": "2026-12-08",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/851236-2026",
+   "procedure_id": "1af06e89-f974-4ffc-9903-e53a1362452d",
+   "description": "Réalisation de formations pour la préparation aux concours de la filière technique et formation pour la préparation des jurys",
+   "departments": [
+    "35"
+   ],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 3000000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Préparation à l’écrit d’un concours interne ou examen professionnel de filière technique (épreuve d’admissibilité)",
+    "Préparation à la rédaction d’un dossier de recrutement du dispositif BOETH ou d’un concours interne ou examen professionnel de filière technique (épreuve…",
+    "Préparation à l’oral d’un recrutement du dispositif BOETH ou d’un concours interne ou examen professionnel de filière technique (épreuve d’admission)",
+    "Espace documentaire pour la préparation d’un concours interne ou examen professionnel de filière technique",
+    "Plateforme d’autoformation à l’expression écrite",
+    "Formation de professionnalisation de membres de jurys",
+    "Préparation, organisation des jurys blancs et coaching pour l’accès au grade des attachés principaux de l’administration de l’état (APAE)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:851355-2026",
+   "source": "TED",
+   "source_id": "851355-2026",
+   "title": "REALISATION DE PRESTATIONS D’EXPERTISE, DE CONSEIL, ET D’ACCOMPAGNEMENT DU GIP SESAN ET DE SES ADHERENTS EN MATIERE DE CONTINUITE D’ACTIVITE – PAR DES EXPERTS EXPERIMENTES DU SECTEUR DE LA SANTE (SANITAIRE ET MEDICO-SOCIAL.)",
+   "buyer": "GIP SESAN",
+   "published": "2026-12-08",
+   "deadline": "2027-01-08T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/851355-2026",
+   "procedure_id": "27536593-15fd-4df3-b1b6-a02c00a172bb",
+   "description": "REALISATION DE PRESTATIONS D’EXPERTISE, DE CONSEIL, ET D’ACCOMPAGNEMENT DU GIP SESAN ET DE SES ADHERENTS EN MATIERE DE CONTINUITE D’ACTIVITE – PAR DES EXPERTS EXPERIMENTES DU SECTEUR DE LA SANTE (SANITAIRE ET MEDICO-SOCIAL.). Il s'agit d'un accord-cadre à bon de commandes sans minimum et avec maximum d'une durée initiale de 2 ans renouvelable 2 fois par période successive de 12 mois sans que la durée maximale ne…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79411000",
+    "80511000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 500000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:851419-2026",
+   "source": "TED",
+   "source_id": "851419-2026",
+   "title": "Système d'acquisition dynamique (SAD) Pour la formation professionnelle des agents du groupe bordeaux Métropole énergies (BME)",
+   "buyer": "Bordeaux Métropole Energies",
+   "published": "2026-12-08",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/851419-2026",
+   "procedure_id": "0b006d32-30f2-408e-a6d5-cda4d251da6c",
+   "description": "La consultation porte sur la formation professionnelle des agents de BME et des entités bénéficiaires du groupe BME",
+   "departments": [],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "80530000",
+    "80550000",
+    "80411100",
+    "80531200",
+    "80533100",
+    "80532000"
+   ],
+   "procedure": "Procédure restreinte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Santé - Sécurité - Prévention - Réglementaire",
+    "Habilitations électriques",
+    "Permis et conduite d'engins",
+    "Soudage et assemblage",
+    "Management, développement professionnel et compétences comportementales",
+    "Numérique - Bureautique et systèmes d'information",
+    "Energie : Marché, dispositifs et projets",
+    "Communication",
+    "Ressources humaines (DRH)",
+    "Diagnostic technique énergétique (DTE)",
+    "Finance et Juridique"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:851520-2026",
+   "source": "TED",
+   "source_id": "851520-2026",
+   "title": "FormationsC5",
+   "buyer": "Société nationale SNCF",
+   "published": "2026-12-08",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/851520-2026",
+   "procedure_id": "01b6e371-3779-46ec-b7cb-af21da40ff58",
+   "description": "FormationsC5",
+   "departments": [
+    "93"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80510000"
+   ],
+   "procedure": "Procédure négociée avec mise en concurrence",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:853548-2026",
+   "source": "TED",
+   "source_id": "853548-2026",
+   "title": "ACCOMPAGNEMENT MANAGERIAL POUR LES BESOINS DU DEPARTEMENT DE LA SARTHE",
+   "buyer": "Département de la Sarthe",
+   "published": "2026-12-08",
+   "deadline": "2027-01-07T11:30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/853548-2026",
+   "procedure_id": "15d7199a-b640-4e17-a9c5-b97d0b030269",
+   "description": "Les prestations feront l'objet de 3 accords-cadres mono-attributaires sans minimum, avec maximum, exécutés par émission de bons de commande suivant la définition des articles R2162-2, R2162-4 à R2162-6, R2162-13 et R2162-14 du Code de la Commande Publique. Cette démarche vise à professionnaliser les managers dans un contexte propre au département de la Sarthe (les managers nouveaux entrants et tous les managers déjà…",
+   "departments": [],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 410000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Accompagnement au développement et à l'approfondissement de compétences managériales",
+    "Accompagnement individuel (coaching)",
+    "Accompagnement collectif et interpersonnel des relations de travail (régulation d'équipe, gestion de conflits, co-développement …)"
+   ],
+   "updated": ""
   }
  ]
 }
