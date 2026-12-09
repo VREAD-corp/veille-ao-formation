@@ -113099,6 +113099,49 @@
    "updated": ""
   },
   {
+   "id": "boamp:26-118577",
+   "source": "BOAMP",
+   "source_id": "26-118577",
+   "title": "Realisation D'Actions De Formation Sur Le Theme \"Culture Et Animation Manageriale\" (T3h) Pour Le Compte De La Delegation Centre-Val De Loire Du Cnfpt",
+   "buyer": "Cnfpt - Délégation Centre Val de Loire",
+   "published": "2026-12-08",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118577",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "18",
+    "28",
+    "36",
+    "37",
+    "41",
+    "45"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
    "id": "ted:851236-2026",
    "source": "TED",
    "source_id": "851236-2026",
@@ -113301,6 +113344,135 @@
     "Accompagnement au développement et à l'approfondissement de compétences managériales",
     "Accompagnement individuel (coaching)",
     "Accompagnement collectif et interpersonnel des relations de travail (régulation d'équipe, gestion de conflits, co-développement …)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:854076-2026",
+   "source": "TED",
+   "source_id": "854076-2026",
+   "title": "QUALIF EMPLOI PROGRAMME 2027",
+   "buyer": "Région Bretagne",
+   "published": "2026-12-09",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/854076-2026",
+   "procedure_id": "7e8455dc-f407-48fd-b83e-7766640ace6b",
+   "description": "Cette consultation a pour objet la réalisation de formations qualifiantes dans le cadre du dispositif QUALIF Emploi programme 2027-2029. QUALIF Emploi Programme est un dispositif de formation qui s’adresse aux personnes en recherche d’emploi souhaitant acquérir des compétences professionnelles et obtenir une certification favorisant leur insertion durable dans l’emploi. Il vise à répondre aux besoins en compétences…",
+   "departments": [],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Chef.fe d'entreprise agricole (orientation Polyculture élevage)",
+    "Chef.fe d'entreprise agricole (orientation Polyculture élevage) - A distance",
+    "Ouvrier.ère agricole (métiers de la polyculture élevage) - CQP",
+    "Ouvrier.ère agricole (métiers de la polyculture élevage) - CAPA",
+    "Métiers de l'apiculture et de la viticulture",
+    "Autoconstructeur.ice d'équipements adaptés à l'agroécologie",
+    "Horticulteur·rice- Côtes-d'Armor et Ille-et-Vilaine",
+    "Horticulteur·rice- Finistère et Morbihan",
+    "Chef.fe d'entreprise agricole (orientation horticulture- maraichage)",
+    "Chef.fe d'entreprise agricole (orientation horticulture-maraichage)",
+    "Ouvrier.ère agricole (métiers de l'horticulture)",
+    "Métiers du paysage (Ouvrier.ère et technicien·ne)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:855761-2026",
+   "source": "TED",
+   "source_id": "855761-2026",
+   "title": "Prestations de formation linguistique pour le personnel français et italien de la société TELT",
+   "buyer": "TUNNEL EURALPIN LYON TURIN SAS",
+   "published": "2026-12-09",
+   "deadline": "2026-12-22T10:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/855761-2026",
+   "procedure_id": "25b99752-641b-409a-83b9-e27dcc55e2d0",
+   "description": "Dans le cadre du projet de nouvelle liaison ferroviaire Lyon- Turin, la société TELT, en tant qu'entité adjudicatrice, est le promoteur public responsable des travaux de réalisation et de la gestion de la section transfrontalière de la future infrastructure. Le présent marché public a pour objet la réalisation de prestations de formation linguistique pour le personnel français et italien de la société TELT. Ces…",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "80580000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Cours de langue italienne en distanciel",
+    "Cours de langue française en distanciel",
+    "Cours intensifs de langue italienne en présentiel à Turin",
+    "Cours intensifs de langue française en présentiel à Chambéry"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:855775-2026",
+   "source": "TED",
+   "source_id": "855775-2026",
+   "title": "M2026-19-M-S Marché d'accompagnement managérial et formation RPS pour les établissements de l'UGECAM Centre et ALPC",
+   "buyer": "UGECAM",
+   "published": "2026-12-09",
+   "deadline": "2027-01-18T10:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/855775-2026",
+   "procedure_id": "91dd802e-b2fa-48d6-b0b9-90d219674252",
+   "description": "Le présent marché a pour objet de développer et sécuriser les pratiques et compétences managériales à travers un accompagnement des directeurs et managers des établissements sanitaires et médico-sociaux des UGECAM Centre et UGECAM Auvergne Limousin Poitou-Charentes, ainsi que la formation de l'ensemble des salariés aux risques psychosociaux.",
+   "departments": [],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "80511000",
+    "79414000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 279000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "LOT 1 - DIAGNOSTIC ET ALIGNEMENT",
+    "LOT 2 - DEVELOPPEMENT DES COMPETENCES MANAGERIALES",
+    "LOT 3 - ACCOMPAGNEMENT INDIVIDUEL CIBLE",
+    "LOT 4 - ANCRAGE, CAPITALISATION ET PERENNISATION",
+    "LOT 5 - FORMATION RPS"
    ],
    "updated": ""
   }
