@@ -113348,6 +113348,150 @@
    "updated": ""
   },
   {
+   "id": "boamp:26-118331",
+   "source": "BOAMP",
+   "source_id": "26-118331",
+   "title": "QUALIF EMPLOI PROGRAMME 2027",
+   "buyer": "Région Bretagne",
+   "published": "2026-12-09",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118331",
+   "procedure_id": "7e8455dc-f407-48fd-b83e-7766640ace6b",
+   "description": "Cette consultation a pour objet la réalisation de formations qualifiantes dans le cadre du dispositif QUALIF Emploi programme 2027-2029. QUALIF Emploi Programme est un dispositif de formation qui s’adresse aux personnes en recherche d’emploi souhaitant acquérir des compétences professionnelles et obtenir une certification favorisant leur insertion durable dans l’emploi. Il vise à répondre aux besoins en compétences…",
+   "departments": [
+    "22",
+    "29",
+    "35",
+    "56"
+   ],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-95561",
+    "boamp:26-97892",
+    "boamp:26-104395"
+   ],
+   "summary": "",
+   "lots": [
+    "Chef.fe d'entreprise agricole (orientation Polyculture élevage)",
+    "Chef.fe d'entreprise agricole (orientation Polyculture élevage) - A distance",
+    "Ouvrier.ère agricole (métiers de la polyculture élevage) - CQP",
+    "Ouvrier.ère agricole (métiers de la polyculture élevage) - CAPA",
+    "Métiers de l'apiculture et de la viticulture",
+    "Autoconstructeur.ice d'équipements adaptés à l'agroécologie",
+    "Horticulteur·rice- Côtes-d'Armor et Ille-et-Vilaine",
+    "Horticulteur·rice- Finistère et Morbihan",
+    "Chef.fe d'entreprise agricole (orientation horticulture- maraichage)",
+    "Chef.fe d'entreprise agricole (orientation horticulture-maraichage)",
+    "Ouvrier.ère agricole (métiers de l'horticulture)",
+    "Métiers du paysage (Ouvrier.ère et technicien·ne)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-118406",
+   "source": "BOAMP",
+   "source_id": "26-118406",
+   "title": "M2026-19-M-S Marché d'accompagnement managérial et formation RPS pour les établissements de l'UGECAM Centre et ALPC",
+   "buyer": "UGECAM",
+   "published": "2026-12-09",
+   "deadline": "2027-01-18T10:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118406",
+   "procedure_id": "91dd802e-b2fa-48d6-b0b9-90d219674252",
+   "description": "Le présent marché a pour objet de développer et sécuriser les pratiques et compétences managériales à travers un accompagnement des directeurs et managers des établissements sanitaires et médico-sociaux des UGECAM Centre et UGECAM Auvergne Limousin Poitou-Charentes, ainsi que la formation de l'ensemble des salariés aux risques psychosociaux.",
+   "departments": [
+    "28",
+    "37",
+    "45",
+    "87"
+   ],
+   "regions": [
+    "Centre-Val de Loire",
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "80511000",
+    "79414000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 279000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "LOT 1 - DIAGNOSTIC ET ALIGNEMENT",
+    "LOT 2 - DEVELOPPEMENT DES COMPETENCES MANAGERIALES",
+    "LOT 3 - ACCOMPAGNEMENT INDIVIDUEL CIBLE",
+    "LOT 4 - ANCRAGE, CAPITALISATION ET PERENNISATION",
+    "LOT 5 - FORMATION RPS"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-118960",
+   "source": "BOAMP",
+   "source_id": "26-118960",
+   "title": "Animation de la formation \"Titre Professionnel commis de cuisine \" pour le MiAM de la CMA Hauts-de-France",
+   "buyer": "CMAR Hauts de France",
+   "published": "2026-12-09",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118960",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "59"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
    "id": "ted:854076-2026",
    "source": "TED",
    "source_id": "854076-2026",
