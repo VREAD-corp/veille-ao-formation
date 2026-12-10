@@ -113619,6 +113619,297 @@
     "LOT 5 - FORMATION RPS"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-118904",
+   "source": "BOAMP",
+   "source_id": "26-118904",
+   "title": "Action visant à lever les freins liés à la maîtrise de la langue française afin de favoriser l'autonomie sociale, professionnelle et administrative des bénéficiaires.",
+   "buyer": "Département de la Marne",
+   "published": "2026-12-10",
+   "deadline": "2027-01-08T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118904",
+   "procedure_id": "9263837e-96d8-444a-981a-452e9e541751",
+   "description": "Action visant à lever les freins liés à la maîtrise de la langue française afin de favoriser l'autonomie sociale, professionnelle et administrative des bénéficiaires. L’objectif de cette action individualisée est de permettre au bénéficiaire de progresser à son rythme dans l’apprentissage de la langue française. Les objectifs généraux sont d'améliorer les compétences orales et écrites en français, développer la…",
+   "departments": [
+    "51"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "85300000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-119105",
+   "source": "BOAMP",
+   "source_id": "26-119105",
+   "title": "Accord-cadre relatif à des prestations de formations courtes, certifiantes, diplômantes pour la CMA IDF",
+   "buyer": "Chambre de Métiers et de l'Artisanat d'Ile-de-France",
+   "published": "2026-12-10",
+   "deadline": "2027-01-14T12:15",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119105",
+   "procedure_id": "2ebbd848-d4ba-4309-8336-1ff1378ce55c",
+   "description": "",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Développement d’entreprise",
+    "Numérique et marketing"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-119357",
+   "source": "BOAMP",
+   "source_id": "26-119357",
+   "title": "Realisation D'Actions De Formation Sur Le Theme : « Voirie Et Infrastructures » Pour Le Compte De La Delegation Ile-De-France",
+   "buyer": "Cnfpt - Délégation Ile de France",
+   "published": "2026-12-10",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119357",
+   "procedure_id": null,
+   "description": "THEMATIQUE : PROPRETE DE L'ESPACE PUBLIC DUREE : Un an à partir de 1er septembre 2027 ou de sa date de notification si celle-ci est postérieure tacitement reconductible 3 fois pour une période d'un an. Montant minimum annuel : 5 000 euros HT Montant maximum annuel : 40 000 euros HT",
+   "departments": [
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-119553",
+   "source": "BOAMP",
+   "source_id": "26-119553",
+   "title": "Réalisation de prestations de formations pour l'Ecole nationale de la magistrature à destination des magistrats de l'ordre judiciaire, des juges non professionnels et des collaborateurs de justice.",
+   "buyer": "ECOLE NATIONALE DE LA MAGISTRATURE",
+   "published": "2026-12-10",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119553",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "33"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "80000000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-113225"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-119635",
+   "source": "BOAMP",
+   "source_id": "26-119635",
+   "title": "FORMATION « De la crise à l’apaisement : comprendre, gérer et accompagner la violence et l’agressivité en psychiatrie »",
+   "buyer": "GROUPE HOSPITALIER DU HAVRE",
+   "published": "2026-12-10",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119635",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "14",
+    "27",
+    "50",
+    "60",
+    "76",
+    "80"
+   ],
+   "regions": [
+    "Hauts-de-France",
+    "Normandie"
+   ],
+   "cpv": [
+    "80561000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Divers",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:859534-2026",
+   "source": "TED",
+   "source_id": "859534-2026",
+   "title": "Accord-cadre relatif à des prestations de formations courtes, certifiantes, diplômantes pour la CMA IDF",
+   "buyer": "Chambre de Métiers et de l'Artisanat d'Ile-de-France",
+   "published": "2026-12-10",
+   "deadline": "2027-01-14T12:15",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/859534-2026",
+   "procedure_id": "2ebbd848-d4ba-4309-8336-1ff1378ce55c",
+   "description": "Accord-cadre relatif à des prestations de formations courtes, certifiantes, diplômantes pour la CMA IDF",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Autre procédure (une étape)",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Développement d’entreprise",
+    "Numérique et marketing"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:860310-2026",
+   "source": "TED",
+   "source_id": "860310-2026",
+   "title": "Accompagnement pour la mise en place de solutions de compostage de proximité et fournitures associées",
+   "buyer": "Ville de Paris - DFA- SDA",
+   "published": "2026-12-10",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/860310-2026",
+   "procedure_id": "819de473-b6fe-42b7-b58c-df0e65c5322d",
+   "description": "Marché à bon de commande relatif à l’accompagnement pour la mise en place de solutions de compostage de proximité et fournitures associées en 5 lots",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "39234000",
+    "80540000",
+    "03417000",
+    "39224330",
+    "77120000",
+    "42996400",
+    "33141641"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Supplies",
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 - Diagnostics, accompagnement et suivi de dispositifs de compostage de proximité y compris le montage/démontage de bacs, des réunions publiques et des…",
+    "Lot 2 - Fourniture et livraison de matériels de compostage en bois pour les sites en pied d’immeuble",
+    "Lot 3 - Fourniture et livraison de bacs de compostage en acier pour les sites installés sur l’espace public",
+    "Lot 4 - Fourniture et livraison de matière structurante",
+    "Lot 5 - Fourniture et livraison de bioseaux, mélangeurs et sondes destinés aux dispositifs de compostage"
+   ],
+   "updated": ""
   }
  ]
 }
