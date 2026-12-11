@@ -146630,7 +146630,7 @@
    "title": "PRESTATIONS DE NETTOYAGE DES SITES GÉRÉS PAR LE CROUS DE VERSAILLES",
    "buyer": "CROUS de Versailles",
    "published": "2026-12-06",
-   "deadline": "2026-12-10T12:00",
+   "deadline": "2026-12-11T12:00",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117851",
    "procedure_id": "ca176c00-d50b-41f0-9e6d-7cc29bb5b54a",
    "description": "Nettoyage de résidences étudiantes et de bureaux administratifs gérés par le Crous de Versailles.",
@@ -148693,7 +148693,7 @@
    "title": "PRESTATIONS DE NETTOYAGE DES SITES GÉRÉS PAR LE CROUS DE VERSAILLES",
    "buyer": "CROUS de Versailles",
    "published": "2026-12-08",
-   "deadline": "2026-12-10T12:00",
+   "deadline": "2026-12-11T12:00",
    "url": "https://ted.europa.eu/fr/notice/-/detail/852937-2026",
    "procedure_id": "ca176c00-d50b-41f0-9e6d-7cc29bb5b54a",
    "description": "Nettoyage de résidences étudiantes et de bureaux administratifs gérés par le Crous de Versailles.",
@@ -151946,6 +151946,1365 @@
    "updated": "",
    "niches": [
     "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "boamp:26-119190",
+   "source": "BOAMP",
+   "source_id": "26-119190",
+   "title": "26V0141AOO - Prestations de nettoiement des espaces verts du territoire Nord de la Ville de Toulouse",
+   "buyer": "Ville de Toulouse",
+   "published": "2026-12-11",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119190",
+   "procedure_id": "7555919f-87fa-4021-8919-e33ce68d9158",
+   "description": "Les prestations sont réglées par des prix unitaires et forfaitaires. L'accord-cadre a pour objet : - le nettoiement et enlèvement systématique de tous les déchets (quel qu'en soit sa nature) visibles sur l'espace public, déposés sur et dans les aires végétalisées, notamment dans les bacs à fleurs, les espaces verts non clos d'accompagnement de voirie, - le nettoiement systématique des parties aériennes des avaloirs…",
+   "departments": [
+    "31"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage",
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-119202",
+   "source": "BOAMP",
+   "source_id": "26-119202",
+   "title": "26V0770 - Entretien, maintenance des espaces verts et entretien écologique des pieds d'arbres d'alignement en gestion par la ville de Nice, la Métropole Nice Côte d'Azur, le CCAS et l'entretien des...",
+   "buyer": "VILLE DE NICE",
+   "published": "2026-12-11",
+   "deadline": "2027-01-28T14:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119202",
+   "procedure_id": "c36801d0-5a16-4007-a035-0bbf8630d8ed",
+   "description": "Appel d'offres ouvert - articles R.2124-2 1° et R.2161-2 à 5 du Code de la commande publique La consultation a pour objet : Entretien et maintenance des espaces verts des équipements de quartiers, établissements scolaires, sociaux, sportifs culturels et cultuels, jardins, squares, des accompagnements de voirie et l'entretien des espaces verts au port de Nice et Nice-Villefranche Santé ainsi que l'entretien…",
+   "departments": [
+    "06"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77310000",
+    "77342000",
+    "77312000",
+    "77312100",
+    "77313000",
+    "77311000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien, maintenance des espaces verts et entretien écologique des pieds d'arbres d'alignement en gestion par la ville de Nice, la Métropole Nice Côte d'Azur…",
+    "Entretien des espaces verts au port de Nice et Nice-Villefranche Santé"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-119243",
+   "source": "BOAMP",
+   "source_id": "26-119243",
+   "title": "Prestations de nettoyage, entretien et hygiène des bâtiments départementaux hors collèges incluant les fournitures sanitaires et les consommables",
+   "buyer": "Conseil Départemental de l'Essonne",
+   "published": "2026-12-11",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119243",
+   "procedure_id": "0a7c5dbb-9a43-4cad-939e-f003f4f491ab",
+   "description": "Accord-cadre mixte comprenant une part forfaitaire et une part à bons de commande sans minimum et avec maximum mono-attributaire de services 4 lots composites (avec prix forfaitaires et unitaires) Durée : 12 mois reconductible 3 fois dans la limite de 4 ans Spécificités : plan de progrès environnementale et social - clause d'insertion. Une visite des sites est obligatoire avant de pouvoir déposer une ou plusieurs…",
+   "departments": [
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90910000",
+    "90900000",
+    "90911000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 600000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Secteur Sud",
+    "Secteur Evry Courcouronnes",
+    "Secteur Nord Est",
+    "secteur Nord Ouest"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-119269",
+   "source": "BOAMP",
+   "source_id": "26-119269",
+   "title": "Prestations de détection/géolocalisation de réseaux",
+   "buyer": "COEUR ESSONNE AGGLOMERATION",
+   "published": "2026-12-11",
+   "deadline": "2027-01-20T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119269",
+   "procedure_id": "9c79953d-c98f-408f-b25b-88c39bd31041",
+   "description": "Les prestations feront l'objet d'un accord-cadre à bons de commande mono-attributaire en application des articles R.2162-2 alinéa 2, R. 2162-13 et R. 2162-14. Il s'agit de la relance du lot n°3 - Prestations de détection/géolocalisation de réseaux - de la procédure n° 2025-AO-VOI-092 relatif aux prestations topographiques, de relevés fonciers et détection/géolocalisation de réseaux ayant été déclaré sans suite pour…",
+   "departments": [
+    "91"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "71351810",
+    "79714100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 900000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "344",
+    "366"
+   ]
+  },
+  {
+   "id": "boamp:26-119276",
+   "source": "BOAMP",
+   "source_id": "26-119276",
+   "title": "Nettoyage locaux CMPRE Flavigny",
+   "buyer": "UG 09",
+   "published": "2026-12-11",
+   "deadline": "2027-01-15T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119276",
+   "procedure_id": "a13a2b1e-e77b-4ac8-8f9e-659a591818cb",
+   "description": "La procédure de consultation est celle de l'appel d'offres ouvert. Il s'agit d’un accord cadre mono-attributaire à bons de commande, avec un maximum annuel de dépenses par an (voir CCAP et RC). Le lot suivant a été attribué en janvier 2026, et ne fait pas l’objet de la présente consultation : Lot n° 2 : Nettoyage de la vitrerie. Le marché prend effet à compter de sa notification par l’acheteur, pour une durée…",
+   "departments": [
+    "54"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "90522400"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-119277",
+   "source": "BOAMP",
+   "source_id": "26-119277",
+   "title": "GESTION DU SERVICE DE RESTAURATION SCOLAIRE DE LA COMMUNE DE SAINTRY-SUR-SEINE",
+   "buyer": "COMMUNE DE SAINTRY SUR SEINE",
+   "published": "2026-12-11",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119277",
+   "procedure_id": "f6e5da12-c35b-42f0-858b-23ad487e1c06",
+   "description": "Le présent marché a pour objet la réalisation par un accord-cadre de la fabrication et la livraison en liaison chaude aux écoles et centre de loisir et la gestion du service en salle de la commune de Saintry-sur-Seine, notamment par l’xécution des prestations suivantes :  L’approvisionnement en denrées ;  L’entreposage des denrées dans les réserves ;  La gestion du personnel ;  La préparation des repas ;  La…",
+   "departments": [
+    "91"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "55321000",
+    "55300000",
+    "55523100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "66",
+    "239",
+    "461",
+    "274",
+    "88"
+   ]
+  },
+  {
+   "id": "boamp:26-119297",
+   "source": "BOAMP",
+   "source_id": "26-119297",
+   "title": "Prestations de nettoyage des sanitaires publics non surveillés du Parc de la tête d'or, du Parc Blandan, du Parc de Gerland, du marché des Etats-unis et des cimetières de la Ville de Lyon. Marché",
+   "buyer": "Ville de Lyon",
+   "published": "2026-12-11",
+   "deadline": "2027-01-08T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119297",
+   "procedure_id": "9b0ebdeb-70e4-42e8-b95a-62853522ba60",
+   "description": "Prestations de nettoyage des sanitaires non surveillés du Parc de la tête d'or, du Parc Blandan, du Parc de Gerland, du marché des Etats-unis et des cimetières de la Ville de Lyon. Marché réservé aux entreprises d'insertion. L'accord-cadre est conclu pour une durée ferme à compter de sa date de notification jusqu'au 28/02/2028. La date prévisionnelle de notification est fixée au 02/04/2027. Une période comprise…",
+   "departments": [
+    "69"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 215000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-119312",
+   "source": "BOAMP",
+   "source_id": "26-119312",
+   "title": "Marché de propreté des piscines Agglocéane de Vernouillet et de Saint-Remy-sur-Avre",
+   "buyer": "CA du Pays de Dreux",
+   "published": "2026-12-11",
+   "deadline": "2026-12-17T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119312",
+   "procedure_id": "31b6ce6e-3ac9-4d18-88c8-44a04f258e25",
+   "description": "La présente consultation a pour objet le nettoyage des bassins, de leurs plages et abords, des vestiaires, des sanitaires, des douches, des locaux d'accueil et des locaux administratifs des piscines Aggloceane de Vernouillet et de Saint-Rémy-sur-Avre. Les prestations du marché feront l'objet d'un marché composite conclu : - pour partie sous la forme d'un marché ordinaire à prix global et forfaitaire sur la base de…",
+   "departments": [
+    "27",
+    "28",
+    "45",
+    "78"
+   ],
+   "regions": [
+    "Centre-Val de Loire",
+    "Normandie",
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90910000",
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 500000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-100785"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "274",
+    "265"
+   ]
+  },
+  {
+   "id": "boamp:26-119328",
+   "source": "BOAMP",
+   "source_id": "26-119328",
+   "title": "Propreté et entretien des espaces verts du Parc Urbain du Lion ville de Wattrelos",
+   "buyer": "Commune de WATTRELOS",
+   "published": "2026-12-11",
+   "deadline": "2027-02-12T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119328",
+   "procedure_id": "2be466e1-1980-4806-8fc8-375f1e574a4c",
+   "description": "Le marché a pour objet les prestations d'entretien courant comprenant tous les soins et réparations qu'exige le maintien des plantes et pelouses en bonne végétation, le regarnissage éventuel des pelouses et le nettoyage général, afin de maintenir en parfait état de propreté toutes les parties des espaces libres et espaces verts. L’entretien et les soins aux arbres font partie du contrat comme la découpe et le…",
+   "departments": [
+    "59"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "77313000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-119392",
+   "source": "BOAMP",
+   "source_id": "26-119392",
+   "title": "Prestations d’entretien des espaces verts sur le District Urbain et sur le District des Alpes Du Sud au droit du réseau routier de la DIRMED",
+   "buyer": "DIR MED",
+   "published": "2026-12-11",
+   "deadline": "2027-01-29T22:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119392",
+   "procedure_id": "188194bb-5671-4a77-8ff0-4cdaea8dcce3",
+   "description": "Des prestations de services dédiées à l’entretien des dépendances vertes, incluant les opérations de fauchage, débroussaillage, taille et abattage d’arbres, dessouchage, plantations, nettoyage d’espaces verts ainsi que la réalisation d’aménagements paysagers au droit du réseau routier de la DIRMED des districts DADS (04-05) et DU (13-83)",
+   "departments": [
+    "04",
+    "05",
+    "13",
+    "30",
+    "34",
+    "48",
+    "83",
+    "84"
+   ],
+   "regions": [
+    "Occitanie",
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77340000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-119516",
+   "source": "BOAMP",
+   "source_id": "26-119516",
+   "title": "PRESTATION DE NETTOYAGE DES SITES DU CROUS GRENOBLE ALPES SITUES DANS LES DEPARTEMENTS DE L’ISERE, DE LA SAVOIE, DE LA HAUTE-SAVOIE ET DE LA DRÔME",
+   "buyer": "Crous Grenoble Alpes",
+   "published": "2026-12-11",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119516",
+   "procedure_id": "94140783-e680-4fcc-9159-c99e074d35a2",
+   "description": "La présente consultation a pour objet le nettoyage des sites du Crous Grenoble Alpes situés dans les départements de l’Isère, de la Savoie, de la Haute-Savoie et de la Drôme.",
+   "departments": [
+    "38"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 345000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Nettoyage récurrent des sites de Grenoble Centre Hébergement et de Grenoble Centre Restauration (Isère)",
+    "Nettoyage récurrent des sites de Campus Est Restauration",
+    "Nettoyage récurrent des sites de Campus Est Hébergement",
+    "Nettoyage récurrent et ponctuel des sites de la Savoie et de la Haute-Savoie",
+    "Nettoyage récurrent et ponctuel des sites de la Drôme"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-119560",
+   "source": "BOAMP",
+   "source_id": "26-119560",
+   "title": "26N0377 - Mise en œuvre et maintenance de la chaine de contrôle d'accès et de pesage industriel sur les déchetteries et exploitations de la Régie pour la gestion des déchets ménagers et assimilés (...",
+   "buyer": "METROPOLE NICE CÔTE D'AZUR",
+   "published": "2026-12-11",
+   "deadline": "2027-02-02T14:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119560",
+   "procedure_id": "c8c64c03-e3a8-47dc-bb90-eff1f57ccf37",
+   "description": "La consultation a pour objet : Mise en oeuvre et maintenance de la chaine de contrôle d'accès et de pesage industriel sur les déchetteries et exploitations de la Régie pour la gestion des déchets ménagers et assimilés (RGDMA). Le marché public prévoit à la fois la fourniture de ponts bascules, bornes de pesées, barrières, consommables et tout élément contribuant à la validation des pesées industrielles ainsi que la…",
+   "departments": [
+    "06"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "71631000",
+    "42923100",
+    "42923000",
+    "22457000",
+    "42960000",
+    "79716000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Acquisition, transport et pose de pont-bascule pour les sites de gestion de déchets",
+    "Maintenance et vérifications périodiques des ponts bascules",
+    "Fourniture de consommables pour les installations de contrôle d'accès"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "405",
+    "403",
+    "81",
+    "196",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-119841",
+   "source": "BOAMP",
+   "source_id": "26-119841",
+   "title": "ENTRETIEN ET/OU RESTAURATION D’AMENAGEMENTS OU DE PETITS EQUIPEMENTS EN FAVEUR DE LA PETITE FAUNE DANS LE CADRE DE LA MISE EN OEUVRE DES MESURES D’EVITEMENT ET DE REDUCTION S’APPLIQUANT AUX GRANDS PRO",
+   "buyer": "LIMOGES METROPOLE - Communauté urbaine",
+   "published": "2026-12-11",
+   "deadline": "2027-01-14T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119841",
+   "procedure_id": null,
+   "description": "Entretien et/ou restauration d’aménagements ou de petits équipements en faveur de la petite faune dans le cadre de la mise en œuvre des mesures d’évitement et de réduction s’appliquant aux grands projets de Limoges Métropole",
+   "departments": [
+    "87"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "77314000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "350",
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-120064",
+   "source": "BOAMP",
+   "source_id": "26-120064",
+   "title": "GARDIENNAGE DU CAMPING MUNICIPAL DE FREHEL 2027",
+   "buyer": "COMMUNE DE FREHEL",
+   "published": "2026-12-11",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120064",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "22"
+   ],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Veilleurs de nuit",
+    "Equipe mobile d'intervention"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138"
+   ]
+  },
+  {
+   "id": "boamp:26-120240",
+   "source": "BOAMP",
+   "source_id": "26-120240",
+   "title": "TONTE DES ESPACES VERTS DE LA COMMUNE DE FLORANGE",
+   "buyer": "Mairie de Florange",
+   "published": "2026-12-11",
+   "deadline": "2027-01-20T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120240",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "57"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-120290",
+   "source": "BOAMP",
+   "source_id": "26-120290",
+   "title": "Prestations d'entretien ménager et de nettoyage des bâtiments communaux",
+   "buyer": "Commune d'ARES",
+   "published": "2026-12-11",
+   "deadline": "2027-01-08T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120290",
+   "procedure_id": null,
+   "description": "Voir le Dossier de consultation des entreprises",
+   "departments": [
+    "33"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "ted:861269-2026",
+   "source": "TED",
+   "source_id": "861269-2026",
+   "title": "Marché de prestations de nettoyage, d’entretien et d’hygiène des locaux du Centre de Calcul de l’IN2P3 du CNRS",
+   "buyer": "CNRS Rhône Auvergne",
+   "published": "2026-12-11",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/861269-2026",
+   "procedure_id": "afb46dbb-0bac-450f-ae98-04a0214a21d6",
+   "description": "Le marché concerne l’exécution des prestations de nettoyage du CC-IN2P3.",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:861418-2026",
+   "source": "TED",
+   "source_id": "861418-2026",
+   "title": "Prestations de nettoyage, entretien et hygiène des bâtiments départementaux hors collèges incluant les fournitures sanitaires et les consommables",
+   "buyer": "Conseil Départemental de l'Essonne",
+   "published": "2026-12-11",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/861418-2026",
+   "procedure_id": "0a7c5dbb-9a43-4cad-939e-f003f4f491ab",
+   "description": "Accord-cadre mixte comprenant une part forfaitaire et une part à bons de commande sans minimum et avec maximum mono-attributaire de services 4 lots composites (avec prix forfaitaires et unitaires) Durée : 12 mois reconductible 3 fois dans la limite de 4 ans Spécificités : plan de progrès environnementale et social - clause d'insertion. Une visite des sites est obligatoire avant de pouvoir déposer une ou plusieurs…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90910000",
+    "90900000",
+    "90911000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 600000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Secteur Sud",
+    "Secteur Evry Courcouronnes",
+    "Secteur Nord Est",
+    "secteur Nord Ouest"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:862149-2026",
+   "source": "TED",
+   "source_id": "862149-2026",
+   "title": "26V0141AOO - Prestations de nettoiement des espaces verts du territoire Nord de la Ville de Toulouse",
+   "buyer": "Ville de Toulouse",
+   "published": "2026-12-11",
+   "deadline": "2027-01-11T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/862149-2026",
+   "procedure_id": "7555919f-87fa-4021-8919-e33ce68d9158",
+   "description": "Les prestations sont réglées par des prix unitaires et forfaitaires. L'accord-cadre a pour objet : - le nettoiement et enlèvement systématique de tous les déchets (quel qu'en soit sa nature) visibles sur l'espace public, déposés sur et dans les aires végétalisées, notamment dans les bacs à fleurs, les espaces verts non clos d'accompagnement de voirie, - le nettoiement systématique des parties aériennes des avaloirs…",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:862296-2026",
+   "source": "TED",
+   "source_id": "862296-2026",
+   "title": "PRESTATION DE NETTOYAGE DES SITES DU CROUS GRENOBLE ALPES SITUES DANS LES DEPARTEMENTS DE L’ISERE, DE LA SAVOIE, DE LA HAUTE-SAVOIE ET DE LA DRÔME",
+   "buyer": "Crous Grenoble Alpes",
+   "published": "2026-12-11",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/862296-2026",
+   "procedure_id": "94140783-e680-4fcc-9159-c99e074d35a2",
+   "description": "La présente consultation a pour objet le nettoyage des sites du Crous Grenoble Alpes situés dans les départements de l’Isère, de la Savoie, de la Haute-Savoie et de la Drôme.",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 345000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Nettoyage récurrent des sites de Grenoble Centre Hébergement et de Grenoble Centre Restauration (Isère)",
+    "Nettoyage récurrent des sites de Campus Est Restauration",
+    "Nettoyage récurrent des sites de Campus Est Hébergement",
+    "Nettoyage récurrent et ponctuel des sites de la Savoie et de la Haute-Savoie",
+    "Nettoyage récurrent et ponctuel des sites de la Drôme"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:862708-2026",
+   "source": "TED",
+   "source_id": "862708-2026",
+   "title": "Entretien des toitures-terrasses du patrimoine de l'OPH Rives de Seine Habitat",
+   "buyer": "OPH Rives de Seine Habitat",
+   "published": "2026-12-11",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/862708-2026",
+   "procedure_id": "60d58a36-6f97-47c0-8b89-c269f10c1f78",
+   "description": "La présente consultation concerne l'entretien des toitures-terrasses du patrimoine de l'OPH Rives de Seine Habitat. Les prestations comprennent notamment le repérage complet des toitures-terrasses, les visites annuelles de vérification, d'entretien et de nettoyage, la remise de rapports d'intervention après chaque visite, et le signalement immédiat de toute situation anormale ou dangereuse. Le marché est à prix…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "71315400",
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Puteaux - Entretien des toitures-terrasses",
+    "Courbevoie - Entretien des toitures-terrasses",
+    "Levallois-Perret - Entretien des toitures-terrasses"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:862947-2026",
+   "source": "TED",
+   "source_id": "862947-2026",
+   "title": "Propreté et entretien des espaces verts du Parc Urbain du Lion ville de Wattrelos",
+   "buyer": "Commune de WATTRELOS",
+   "published": "2026-12-11",
+   "deadline": "2027-02-12T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/862947-2026",
+   "procedure_id": "2be466e1-1980-4806-8fc8-375f1e574a4c",
+   "description": "Le marché a pour objet les prestations d'entretien courant comprenant tous les soins et réparations qu'exige le maintien des plantes et pelouses en bonne végétation, le regarnissage éventuel des pelouses et le nettoyage général, afin de maintenir en parfait état de propreté toutes les parties des espaces libres et espaces verts. L’entretien et les soins aux arbres font partie du contrat comme la découpe et le…",
+   "departments": [],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "77313000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:863118-2026",
+   "source": "TED",
+   "source_id": "863118-2026",
+   "title": "Prestations de nettoyage des sanitaires publics non surveillés du Parc de la tête d'or, du Parc Blandan, du Parc de Gerland, du marché des Etats-unis et des cimetières de la Ville de Lyon. Marché réservé aux entreprises d'insertion",
+   "buyer": "Ville de Lyon",
+   "published": "2026-12-11",
+   "deadline": "2027-01-08T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/863118-2026",
+   "procedure_id": "9b0ebdeb-70e4-42e8-b95a-62853522ba60",
+   "description": "Prestations de nettoyage des sanitaires non surveillés du Parc de la tête d'or, du Parc Blandan, du Parc de Gerland, du marché des Etats-unis et des cimetières de la Ville de Lyon. Marché réservé aux entreprises d'insertion. L'accord-cadre est conclu pour une durée ferme à compter de sa date de notification jusqu'au 28/02/2028. La date prévisionnelle de notification est fixée au 02/04/2027. Une période comprise…",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 215000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:863510-2026",
+   "source": "TED",
+   "source_id": "863510-2026",
+   "title": "26N0377 - Mise en œuvre et maintenance de la chaine de contrôle d'accès et de pesage industriel sur les déchetteries et exploitations de la Régie pour la gestion des déchets ménagers et assimilés (RGDMA)",
+   "buyer": "METROPOLE NICE CÔTE D'AZUR",
+   "published": "2026-12-11",
+   "deadline": "2027-02-02T14:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/863510-2026",
+   "procedure_id": "c8c64c03-e3a8-47dc-bb90-eff1f57ccf37",
+   "description": "La consultation a pour objet : Mise en oeuvre et maintenance de la chaine de contrôle d'accès et de pesage industriel sur les déchetteries et exploitations de la Régie pour la gestion des déchets ménagers et assimilés (RGDMA). Le marché public prévoit à la fois la fourniture de ponts bascules, bornes de pesées, barrières, consommables et tout élément contribuant à la validation des pesées industrielles ainsi que la…",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "71631000",
+    "42960000",
+    "42923100",
+    "42923000",
+    "22457000",
+    "79716000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services",
+    "Supplies"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Acquisition, transport et pose de pont-bascule pour les sites de gestion de déchets",
+    "Maintenance et vérifications périodiques des ponts bascules",
+    "Fourniture de consommables pour les installations de contrôle d'accès"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:863569-2026",
+   "source": "TED",
+   "source_id": "863569-2026",
+   "title": "26V0770 - Entretien, maintenance des espaces verts et entretien écologique des pieds d'arbres d'alignement en gestion par la ville de Nice, la Métropole Nice Côte d'Azur, le CCAS et l'entretien des espaces verts au port de Nice et Nice-Villefranche Santé",
+   "buyer": "VILLE DE NICE",
+   "published": "2026-12-11",
+   "deadline": "2027-01-28T14:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/863569-2026",
+   "procedure_id": "c36801d0-5a16-4007-a035-0bbf8630d8ed",
+   "description": "Appel d'offres ouvert - articles R.2124-2 1° et R.2161-2 à 5 du Code de la commande publique La consultation a pour objet : Entretien et maintenance des espaces verts des équipements de quartiers, établissements scolaires, sociaux, sportifs culturels et cultuels, jardins, squares, des accompagnements de voirie et l'entretien des espaces verts au port de Nice et Nice-Villefranche Santé ainsi que l'entretien…",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77310000",
+    "77312000",
+    "77342000",
+    "77312100",
+    "77313000",
+    "77311000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien, maintenance des espaces verts et entretien écologique des pieds d'arbres d'alignement en gestion par la ville de Nice, la Métropole Nice Côte d'Azur…",
+    "Entretien des espaces verts au port de Nice et Nice-Villefranche Santé"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:863648-2026",
+   "source": "TED",
+   "source_id": "863648-2026",
+   "title": "Marché de propreté des piscines Agglocéane de Vernouillet et de Saint-Remy-sur-Avre",
+   "buyer": "CA du Pays de Dreux",
+   "published": "2026-12-11",
+   "deadline": "2026-12-17T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/863648-2026",
+   "procedure_id": "31b6ce6e-3ac9-4d18-88c8-44a04f258e25",
+   "description": "La présente consultation a pour objet le nettoyage des bassins, de leurs plages et abords, des vestiaires, des sanitaires, des douches, des locaux d'accueil et des locaux administratifs des piscines Aggloceane de Vernouillet et de Saint-Rémy-sur-Avre. Les prestations du marché feront l'objet d'un marché composite conclu : - pour partie sous la forme d'un marché ordinaire à prix global et forfaitaire sur la base de…",
+   "departments": [],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "90910000",
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 500000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:864035-2026",
+   "source": "TED",
+   "source_id": "864035-2026",
+   "title": "CONSTRUCTION D’UN BATIMENT EFS SUR L’ILE DE NANTES",
+   "buyer": "Etablissement Français du Sang",
+   "published": "2026-12-11",
+   "deadline": "2027-01-08T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/864035-2026",
+   "procedure_id": "6ff97f1d-dee8-4b27-b5cc-169a5a7fb249",
+   "description": "CONSTRUCTION D’UN BATIMENT EFS SUR L’ILE DE NANTES",
+   "departments": [],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "45210000",
+    "45214610",
+    "45421152",
+    "45213210",
+    "45421131",
+    "45432111",
+    "45431000",
+    "45442100",
+    "45233290",
+    "45421153",
+    "45331000",
+    "45311000",
+    "45313100",
+    "45112500",
+    "45112710",
+    "45223220",
+    "45262310",
+    "71335000",
+    "71351500",
+    "45261100",
+    "45262650",
+    "45443000",
+    "45321000",
+    "45261210",
+    "45261420",
+    "45261300",
+    "45421140",
+    "45262400",
+    "45421130",
+    "45441000",
+    "45421146",
+    "45421150",
+    "45432113",
+    "45431100",
+    "45442110",
+    "39181000",
+    "39100000",
+    "90910000",
+    "45330000",
+    "45312100",
+    "42416100",
+    "45232410",
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Works",
+    "Services"
+   ],
+   "estimated_value": 14380000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "CONSTRUCTION D’UN BATIMENT EFS SUR L’ILE DE NANTES: MACRO LOT 1: INSTALLATIONS SUPERSTRUCTURE CLOS COUVERT",
+    "CONSTRUCTION D’UN BATIMENT EFS SUR L’ILE DE NANTES lot 2 CLOISONS – DOUBLAGES – FAUX PLAFONDS",
+    "CONSTRUCTION D’UN BATIMENT EFS SUR L’ILE DE NANTES LOT 03 : CLOISONS ISOTHERMES",
+    "CONSTRUCTION DUN BATIEMENT EFS SUR L'ILE DE NANTES LOT 04 MENUISERIES INTERIEURES",
+    "CONSTRUCTION D'UN BATIMENT EFS SUR L'ILE DE NANTES : LOT 05 : REVETEMENTS DE SOLS SOUPLES – STRATIFIES",
+    "CONSTRUCTION D'UN BATIMENT EFS SUR L'ILE DE NANTES LOT 06 : REVETEMENTS DE SOLS DURS",
+    "CONSTRUCTION D'UN BATIMENT EFS SUR L'ILE DE NANTES LOT 07 : PEINTURES",
+    "CONSTRUCTION D'UN BATIMENT EFS SUR L'ILE DE NANTES LOT 08 : SIGNALETIQUES",
+    "CONSTRUCTION D'UN BATIMENT EFS SUR L'ILE DE NANTES LOT 09 : EQUIPEMENTS DE LABORATOIRE",
+    "CONSTRUCTION D'UN BATIMENT EFS SUR L'ILE DE NANTES LOT 10 : MOBILIER – AGENCEMENT",
+    "CONSTRUCTION D'UN BATIMENT EFS SUR L'ILE DE NANTES LOT 11 : NETTOYAGE",
+    "CONSTRUCTION D'UN BATIMENT EFS SUR L'ILE DE NANTES LOT 12 : CHAUFFAGE – VENTILATION – CLIMATISATION – PLOMBERIE, DONT FLUIDES SPECIAUX"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage",
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:864205-2026",
+   "source": "TED",
+   "source_id": "864205-2026",
+   "title": "Prestations d’entretien des espaces verts sur le District Urbain et sur le District des Alpes Du Sud au droit du réseau routier de la DIRMED",
+   "buyer": "DIR MED",
+   "published": "2026-12-11",
+   "deadline": "2027-01-29T22:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/864205-2026",
+   "procedure_id": "188194bb-5671-4a77-8ff0-4cdaea8dcce3",
+   "description": "Des prestations de services dédiées à l’entretien des dépendances vertes, incluant les opérations de fauchage, débroussaillage, taille et abattage d’arbres, dessouchage, plantations, nettoyage d’espaces verts ainsi que la réalisation d’aménagements paysagers au droit du réseau routier de la DIRMED des districts DADS (04-05) et DU (13-83)",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77340000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:864421-2026",
+   "source": "TED",
+   "source_id": "864421-2026",
+   "title": "Prestations de détection/géolocalisation de réseaux",
+   "buyer": "COEUR ESSONNE AGGLOMERATION",
+   "published": "2026-12-11",
+   "deadline": "2027-01-20T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/864421-2026",
+   "procedure_id": "9c79953d-c98f-408f-b25b-88c39bd31041",
+   "description": "Les prestations feront l'objet d'un accord-cadre à bons de commande mono-attributaire en application des articles R.2162-2 alinéa 2, R. 2162-13 et R. 2162-14. Il s'agit de la relance du lot n°3 - Prestations de détection/géolocalisation de réseaux - de la procédure n° 2025-AO-VOI-092 relatif aux prestations topographiques, de relevés fonciers et détection/géolocalisation de réseaux ayant été déclaré sans suite pour…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "71351810",
+    "79714100"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 900000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
    ],
    "descriptors": []
   }

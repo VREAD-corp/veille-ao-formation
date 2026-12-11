@@ -113910,6 +113910,165 @@
     "Lot 5 - Fourniture et livraison de bioseaux, mélangeurs et sondes destinés aux dispositifs de compostage"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-119341",
+   "source": "BOAMP",
+   "source_id": "26-119341",
+   "title": "Productions pédagogiques dans le cadre des parcours de formation de l’Ecole des Territoires",
+   "buyer": "Caisse des dépôts",
+   "published": "2026-12-11",
+   "deadline": "2026-12-18T11:30",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119341",
+   "procedure_id": "e991cbff-a189-4aae-8e86-f6b5d0c80d13",
+   "description": "",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-111267"
+   ],
+   "summary": "",
+   "lots": [
+    "Productions pédagogiques dans le cadre des parcours de formation de l’Ecole des Territoires",
+    "Animation sous forme de théâtre d’entreprise",
+    "Elaboration et animation d’études de cas"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-120105",
+   "source": "BOAMP",
+   "source_id": "26-120105",
+   "title": "ACCORD-CADRE DE SERVICES DE FORMATIONS EN PREPARATION AUX CONCOURS, MANAGEMENT ET RELATIONS INTERPERSONNELLES",
+   "buyer": "CNRS - Délégation Centre-Est MOY600",
+   "published": "2026-12-11",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120105",
+   "procedure_id": null,
+   "description": "La présente consultation a pour objet l’exécution de prestations de services de formations en préparation aux concours, management pour les besoins de la Délégation Centre-Est du CNRS. Le CNRS est un organisme national de recherche. La délégation Centre-Est (DR06) est la représentation CNRS sur le secteur Grand-Est. Le Pôle Conseil RH & Formation de la délégation pilote la politique régionale en matière de…",
+   "departments": [
+    "54",
+    "57",
+    "88"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 132000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Préparation aux concours et aux examens",
+    "Management et relations interpersonnelles"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:860764-2026",
+   "source": "TED",
+   "source_id": "860764-2026",
+   "title": "Programme Management des dirigeants culturels",
+   "buyer": "AFDAS PARIS 20",
+   "published": "2026-12-11",
+   "deadline": "2027-01-13T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/860764-2026",
+   "procedure_id": "acb88aa5-72ad-49a8-a5f5-310a83d04417",
+   "description": "Le présent marché a pour objet la mise en uvre complète du « Programme de formation au management à destination des dirigeant(e)s de structures du spectacle vivant » (ci-après « le programme »). Il s'agit d'un programme de formation professionnelle continue certifiant, destiné à trois promotions successives, et comprenant son ingénierie, son déploiement, son animation et sa coordination.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80532000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 560000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:864428-2026",
+   "source": "TED",
+   "source_id": "864428-2026",
+   "title": "Productions pédagogiques dans le cadre des parcours de formation de l’Ecole des Territoires",
+   "buyer": "Caisse des dépôts",
+   "published": "2026-12-11",
+   "deadline": "2026-12-18T11:30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/864428-2026",
+   "procedure_id": "e991cbff-a189-4aae-8e86-f6b5d0c80d13",
+   "description": "Productions pédagogiques dans le cadre des parcours de formation de l’Ecole des Territoires",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Productions pédagogiques dans le cadre des parcours de formation de l’Ecole des Territoires",
+    "Animation sous forme de théâtre d’entreprise",
+    "Elaboration et animation d’études de cas"
+   ],
+   "updated": ""
   }
  ]
 }
