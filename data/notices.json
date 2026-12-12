@@ -114069,6 +114069,92 @@
     "Elaboration et animation d’études de cas"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-119670",
+   "source": "BOAMP",
+   "source_id": "26-119670",
+   "title": "Index numérique responsable_audits et formations",
+   "buyer": "AUVERGNE RHONE ALPES TOURISME",
+   "published": "2026-12-12",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119670",
+   "procedure_id": "4d7fa714-fafc-4558-9132-0dd420da9a9d",
+   "description": "La présente consultation a pour objet la sélection des prestataires amenés à concevoir et animer une ou plusieurs actions de formation, et réaliser des audit RGAA.",
+   "departments": [
+    "63",
+    "69"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "80500000",
+    "72224000",
+    "72220000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 500000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "formation : Devenir référent accessibilité numérique de sa structure",
+    "Réalisation d'audit d'accessibilité numérique (RGAA)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-119685",
+   "source": "BOAMP",
+   "source_id": "26-119685",
+   "title": "PRESTATIONS DE SERVICES FORMATIONS SUR LA THEMATIQUE DES « ENERGIES RENOUVELABLES » POUR LA CCI DU CANTAL",
+   "buyer": "CCI Cantal",
+   "published": "2026-12-12",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119685",
+   "procedure_id": "16205200-63bf-4c46-a586-88cb1cd90c37",
+   "description": "La présente consultation concerne des PRESTATIONS DE SERVICES FORMATIONS SUR LA THEMATIQUE « ENERGIES RENOUVELABLES » POUR LA CCI DU CANTAL.",
+   "departments": [
+    "15"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 960000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "PRESTATIONS DE FORMATIONS SUR LA THEMATIQUE « PHOTOVOLTAIQUE »",
+    "PRESTATIONS DE FORMATIONS SUR LA THEMATIQUE « POMPE A CHALEUR »",
+    "ATTESTATION APTITUDE DES FLUIDES FRIGORIGENES CAT A1"
+   ],
+   "updated": ""
   }
  ]
 }

@@ -134049,7 +134049,7 @@
    "title": "Accord-cadre pour la réalisation des obligations légales de débroussaillement du Département des Bouches-du-Rhône – 4 lots géographiques",
    "buyer": "Conseil Départemental des Bouches du Rhône",
    "published": "2026-11-25",
-   "deadline": "2026-12-11T12:00",
+   "deadline": "2026-12-23T18:00",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113679",
    "procedure_id": "148898a1-8900-4da2-aedd-ac8cebdbccf8",
    "description": "",
@@ -134689,7 +134689,7 @@
    "title": "Accord-cadre pour la réalisation des obligations légales de débroussaillement du Département des Bouches-du-Rhône – 4 lots géographiques",
    "buyer": "Conseil Départemental des Bouches du Rhône",
    "published": "2026-11-25",
-   "deadline": "2026-12-11T12:00",
+   "deadline": "2026-12-23T18:00",
    "url": "https://ted.europa.eu/fr/notice/-/detail/818676-2026",
    "procedure_id": "148898a1-8900-4da2-aedd-ac8cebdbccf8",
    "description": "Accord-cadre pour la réalisation des obligations légales de débroussaillement du Département des Bouches-du-Rhône – 4 lots géographiques",
@@ -153307,6 +153307,100 @@
     "securite"
    ],
    "descriptors": []
+  },
+  {
+   "id": "boamp:26-119593",
+   "source": "BOAMP",
+   "source_id": "26-119593",
+   "title": "Prestation de nettoyage et d'entretien des bâtiments communaux",
+   "buyer": "VILLE DE GRANVILLE",
+   "published": "2026-12-12",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119593",
+   "procedure_id": "39836371-3eb9-473c-ba7b-76f78d5ac7c5",
+   "description": "Lot 1 : Nettoyage des sanitaires publics de la ville (110 000 euro(s) HT max par an) Lot 2 : Entretien des vitreries des bâtiments communaux de la ville et du CCAS (15 000 euro(s) HT max par an)",
+   "departments": [
+    "50"
+   ],
+   "regions": [
+    "Normandie"
+   ],
+   "cpv": [
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 500000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-116717"
+   ],
+   "summary": "",
+   "lots": [
+    "Nettoyage des sanitaires publics de la ville",
+    "Entretien des vitreries des bâtiments communaux de la ville et du CCAS"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-119758",
+   "source": "BOAMP",
+   "source_id": "26-119758",
+   "title": "Marché de Services - Entretien des Espaces Verts des Résidences locatives et Locaux commerciaux de la SEMSAMAR (Relance)",
+   "buyer": "SEMSAMAR (971)",
+   "published": "2026-12-12",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119758",
+   "procedure_id": "c8493bfd-d956-473b-b7ea-450fa9d16c4c",
+   "description": "",
+   "departments": [
+    "971"
+   ],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
   }
  ]
 }
