@@ -114155,6 +114155,100 @@
     "ATTESTATION APTITUDE DES FLUIDES FRIGORIGENES CAT A1"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-120065",
+   "source": "BOAMP",
+   "source_id": "26-120065",
+   "title": "Prestations d'enseignement en langue anglaise et participation aux jurys de concours pour les besoins de l'ENAC",
+   "buyer": "ECOLE NATIONALE DE L’AVIATION CIVILE",
+   "published": "2026-12-13",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120065",
+   "procedure_id": "0eddd276-6bd3-43d6-961b-28530cd587e0",
+   "description": "",
+   "departments": [
+    "11",
+    "31",
+    "34",
+    "38",
+    "40",
+    "71",
+    "77"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes",
+    "Bourgogne-Franche-Comté",
+    "Nouvelle-Aquitaine",
+    "Occitanie",
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80580000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Communication professionnelle en langue anglaise",
+    "Communication interculturelle et enjeux internationaux en langue anglaise",
+    "Cours d'anglais aéronautique au profit des formations aux métiers opérationnels",
+    "Cours d'anglais technique au profit des formations d'ingénieurs et ingénierie",
+    "Formations intensives en langue anglaise",
+    "Cours de soutien et travail encadré en langue anglaise",
+    "Participation aux jurys de concours et sélections en langue anglaise"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-120261",
+   "source": "BOAMP",
+   "source_id": "26-120261",
+   "title": "26MC0384PA - PRESTATIONS DE FORMATIONS CONDUITE EN SECURITE ET CACES",
+   "buyer": "Toulouse Métropole",
+   "published": "2026-12-13",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120261",
+   "procedure_id": "a313f127-c86e-4301-83cb-341e609c75d9",
+   "description": "Consultation lancée par un groupement de commandes. L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent les prestations similaires envisagées. La présente consultation vise à répondre à l'obligation de formation prévue par l'article R.4323-55 du Code du travail pour la conduite en sécurité des…",
+   "departments": [
+    "31"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
   }
  ]
 }

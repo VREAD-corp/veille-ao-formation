@@ -153401,6 +153401,904 @@
    "descriptors": [
     "116"
    ]
+  },
+  {
+   "id": "boamp:26-119797",
+   "source": "BOAMP",
+   "source_id": "26-119797",
+   "title": "Prestations de nettoyage après les marchés commerciaux et évènements",
+   "buyer": "Eurométropole de Strasbourg",
+   "published": "2026-12-13",
+   "deadline": "2027-01-05T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119797",
+   "procedure_id": "45134f5f-2169-481b-8c00-6806d0d37d10",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent les options (prestations similaires et reconductions). Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction",
+   "departments": [
+    "67"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 4600000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-108275"
+   ],
+   "summary": "",
+   "lots": [
+    "Marchés commerciaux",
+    "Évènements divers et opérations particulières",
+    "Déneigement manuel des abords des bâtiments publics"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-119804",
+   "source": "BOAMP",
+   "source_id": "26-119804",
+   "title": "Marchés de prestations de services courants de nettoyage et de surveillance et de gardiennage.",
+   "buyer": "SEMNA",
+   "published": "2026-12-13",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119804",
+   "procedure_id": "1e164e55-ec1d-492a-b189-0095af07ddf0",
+   "description": "Marchés allotis composés de 3 lots: Lot n°1 SEMNA PRESTATIONS DE SURVEILLANCE ET GARDIENNAGE PARKING SERPENT. Lot n°2 SEMNA PRESTATIONS DE SURVEILLANCE ET GARDIENNAGE ESPCACE CHEVREUL. Lot n°3 SPLNA PRESTATIONS DE NETTOYAGE DU CINEMA LES LUMIERES.",
+   "departments": [
+    "92"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79713000",
+    "90911000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Marchés de prestations de services courants de surveillance et de gardiennage du parking SERPENT à Nanterre.",
+    "Lot 2 Gardiennage et surveillance de l'Espace Chevreul.",
+    "Lot 3 Cinéma les Lumières et ses dépendances à Nanterre."
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage",
+    "securite"
+   ],
+   "descriptors": [
+    "138"
+   ]
+  },
+  {
+   "id": "boamp:26-119893",
+   "source": "BOAMP",
+   "source_id": "26-119893",
+   "title": "Entretien des espaces verts de résidences du patrimoine.",
+   "buyer": "AVEYRON HABITAT SOCIETE ANONYME D'HLM",
+   "published": "2026-12-13",
+   "deadline": "2027-01-04T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119893",
+   "procedure_id": "a128b7a1-0af7-421f-91a4-5a80c4154f44",
+   "description": "Prestations d'entretien des espaces verts de résidences appartenant au patrimoine d'Aveyron Habitat.",
+   "departments": [
+    "12",
+    "15",
+    "30",
+    "31",
+    "34",
+    "46",
+    "48",
+    "81",
+    "82"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes",
+    "Occitanie"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-112784"
+   ],
+   "summary": "",
+   "lots": [
+    "Lot n°1A : AGENCE EST – ZONE MILLAU – Marché réservé.",
+    "Lot n°1B : AGENCE EST – ZONE MILLAU – Prestations minorées. Marché réservé.",
+    "Lot n°1C : AGENCE EST – CAMARES / NANT / RIVIERE SUR TARN.",
+    "Lot n°1D : AGENCE EST – FLAVIN / GAGES.",
+    "Lot n°1E : AGENCE EST – SEVERAC D’AVEYRON / ST GENIEZ D’OLT ET D’AUBRAC / LAISSAC.",
+    "Lot n°1F : AGENCE EST – ESPALION / ENTRAYGUES SUR TRUYERE / SAINTE GENEVIEVE / LAGUIOLE.",
+    "Lot n°2A : AGENCE OUEST – DECAZEVILLE / CAPDENAC / VIVIEZ – Marché réservé.",
+    "Lot n°2B : AGENCE OUEST – DECAZEVILLE / AUBIN / BOISSE PENCHOT / CRANSAC.",
+    "Lot n°2C : AGENCE OUEST – VILLEFRANCHE DE ROUERGUE / LA FOUILLADE / NAJAC / VILLENEUVE D’AVEYRON.",
+    "Lot n°2D : AGENCE OUEST – BARAQUEVILLE / CASSAGNES BEGONHES / NAUCELLE / LA PRIMAUBE.",
+    "Lot n°2E : AGENCE OUEST – MARCILLAC VALLON / SALLES LA SOURCE / RIGNAC."
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-119901",
+   "source": "BOAMP",
+   "source_id": "26-119901",
+   "title": "NETTOYAGE DES LOCAUX TERTIAIRES, D’HEBERGEMENT, D’HOTELLERIE, DE PLONGE ET PRESTATION DE PLONGE AU PROFIT DES UNITÉS OU FORMATIONS BÉNÉFICIAIRES SOUTENUES PAR LE GSC DE SAINT DIZIER",
+   "buyer": "PLATE-FORME COMMISSARIAT EST",
+   "published": "2026-12-13",
+   "deadline": "2027-01-27T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119901",
+   "procedure_id": "599135e8-90cc-405c-a6e3-56f0f68671ca",
+   "description": "NETTOYAGE DES LOCAUX TERTIAIRES, D'HEBERGEMENT, D'HÔTELLERIE, DE PLONGE ET PRESTATION DE PLONGE AU PROFIT DES UNITÉS OU FORMATIONS BÉNÉFICIAIRES SOUTENUES PAR LE GSC DE SAINT DIZIER",
+   "departments": [
+    "10",
+    "51",
+    "52",
+    "57"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "90911000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "SAINT-DIZIER",
+    "CHAUMONT",
+    "MAROLLES"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-119912",
+   "source": "BOAMP",
+   "source_id": "26-119912",
+   "title": "Prestations de dévégétalisation des ouvrages d'art du Département de la Gironde réf 2408",
+   "buyer": "Conseil Départemental de la Gironde",
+   "published": "2026-12-13",
+   "deadline": "2027-01-14T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119912",
+   "procedure_id": "ee412f9a-cdc0-4207-bbe5-eb190486958c",
+   "description": "Le présent accord cadre a pour objet les prestations suivantes : dévégétalisation des ouvrages d'art du département de la Gironde. Le présent accord cadre se décompose en (2) deux lots qui constitueront autant d'accords-cadres mono attributaires à bons de commande sans montant minimum avec un montant maximum de 120 000 euro(s) HT par période chacun Lot n°1 MDIM du Sud-Gironde, Bassin d'Arcachon et Grave…",
+   "departments": [
+    "33"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "77312000",
+    "77312100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "MDIM du Sud Gironde, du Bassin Arcachon et de Graves Entre-deux-Mers",
+    "MDIM du Libournais, de Haute Gironde et du Médoc"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "358",
+    "252"
+   ]
+  },
+  {
+   "id": "boamp:26-119917",
+   "source": "BOAMP",
+   "source_id": "26-119917",
+   "title": "Prestations de restauration, d'entretien et de nettoyage des Espaces Naturels gérés par le Département ou propriétés départementales",
+   "buyer": "Conseil Départemental de la Gironde",
+   "published": "2026-12-13",
+   "deadline": "2027-01-15T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119917",
+   "procedure_id": "38dbcb72-72e7-483d-983f-078753ac2bf3",
+   "description": "Accord-cadre à bons de commande d'un an reconductible 3 fois, plusieurs lots géographiques et thématiques",
+   "departments": [
+    "33"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "77314000",
+    "77100000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 100000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n°1 Prestations d'entretien - Secteur Médoc / Nord de Bordeaux",
+    "Lot n°2 Prestations d'entretien - Secteur Bassin d'Arcachon / Sud Gironde",
+    "Lot n°3 Prestations d'entretien - Secteur Gironde-Est",
+    "Lot n°4 Prestations agricoles - Secteur Gironde-Ouest",
+    "Lot n°5 Prestations agricoles - Secteur Gironde-Est"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "348",
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-119960",
+   "source": "BOAMP",
+   "source_id": "26-119960",
+   "title": "Prestations d’amélioration et d’entretien des voiries communales d'intérêt communautaire et du patrimoine non bâti.",
+   "buyer": "REDON Agglomération",
+   "published": "2026-12-13",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119960",
+   "procedure_id": "495932eb-d693-4f4d-9d6b-6cf6d0e08b0f",
+   "description": "",
+   "departments": [
+    "35",
+    "44",
+    "56"
+   ],
+   "regions": [
+    "Bretagne",
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90611000",
+    "77312000",
+    "77310000",
+    "50232100",
+    "90470000",
+    "90610000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-115672"
+   ],
+   "summary": "",
+   "lots": [
+    "Débroussaillage des réserves foncières",
+    "Amélioration et entretien des espaces verts",
+    "Amélioration et entretien de m'éclairage public",
+    "Balayage mécanique voirie",
+    "Entretien des ouvrages et réseaux d'assainissement"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "365"
+   ]
+  },
+  {
+   "id": "boamp:26-120017",
+   "source": "BOAMP",
+   "source_id": "26-120017",
+   "title": "Entretien des espaces verts sur le périmètre de la commune d'Olivet",
+   "buyer": "Mairie d'Olivet - Service Commande Publique",
+   "published": "2026-12-13",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120017",
+   "procedure_id": "a2ffcdd1-0ff1-4d1c-801b-af8a66210ae8",
+   "description": "Le présent accord-cadre est relatif aux prestations d'entretien des espaces verts sur le périmètre exclusivement communal et non métropole. L'accord cadre est conclu à compter de la date de notification et pour un montant maximum de 80 000 euro(s) HT par période. Les caractéristiques des prestations attendues figurent au sein du dossier de consultation",
+   "departments": [
+    "45"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 320000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-120059",
+   "source": "BOAMP",
+   "source_id": "26-120059",
+   "title": "PRESTATIONS DE NETTOYAGE DES VITRERIES ET SPECIFIQUES",
+   "buyer": "COMMUNE DE HEM",
+   "published": "2026-12-13",
+   "deadline": "2027-02-01T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120059",
+   "procedure_id": "3d80a2f9-9e93-4e8e-850f-6c29258d5dcc",
+   "description": "",
+   "departments": [
+    "59"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "90911000",
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot réservé : Vitreries accessibles sans surélévation",
+    "Nettoyage difficilement accessible (vitreries et spécifiques)"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "274",
+    "363"
+   ]
+  },
+  {
+   "id": "boamp:26-120070",
+   "source": "BOAMP",
+   "source_id": "26-120070",
+   "title": "Prestation de nettoyage et entretien des locaux de la Métropole d’Aix-Marseille Provence et fournitures de consommables et gestion des distributeurs sanitaires",
+   "buyer": "Métropole Aix Marseille Provence",
+   "published": "2026-12-13",
+   "deadline": "2027-01-13T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120070",
+   "procedure_id": "6cabb0ec-942d-4639-98b0-909241c86f00",
+   "description": "Le présent accord-cadre a pour objet des prestations de nettoyage et entretien des locaux de la Métropole d’Aix-Marseille Provence et fournitures de consommables et gestion des distributeurs sanitaires.",
+   "departments": [
+    "13"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "90911200",
+    "90919200",
+    "42968200",
+    "90911300",
+    "33771000",
+    "33711900"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestation de nettoyage et entretien des locaux de la Métropole d’Aix-Marseille Provence Zone Aix en Provence",
+    "Prestation de nettoyage et entretien des locaux de la Métropole d’Aix-Marseille Provence Zone Martigues - Istres - Port Saint Louis - Côte Bleue",
+    "Fournitures de consommables et gestion des distributeurs sanitaires"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-120081",
+   "source": "BOAMP",
+   "source_id": "26-120081",
+   "title": "Nettoyage et entretien des écoles élémentaires et de l'Espace Culturel Saint-Exupéry",
+   "buyer": "Mairie de Marignane",
+   "published": "2026-12-13",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120081",
+   "procedure_id": "50e471f1-0e3a-4703-a54f-b8876846d796",
+   "description": "",
+   "departments": [
+    "13"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "90919300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1780000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-120164",
+   "source": "BOAMP",
+   "source_id": "26-120164",
+   "title": "Marché de prestation d'accueil et de sécurité pour le site de la CNAV à Tours",
+   "buyer": "Caisse Nationale d'Assurance Vieillesse",
+   "published": "2026-12-13",
+   "deadline": "2027-02-01T14:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120164",
+   "procedure_id": "2a82cf62-a73a-4f1a-a9f5-a91e202985eb",
+   "description": "Le présent marché a pour objet la réalisation d'une prestation d'accueil et de sécurité du site de Tours de la CNAV situé au 15 avenue Louis Jouanneau à Tours. Pour chaque lot, le contenu des prestations est détaillé dans le Cahier des Clauses Techniques Particulières (CCTP) correspondant.",
+   "departments": [
+    "37"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "79710000",
+    "79992000",
+    "79713000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 - Accueil physique et téléphonique du site de la CNAV de Tours",
+    "Lot 2 - Gardiennage, surveillance et sécurisation des locaux du site de la CNAV"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138"
+   ]
+  },
+  {
+   "id": "boamp:26-120166",
+   "source": "BOAMP",
+   "source_id": "26-120166",
+   "title": "Nettoyage des bâtiments communaux",
+   "buyer": "Commune de Jouy-en-Josas",
+   "published": "2026-12-13",
+   "deadline": "2027-01-20T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120166",
+   "procedure_id": "d238c2ec-65b3-409b-b571-c67d1dfedff1",
+   "description": "Le présent marché a pour objet le nettoyage des bâtiments communaux, y compris vitrerie, pour les besoins propres de la ville de Jouy-en-Josas. Les prestations de nettoyage périodique sont rémunérées mensuellement, par décomposition du prix global et forfaitaire. Le règlement du prix du nettoyage de la vitrerie est effectué après service fait sur la base du prix global et forfaitaire correspondant porté à l'acte…",
+   "departments": [
+    "78",
+    "91"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90919200",
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 600000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-120193",
+   "source": "BOAMP",
+   "source_id": "26-120193",
+   "title": "Prestations de reconnaissance et de géolocalisation en classe A des réseaux d'eau potable",
+   "buyer": "CA Val d'Yerres Val de Seine",
+   "published": "2026-12-13",
+   "deadline": "2027-01-28T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120193",
+   "procedure_id": "ae71ee97-592c-4155-ba34-5f5a709aa781",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires. Réalisation de prestations de reconnaissances et géolocalisation en classe de précision A (x y et z) de réseaux d'eau potable enterrés et ouvrages associés existants par techniques non intrusives (détection et géoréférencement), dans le but d'améliorer la connaissance et la gestion du patrimoine des…",
+   "departments": [
+    "91"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "71354100",
+    "79714100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 700000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "6",
+    "306",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-120214",
+   "source": "BOAMP",
+   "source_id": "26-120214",
+   "title": "MARCHE RELATIF AUX PRESTATIONS DE SURVEILLANCE ET GARDIENNAGE AU SEIN DE LA RESIDENCE LES COINCHETTES A ISSOUDUN ET LES RESIDENCES A BOURGES POUR LE COMPTE DU CROUS D'ORLEANS-TOURS- Relance du lot n°2",
+   "buyer": "CROUS ORLEANS TOURS",
+   "published": "2026-12-13",
+   "deadline": "2027-01-12T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120214",
+   "procedure_id": "e4128124-5b93-4706-a220-d4bacde4e81f",
+   "description": "Le présent marché a pour objet principal des prestations de surveillance et de gardiennage au sein des résidences à Bourges pour le compte du Centre Régional des oeuvres Universitaires et Scolaires (CROUS) d'Orléans-Tours. C'est une relance du lot n°2 du marché initial relatif aux prestations de surveillance et de gardiennage au sein de la résidence universitaire les Coinchettes à Issoudun et les résidences à…",
+   "departments": [
+    "18"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "79713000",
+    "71700000",
+    "79710000",
+    "79714000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "274",
+    "138",
+    "331"
+   ]
+  },
+  {
+   "id": "boamp:26-120247",
+   "source": "BOAMP",
+   "source_id": "26-120247",
+   "title": "Prestations de nettoyage des locaux administratifs du Syctom",
+   "buyer": "Syctom : Agence métropolitaine des déchets",
+   "published": "2026-12-13",
+   "deadline": "2027-01-13T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120247",
+   "procedure_id": "9689f7c0-8a63-4854-aa9f-f9a91c3734b5",
+   "description": "",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90919200",
+    "90911000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-120300",
+   "source": "BOAMP",
+   "source_id": "26-120300",
+   "title": "MAINTENANCE PREVENTIVE ET CORRECTIVE DES INSTALLATIONS DE PROTECTION CONTRE L'INCENDIE, DES INSTALLATIONS ANTI-INTRUSION ET DE LA VIDEOSURVEILLANCE SUR L'ENSEMBLE DES BATIMENTS GERES PAR LE DEPARTEMEN",
+   "buyer": "Conseil Départemental d'Ille et Vilaine",
+   "published": "2026-12-13",
+   "deadline": "2027-01-22T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120300",
+   "procedure_id": "0737109c-f703-4592-a647-2e590c154d61",
+   "description": "MAINTENANCE PREVENTIVE ET CORRECTIVE DES INSTALLATIONS DE PROTECTION CONTRE L'INCENDIE, DES INSTALLATIONS ANTI-INTRUSION ET DE LA VIDEOSURVEILLANCE SUR L'ENSEMBLE DES BATIMENTS GERES PAR LE DEPARTEMENT D'ILLE ET VILAINE L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires et forfaitaires. Les montants estimatifs sont indicatifs et comprennent la totalité…",
+   "departments": [
+    "35"
+   ],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "50324100",
+    "50324200",
+    "50413200",
+    "79711000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1200000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "196"
+   ]
+  },
+  {
+   "id": "boamp:26-120309",
+   "source": "BOAMP",
+   "source_id": "26-120309",
+   "title": "ACCORD-CADRE RELATIF AU CONTRAT MULTISERVICES CMS-7",
+   "buyer": "EPMQB",
+   "published": "2026-12-13",
+   "deadline": "2026-12-17T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120309",
+   "procedure_id": "6f5bce6f-fd86-4ad4-a7e3-23545825debe",
+   "description": "La présente consultation concerne un accord-cadre ayant pour objet la prise en charge globale d’un ensemble de prestations de services, d’exploitation et de maintenance nécessaires au fonctionnement du musée du quai Branly – Jacques Chirac, tant dans sa gestion courante que dans la prise en charge des évènements liés à ses activités. Il s'agit d'un accord-cadre mono-attributaire, s'exécutant à la fois en part à prix…",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79710000",
+    "90900000",
+    "79992000",
+    "77310000",
+    "79420000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 59543335.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-95073"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage",
+    "espaces-verts",
+    "securite"
+   ],
+   "descriptors": [
+    "332",
+    "138",
+    "239",
+    "116",
+    "163"
+   ]
   }
  ]
 }
