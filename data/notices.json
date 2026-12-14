@@ -114249,6 +114249,245 @@
    "summary": "",
    "lots": [],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-120661",
+   "source": "BOAMP",
+   "source_id": "26-120661",
+   "title": "Achat de prestations de formation sur le thème « Prévention et gestion des déchets» pour la délégation Hauts-De-France du Cnfpt",
+   "buyer": "Cnfpt - Délégation Hauts de France",
+   "published": "2026-12-14",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120661",
+   "procedure_id": null,
+   "description": "La consultation, décomposée en 2 lots, vise à compléter 4 autres marchés en cours d'exécution sur la thématique « Prévention et gestion des déchets »",
+   "departments": [
+    "59"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "1 : Lot 5 : L'animation, vectrice de la prévention des déchets. Lot 5 : L'animation, vectrice de la prévention des déchets",
+    "2 : Lot 6 : L'économie circulaire. Lot 6 : L'économie circulaire"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:866054-2026",
+   "source": "TED",
+   "source_id": "866054-2026",
+   "title": "Prestations d'enseignement en langue anglaise et participation aux jurys de concours pour les besoins de l'ENAC",
+   "buyer": "ECOLE NATIONALE DE L’AVIATION CIVILE",
+   "published": "2026-12-14",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/866054-2026",
+   "procedure_id": "0eddd276-6bd3-43d6-961b-28530cd587e0",
+   "description": "Prestations d'enseignement en langue anglaise et participation aux jurys de concours pour les besoins de l'ENAC",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "80580000"
+   ],
+   "procedure": "Autre procédure (une étape)",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Communication professionnelle en langue anglaise",
+    "Communication interculturelle et enjeux internationaux en langue anglaise",
+    "Cours d'anglais aéronautique au profit des formations aux métiers opérationnels",
+    "Cours d'anglais technique au profit des formations d'ingénieurs et ingénierie",
+    "Formations intensives en langue anglaise",
+    "Cours de soutien et travail encadré en langue anglaise",
+    "Participation aux jurys de concours et sélections en langue anglaise"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:866922-2026",
+   "source": "TED",
+   "source_id": "866922-2026",
+   "title": "PRESTATIONS DE SERVICES FORMATIONS SUR LA THEMATIQUE DES « ENERGIES RENOUVELABLES » POUR LA CCI DU CANTAL",
+   "buyer": "CCI Cantal",
+   "published": "2026-12-14",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/866922-2026",
+   "procedure_id": "16205200-63bf-4c46-a586-88cb1cd90c37",
+   "description": "La présente consultation concerne des PRESTATIONS DE SERVICES FORMATIONS SUR LA THEMATIQUE « ENERGIES RENOUVELABLES » POUR LA CCI DU CANTAL.",
+   "departments": [
+    "15"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 960000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "PRESTATIONS DE FORMATIONS SUR LA THEMATIQUE « PHOTOVOLTAIQUE »",
+    "PRESTATIONS DE FORMATIONS SUR LA THEMATIQUE « POMPE A CHALEUR »",
+    "ATTESTATION APTITUDE DES FLUIDES FRIGORIGENES CAT A1"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:867539-2026",
+   "source": "TED",
+   "source_id": "867539-2026",
+   "title": "Index numérique responsable_audits et formations",
+   "buyer": "AUVERGNE RHONE ALPES TOURISME",
+   "published": "2026-12-14",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/867539-2026",
+   "procedure_id": "4d7fa714-fafc-4558-9132-0dd420da9a9d",
+   "description": "La présente consultation a pour objet la sélection des prestataires amenés à concevoir et animer une ou plusieurs actions de formation, et réaliser des audit RGAA.",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "80500000",
+    "72224000",
+    "72220000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 500000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "formation : Devenir référent accessibilité numérique de sa structure",
+    "Réalisation d'audit d'accessibilité numérique (RGAA)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:870286-2026",
+   "source": "TED",
+   "source_id": "870286-2026",
+   "title": "Formations en santé et sécurité au travail. Cette consultation fait suite à une précédente procédure déclarée sans suite pour deux lots : - Lot 1 : Conduite en sécurité des engins de chantier et nacelles - Lot 4 : Habilitations électriques et sensibilisations risques électriques",
+   "buyer": "VILLE DE LIMOGES",
+   "published": "2026-12-15",
+   "deadline": "2027-01-18T12:30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/870286-2026",
+   "procedure_id": "77a29f21-7c4f-49f6-b11a-c820740f5e7a",
+   "description": "La procédure de passation utilisée est : l'appel d'offres ouvert. Elle est soumise aux dispositions des articles L. 2124-2, R. 2124-2 1° et R. 2161-2 à R. 2161-5 du Code de la commande publique. L'accord-cadre avec maximum est passé en application des articles L2125-1 1°, R. 2162-1 à R. 2162-6 à 2162-14 du Code de la commande publique. Il donnera lieu à l'émission de bons de commande et à la conclusion de marchés…",
+   "departments": [],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "80511000",
+    "80330000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 660000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Conduite en sécurité des engins de chantier et nacelles",
+    "Habilitations électriques et sensibilisations risques électriques"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:870317-2026",
+   "source": "TED",
+   "source_id": "870317-2026",
+   "title": "26MC0384PA - PRESTATIONS DE FORMATIONS CONDUITE EN SECURITE ET CACES",
+   "buyer": "Toulouse Métropole, TOULOUSE METROPOLE",
+   "published": "2026-12-15",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/870317-2026",
+   "procedure_id": "a313f127-c86e-4301-83cb-341e609c75d9",
+   "description": "Consultation lancée par un groupement de commandes. L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent les prestations similaires envisagées. La présente consultation vise à répondre à l'obligation de formation prévue par l'article R.4323-55 du Code du travail pour la conduite en sécurité des…",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
   }
  ]
 }
