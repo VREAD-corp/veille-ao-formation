@@ -114745,6 +114745,115 @@
    "updated": ""
   },
   {
+   "id": "boamp:26-120834",
+   "source": "BOAMP",
+   "source_id": "26-120834",
+   "title": "2026A0273 - Enseignement et encadrement de l’activité « voile » aux enfants accueillis à l’École Départementale de la Mer située à Saint Jean Cap Ferrat",
+   "buyer": "CD des A-M - Direction de la citoyenneté, de la jeunesse et des sports (DCJS)",
+   "published": "2026-12-16",
+   "deadline": "2027-01-20T15:30",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120834",
+   "procedure_id": "7081783b-fcd1-450b-a200-f55e9ac7c6d5",
+   "description": "2026A0273 - Enseignement et encadrement de l'activité « voile » aux enfants accueillis à l'École Départementale de la Mer située à Saint Jean Cap Ferrat, principalement âgés de 7 à 12 ans",
+   "departments": [
+    "06"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "80413000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-121468",
+   "source": "BOAMP",
+   "source_id": "26-121468",
+   "title": "Prestations de formation bureautique et numérique (E-Learning)",
+   "buyer": "ENSAM",
+   "published": "2026-12-16",
+   "deadline": "2027-01-20T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121468",
+   "procedure_id": null,
+   "description": "Le présent marché a pour objet la mise à disposition, au bénéfice des personnels de l'École Nationale Supérieure d'Arts et Métiers (ENSAM), d'une plateforme numérique de formation à distance (e-learning), permettant le développement et l'actualisation de leurs compétences dans les domaines de la bureautique, des outils numériques et des usages professionnels du numérique.",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80533100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-121663",
+   "source": "BOAMP",
+   "source_id": "26-121663",
+   "title": "Prestations de formations et de présentation aux examens de permis de conduire poids lourds de catégorie C, super lourds de catégorie Ce, remorque de catégorie Be- Relance Lot 4",
+   "buyer": "Collectivité de Corse",
+   "published": "2026-12-16",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121663",
+   "procedure_id": null,
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Il s'agit de donner les moyens aux personnels techniques affectés sur les missions de chauffeur et de conducteur d'accomplir leurs missions en leur permettant de passer le permis de conduire nécessaire à leurs fonctions, d'obtenir et de renouveler la carte de qualification de conducteur (CQC) qui autorise la conduite de transport de marchandises pour…",
+   "departments": [],
+   "regions": [],
+   "cpv": [
+    "80511000",
+    "79632000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
    "id": "ted:872217-2026",
    "source": "TED",
    "source_id": "872217-2026",

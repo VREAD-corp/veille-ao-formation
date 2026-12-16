@@ -156001,6 +156001,488 @@
    "descriptors": []
   },
   {
+   "id": "boamp:26-120798",
+   "source": "BOAMP",
+   "source_id": "26-120798",
+   "title": "PRESTATION DE PLONGE ET DE NETTOYAGE DE L'ETABLISSEMENT ALIMENTATION LOISIR DU RSMA DE MAYOTTE",
+   "buyer": "RSMA DE MAYOTTE",
+   "published": "2026-12-16",
+   "deadline": "2027-02-15T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120798",
+   "procedure_id": "9feef842-5642-4084-a384-d3fb32dda84d",
+   "description": "prestation de plonge et de nettoyage du nouvel établissement alimentation loisir du RSMA de Mayotte",
+   "departments": [
+    "974",
+    "976"
+   ],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1600000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-120803",
+   "source": "BOAMP",
+   "source_id": "26-120803",
+   "title": "ÉSHERBAGE DES VOIRIES, CIRCULATIONS MÉTROPOLITAINES ET AUTRES ESPACES MINÉRALISES (HORS ZONE D'ACTIVITÉS ÉCONOMIQUES) DES COMMUNES DE COURNON ET LE CENDRE AINSI QUE LE CIMETIÈRE D'AULNAT",
+   "buyer": "CLERMONT AUVERGNE METROPOLE",
+   "published": "2026-12-16",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120803",
+   "procedure_id": "47afb261-b727-4e6f-bf5f-7fa1078f74e0",
+   "description": "Désherbage des voiries et circulations métropolitaines et autres espaces minéralisés (hors zones d’activités économiques) des communes de Cournon et le Cendre ainsi que le cimetière d’Aulnat.",
+   "departments": [
+    "63"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Désherbage des voiries et circulations métropolitaines et autres espaces minéralisés (hors zones d’activités économiques) de la commune de Cournon",
+    "Désherbage des voiries et circulations métropolitaines et autres espaces minéralisés (hors zones d’activités économiques) de la commune de Le Cendre et du…"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-120845",
+   "source": "BOAMP",
+   "source_id": "26-120845",
+   "title": "Entretien des haies et des bermes sur le territoire de la Communauté d'Agglomération Lisieux Normandie",
+   "buyer": "Communauté d'Agglomération Lisieux Normandie",
+   "published": "2026-12-16",
+   "deadline": "2027-01-28T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120845",
+   "procedure_id": "abd9c5e3-ef13-4ff9-a29e-0e4083f227e9",
+   "description": "Accord-cadre mono attributaire 14 lots",
+   "departments": [
+    "14"
+   ],
+   "regions": [
+    "Normandie"
+   ],
+   "cpv": [
+    "77342000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 2528569.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Secteur géographique 1",
+    "Secteur géographique 2",
+    "Secteur géographique 3",
+    "Secteur géographique 4",
+    "Secteur géographique 5",
+    "Secteur géographique 6",
+    "Secteur géographique 7",
+    "Secteur géographique 8",
+    "Secteur géographique 9",
+    "Secteur géographique 10",
+    "Secteur géographique 11",
+    "Secteur géographique 12"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-120963",
+   "source": "BOAMP",
+   "source_id": "26-120963",
+   "title": "Prestations d’entretien courant des espaces verts des jardins des sites de la grande chancellerie de la légion d’honneur et travaux ponctuels d’élagage",
+   "buyer": "GRANDE CHANCELLERIE DE LA LEGION D HONNEUR",
+   "published": "2026-12-16",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120963",
+   "procedure_id": "ed29041c-f49e-493a-a40c-62aa91342027",
+   "description": "",
+   "departments": [
+    "75",
+    "78",
+    "93"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 780000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations d’entretien courant des jardins du Palais de la Légion d’honneur situés à Paris (75007)",
+    "Prestations d’entretien courant des jardins de la maison d’éducation de la Légion d’Honneur des Loges située à Saint-Germain en Laye (78)",
+    "Prestations et travaux d’élagage, d’abattage d’arbres et travaux annexes sur les 3 sites de la grande chancellerie de la Légion d’honneur (Paris, Saint-Germain…"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-120970",
+   "source": "BOAMP",
+   "source_id": "26-120970",
+   "title": "ENTRETIEN DES ESPACES VERTS",
+   "buyer": "Ville de Saint Sébastien sur Loire",
+   "published": "2026-12-16",
+   "deadline": "2027-01-21T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120970",
+   "procedure_id": "5059e030-721e-42b9-9cd9-a2309de905a7",
+   "description": "La présente consultation concerne l'entretien des espaces verts existants et à venir, des espaces non affectés, des arbres d'alignement et autres.",
+   "departments": [
+    "44",
+    "49",
+    "56",
+    "85"
+   ],
+   "regions": [
+    "Bretagne",
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "77310000",
+    "77313000",
+    "77340000",
+    "77314000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien externalisé des espaces verts",
+    "Entretien du patrimoine arboré",
+    "Entretien des zones de fauches des îles de Loire"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-120972",
+   "source": "BOAMP",
+   "source_id": "26-120972",
+   "title": "Nettoyage industriel du Centre de Valorisation des Déchets",
+   "buyer": "HAGANIS",
+   "published": "2026-12-16",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120972",
+   "procedure_id": "e9350066-51c8-4cb2-946e-fa2c71f5dd08",
+   "description": "",
+   "departments": [
+    "57"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 : Nettoyage des bâtiments industriels du CVD",
+    "Lot 2 : Nettoyage d'équipements industriels de l'UTM"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-120983",
+   "source": "BOAMP",
+   "source_id": "26-120983",
+   "title": "353_2026 « Bionettoyage de l’extension de la Tourmaline »",
+   "buyer": "UGECAM Bretagne Pays de La Loire",
+   "published": "2026-12-16",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120983",
+   "procedure_id": "c9b6581d-e89d-44fe-9e07-fc7aef7d8e54",
+   "description": "Bionettoyage de l’extension de la Tourmaline",
+   "departments": [
+    "44"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-120990",
+   "source": "BOAMP",
+   "source_id": "26-120990",
+   "title": "MARCHE D INSERTION ET DE QUALIFICATION PROFESSIONNELLE",
+   "buyer": "Ville de Saint Hilaire de Riez (85)",
+   "published": "2026-12-16",
+   "deadline": "2027-01-08T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120990",
+   "procedure_id": "b755ca47-20e5-4de5-9af6-9b34d32a813f",
+   "description": "",
+   "departments": [
+    "85"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "79998000",
+    "77312100",
+    "90680000",
+    "79620000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien des espaces publics",
+    "Nettoyage manuel des plages",
+    "Activités diverses – mise à disposition de personnel"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "461"
+   ]
+  },
+  {
+   "id": "boamp:26-121541",
+   "source": "BOAMP",
+   "source_id": "26-121541",
+   "title": "Prestations sécurité et protection du public pour le festival Les Nuits Secrètes des 23, 24 et 25 juillet 2027.",
+   "buyer": "Association les NUITS SECRETES",
+   "published": "2026-12-16",
+   "deadline": "2027-01-21T18:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121541",
+   "procedure_id": null,
+   "description": "Prestations sécurité et protection du public pour le festival des nuits secrètes des 23, 24 et 25 juillet 2027.",
+   "departments": [
+    "02",
+    "59",
+    "60",
+    "80"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "79710000",
+    "79713000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 600000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Sécurité et protection du public",
+    "Gardiennage"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138"
+   ]
+  },
+  {
+   "id": "boamp:26-121777",
+   "source": "BOAMP",
+   "source_id": "26-121777",
+   "title": "Accompagnement de projets participatifs de Végétalisation de l’espace public du 18ème",
+   "buyer": "MAIRIE DU 18E ARRONDISSEMENT",
+   "published": "2026-12-16",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121777",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "358",
+    "116",
+    "274"
+   ]
+  },
+  {
    "id": "ted:871211-2026",
    "source": "TED",
    "source_id": "871211-2026",
