@@ -114886,6 +114886,199 @@
    "summary": "",
    "lots": [],
    "updated": ""
+  },
+  {
+   "id": "ted:875765-2026",
+   "source": "TED",
+   "source_id": "875765-2026",
+   "title": "Prestations relatives au cycle de formation \"Propriété intellectuelle logicielle\"",
+   "buyer": "Inria - Service achats marchés",
+   "published": "2026-12-17",
+   "deadline": "2027-01-20T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/875765-2026",
+   "procedure_id": "461aeff0-4a47-4bee-8101-ec30d4bf38cb",
+   "description": "Le présent marché a pour objet des prestations relatives au cycle de formation \"Propriété intellectuelle logicielle\"",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79632000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 125000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:875854-2026",
+   "source": "TED",
+   "source_id": "875854-2026",
+   "title": "Programme de sensibilisation et de communication engageante visant à améliorer les performances de tri sur les quatre territoires adhérents du SMITOM du Nord Seine-et-Marne",
+   "buyer": "SMITOM du Nord Seine-et-Marne",
+   "published": "2026-12-17",
+   "deadline": "2027-01-28T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/875854-2026",
+   "procedure_id": "1a040994-ccde-4438-91f1-9b92f9dc304a",
+   "description": "Le SMITOM du Nord Seine-et-Marne a été lauréat de l’appel à projets « Collecte 2024 » de Citeo, qui vise à optimiser la collecte des emballages ménagers, papiers et imprimés dans le cadre de l’activation du Levier 3, dont l’objectif est de réduire le taux de refus en entrée de centre de tri. Un second programme, susceptible de bénéficier d’un cofinancement par le Fonds Européen de Développement Régional, complète ce…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90500000",
+    "71800000",
+    "79342311",
+    "79970000",
+    "80540000",
+    "80590000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Sensibilisation en porte-à-porte en habitat pavillonnaire et rural",
+    "Sensibilisation en porte-à-porte en habitat collectif",
+    "Animations de proximité en pied d’immeuble",
+    "Compléments de communication"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:877791-2026",
+   "source": "TED",
+   "source_id": "877791-2026",
+   "title": "26N0355 - Gestion et animation de la recyclerie des Moulins",
+   "buyer": "METROPOLE NICE COTE D'AZUR",
+   "published": "2026-12-17",
+   "deadline": "2027-01-27T14:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/877791-2026",
+   "procedure_id": "056c44a3-c1c0-45f8-8917-10c9ae997369",
+   "description": "La présente consultation est lancée suivant la procédure : Marché à procédure adaptée - articles R.2123-1-3° et R.2123-2 du Code de la commande publique. La consultation a pour objet : Exploitation et animation d'une installation de proximité de collecte et de tri des objets encombrants, d'une recyclerie et d'un espace pédagogique. Lieu d'exécution : Recyclerie des Moulins, 19 Rue Mère Teresa, 06200 Nice",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "85320000",
+    "90514000",
+    "80511000",
+    "80590000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 611848.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:879503-2026",
+   "source": "TED",
+   "source_id": "879503-2026",
+   "title": "Prestations de coaching, d’accompagnement et d’assessment du personnel médical et non médical des établissements du GHT Yvelines Sud",
+   "buyer": "Centre Hospitalier de Versailles",
+   "published": "2026-12-17",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/879503-2026",
+   "procedure_id": "af9fedba-fdde-4256-8002-b92329bf759b",
+   "description": "Prestations de coaching, d’accompagnement et d’assessment du personnel médical et non médical des établissements du GHT Yvelines Sud.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79633000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Accompagnement individuel et collectif pour le personnel médical et non médical de la direction commune de Versailles",
+    "Assessment pour le personnel médical et non médical de la direction commune de Versailles",
+    "Accompagnement individuel et collectif pour le personnel médical et non médical de la direction commune de Rambouillet",
+    "Assessment pour le personnel médical et non médical de la direction commune de Rambouillet"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:879951-2026",
+   "source": "TED",
+   "source_id": "879951-2026",
+   "title": "PRESTATIONS DE FORMATIONS PROFESSIONNELLES ET MISE À DISPOSITION D’UN PLATEAU TECHNIQUE DANS LE CADRE DU DISPOSITIF SFER INDUSTRIE - 2 LOTS",
+   "buyer": "CHAMBRE DE COMMERCE ET D'INDUSTRIE DE REGION HAUTS-DE-FRANCE",
+   "published": "2026-12-17",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/879951-2026",
+   "procedure_id": "c237ca49-e300-4b35-a0e0-3e5ebf995046",
+   "description": "La présente consultation est lancée à la suite de la déclaration sans suite de la procédure antérieure (référence CCIR-FORM-2026-53 publié au BOAMP sous la référence 26-96492 et JOUE sous la référence 689425-2026) pour motif d'intérêt général lié à une redéfinition du besoin. Le présent marché a pour objet la sélection d'un prestataire chargé d'assurer, pour le compte de CCIR, la mise en œuvre de prestations…",
+   "departments": [],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Titre professionnel CONDUCTEUR D’INSTALLATION DE MACHINES AUTOMATISEES montant maximum par période",
+    "Titre Professionnel TECHNICIEN DE MAINTENANCE INDUSTRIELLE"
+   ],
+   "updated": ""
   }
  ]
 }
