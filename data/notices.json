@@ -114416,6 +114416,261 @@
    "updated": ""
   },
   {
+   "id": "boamp:26-120416",
+   "source": "BOAMP",
+   "source_id": "26-120416",
+   "title": "Mission d’assistance à maîtrise d’ouvrage pour l’autonomie numérique des Manufactures Nationales",
+   "buyer": "MN-S&MN",
+   "published": "2026-12-15",
+   "deadline": "2027-01-14T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120416",
+   "procedure_id": "dc6505f6-1ae4-4002-a28e-981686f9ce32",
+   "description": "Mission d’assistance à maîtrise d’ouvrage pour l’autonomie numérique des Manufactures nationales - Sèvres & Mobilier National via l’infrastructure mutualisée, la migration vers Microsoft 365 et l’accompagnement au changement",
+   "departments": [
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "72224000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-120426",
+   "source": "BOAMP",
+   "source_id": "26-120426",
+   "title": "Formations en santé et sécurité au travail. Cette consultation fait suite à une précédente procédure déclarée sans suite pour deux lots : - Lot 1 : Conduite en sécurité des engins de chanti",
+   "buyer": "VILLE DE LIMOGES",
+   "published": "2026-12-15",
+   "deadline": "2027-01-18T12:30",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120426",
+   "procedure_id": "77a29f21-7c4f-49f6-b11a-c820740f5e7a",
+   "description": "La procédure de passation utilisée est : l'appel d'offres ouvert. Elle est soumise aux dispositions des articles L. 2124-2, R. 2124-2 1° et R. 2161-2 à R. 2161-5 du Code de la commande publique. L'accord-cadre avec maximum est passé en application des articles L2125-1 1°, R. 2162-1 à R. 2162-6 à 2162-14 du Code de la commande publique. Il donnera lieu à l'émission de bons de commande et à la conclusion de marchés…",
+   "departments": [
+    "87"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "80511000",
+    "80330000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 660000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Conduite en sécurité des engins de chantier et nacelles",
+    "Habilitations électriques et sensibilisations risques électriques"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-120906",
+   "source": "BOAMP",
+   "source_id": "26-120906",
+   "title": "Realisation D'Actions De Formation Sur Le Theme Sapeurs Pompiers Pour Le Compte De La Delegation Ile-De-France",
+   "buyer": "Cnfpt - Délégation Ile de France",
+   "published": "2026-12-15",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120906",
+   "procedure_id": null,
+   "description": "Durée : - Pour une période de 24 mois ferme à partir du 04/10/2027 ou de sa date de notification si celle-ci est postérieure pour les lots 3, 4, 5, 6, 7 et 8 - Pour une période de 19 mois ferme à partir du 04/03/2028 pour les lots 1 et 2",
+   "departments": [
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "1 : Lot n°1 Formations relatives aux entretiens d'explicitations. Lot n°1 Formations relatives aux entretiens d'explicitations",
+    "2 : Lot n°2 Formations relatives à la fonction de formateurs de sapeurs-pompiers . Lot n°2 Formations relatives à la fonction de formateurs de sapeurs-pompiers",
+    "3 : Lot n°3 Formations relatives à l'animation de sections de jeunes sapeurs-pompiers. Lot n°3 Formations relatives à l'animation de sections de jeunes…",
+    "4 : Lot n°4 Formations relatives aux agents des Cta/Codis (opérateurs et chefs de salle). Lot n°4 Formations relatives aux agents des Cta/Codis (opérateurs et…",
+    "5 : Lot n°5 Formations relatives aux violences urbaines. Lot n°5 Formations relatives aux violences urbaines",
+    "6 : Lot n°6 Formations relatives aux moniteurs en conduite préventive de véhicules d'urgence des Services Départementaux Incendie et Secours (Sdis) Sans Piste…",
+    "7 : Lot n°7 Formations relatives aux moniteurs en conduite préventive de véhicules d'urgence des Services Départementaux Incendie et Secours (Sdis) Avec Piste…",
+    "8 : Lot n°8 Formations relatives à la prise en charge des personnalités complexes. Lot n°8 Formations relatives à la prise en charge des personnalités complexes"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-121122",
+   "source": "BOAMP",
+   "source_id": "26-121122",
+   "title": "Manager les Seniors",
+   "buyer": "ECOLE NATIONALE SUPERIEURE DE SECURITE SOCIALE",
+   "published": "2026-12-15",
+   "deadline": "2027-01-22T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121122",
+   "procedure_id": null,
+   "description": "La présente consultation concerne des prestations de formation sur le thème : Manager les Seniors",
+   "departments": [
+    "42"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-121174",
+   "source": "BOAMP",
+   "source_id": "26-121174",
+   "title": "Prestations de formation co-développement",
+   "buyer": "ENSAM",
+   "published": "2026-12-15",
+   "deadline": "2027-01-20T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121174",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-121255",
+   "source": "BOAMP",
+   "source_id": "26-121255",
+   "title": "Animations de sensibilisation au tri et à la réduction des déchets",
+   "buyer": "Syndicat Départemental des Ordures Ménagères (SYDOM) de l'Aveyron",
+   "published": "2026-12-15",
+   "deadline": "2027-02-01T18:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121255",
+   "procedure_id": null,
+   "description": "L'objet du marché est de pourvoir, pour le compte du SYDOM Aveyron, à la réalisation d'animations de sensibilisation au tri, à la réduction et à la valorisation des déchets dans les classes de primaire et de collège, ainsi qu'à l'animation d'ateliers thématiques au centre de tri ECOTRI de Millau.",
+   "departments": [
+    "12"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "80000000",
+    "80540000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Animations dans les classes de primaire et de collège",
+    "Ateliers thématiques au centre de tri ECOTRI de Millau"
+   ],
+   "updated": ""
+  },
+  {
    "id": "ted:870286-2026",
    "source": "TED",
    "source_id": "870286-2026",
@@ -114482,6 +114737,40 @@
    "match": [
     "cpv",
     "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:872217-2026",
+   "source": "TED",
+   "source_id": "872217-2026",
+   "title": "2026A0273 - Enseignement et encadrement de l’activité « voile » aux enfants accueillis à l’École Départementale de la Mer située à Saint Jean Cap Ferrat, principalement âgés de 7 à 12 ans",
+   "buyer": "CD des A-M - Direction de la citoyenneté, de la jeunesse et des sports (DCJS)",
+   "published": "2026-12-16",
+   "deadline": "2027-01-20T15:30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/872217-2026",
+   "procedure_id": "7081783b-fcd1-450b-a200-f55e9ac7c6d5",
+   "description": "2026A0273 - Enseignement et encadrement de l'activité « voile » aux enfants accueillis à l'École Départementale de la Mer située à Saint Jean Cap Ferrat, principalement âgés de 7 à 12 ans",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "80413000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
    ],
    "alt_urls": {},
    "supersedes": [],
