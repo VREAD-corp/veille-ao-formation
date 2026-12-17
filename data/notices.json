@@ -115147,6 +115147,89 @@
    "updated": ""
   },
   {
+   "id": "boamp:26-122181",
+   "source": "BOAMP",
+   "source_id": "26-122181",
+   "title": "FORMATIONS_AMI_IFS",
+   "buyer": "Rectorat d'Aix-Marseille",
+   "published": "2026-12-17",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122181",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "04",
+    "05",
+    "06",
+    "13",
+    "83",
+    "84"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-118272"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-122220",
+   "source": "BOAMP",
+   "source_id": "26-122220",
+   "title": "Formation des assistantes maternelles agréées par la Collectivité Territoriale de Martinique",
+   "buyer": "COLLECTIVITE TERRITORIALE DE MARTINIQUE",
+   "published": "2026-12-17",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122220",
+   "procedure_id": null,
+   "description": "Il s'agit d'une formation obligatoire et préalable à l'accueil d'enfants, agréée par la Collectivité Territoriale de la Martinique et prévue par le code de l'action sociale. L'accueil des enfants est effectif après la réalisation de la première partie de la formation obligatoire de 80 heures, validée par une évaluation et la réception d'une attestation d'autorisation d'exercice du métier par le service PMI. Cette…",
+   "departments": [
+    "972"
+   ],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "80510000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
    "id": "ted:875765-2026",
    "source": "TED",
    "source_id": "875765-2026",

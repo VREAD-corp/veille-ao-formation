@@ -158413,6 +158413,181 @@
    ]
   },
   {
+   "id": "boamp:26-122303",
+   "source": "BOAMP",
+   "source_id": "26-122303",
+   "title": "Prestations d’abattage, d’essouchage et de tailles diverses dans le cadre de l’entretien du patrimoine arboricole de la ville de Nevers",
+   "buyer": "Ville de Nevers",
+   "published": "2026-12-17",
+   "deadline": "2027-01-14T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122303",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "58"
+   ],
+   "regions": [
+    "Bourgogne-Franche-Comté"
+   ],
+   "cpv": [
+    "77211400"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-122414",
+   "source": "BOAMP",
+   "source_id": "26-122414",
+   "title": "Prestation de nettoyage des locaux de la commune de Marles-en-Brie",
+   "buyer": "Commune de Marles-en-Brie",
+   "published": "2026-12-17",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122414",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "77",
+    "91",
+    "94"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-122493",
+   "source": "BOAMP",
+   "source_id": "26-122493",
+   "title": "Prestations d'éco pâturage sur la ZAC SAINT-SAUVEUR à Lille L'éco-pâturage a pour objectifs d'entretenir les espaces, de lutter contre les espèces invasives, et de maintenir ouverts les milieux....",
+   "buyer": "Spl euralille",
+   "published": "2026-12-17",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122493",
+   "procedure_id": null,
+   "description": "Prestations d'éco pâturage sur la ZAC SAINT-SAUVEUR à Lille L'éco-pâturage a pour objectifs d'entretenir les espaces, de lutter contre les espèces invasives, et de maintenir ouverts les milieux. Il permettra aussi une occupation et une animation continue du site, avec un déplacement quotidien du troupeau. La pression animale sera adaptée aux conditions écologiques du site soit de 0,5 à 1 UGB (unité gros bétail) par…",
+   "departments": [
+    "59",
+    "62"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-122534",
+   "source": "BOAMP",
+   "source_id": "26-122534",
+   "title": "Fourniture, installation, paramétrage, intégration, mise en service et exploitation de solutions de sûreté/sécurité pour les bâtiments et parkings gérés/exploités ou appartenant à",
+   "buyer": "Régie Régionale des transports Publics Haute-Garonne",
+   "published": "2026-12-17",
+   "deadline": "2027-01-18T14:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122534",
+   "procedure_id": null,
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Le contrat est susceptible d'être reconduit dans les conditions du cahier des charges",
+   "departments": [
+    "31"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "50610000",
+    "42961100",
+    "79711000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "01 : Fourniture, installation, paramétrage, intégration, mise en service et exploitation de solutions de sûreté/sécurité, comprenant notamment : alarme…",
+    "02 : Télésurveillance et interventions (24/7)"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "274"
+   ]
+  },
+  {
    "id": "ted:875181-2026",
    "source": "TED",
    "source_id": "875181-2026",
