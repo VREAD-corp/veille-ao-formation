@@ -115421,6 +115421,351 @@
     "Titre Professionnel TECHNICIEN DE MAINTENANCE INDUSTRIELLE"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-121621",
+   "source": "BOAMP",
+   "source_id": "26-121621",
+   "title": "Formation en hygiène et sécurité",
+   "buyer": "Commune de Cherbourg-en-Cotentin",
+   "published": "2026-12-18",
+   "deadline": "2027-01-20T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121621",
+   "procedure_id": "2e0a684e-5cea-4859-9cd2-cbb341fa6af4",
+   "description": "",
+   "departments": [
+    "50"
+   ],
+   "regions": [
+    "Normandie"
+   ],
+   "cpv": [
+    "80530000",
+    "80550000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 105000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Permis de conduire AM, B, C, BE, CE, D, B96, 125 cm3",
+    "Habilitation électriques",
+    "CATEC"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-121742",
+   "source": "BOAMP",
+   "source_id": "26-121742",
+   "title": "FORMATION AU MANAGEMENT, OPERATIONNEL ET ORGANISATIONNEL POUR LES MANAGERS DE LA REGION ILE-DE-FRANCE",
+   "buyer": "Région Ile de France",
+   "published": "2026-12-18",
+   "deadline": "2027-01-18T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121742",
+   "procedure_id": "e141525b-371c-4361-94a1-32914ca9ff27",
+   "description": "",
+   "departments": [
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79632000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-121779",
+   "source": "BOAMP",
+   "source_id": "26-121779",
+   "title": "Prestations de formation à destination des agents de la Ville de Troyes, de Troyes Champagne Métropole, du CMAS de Troyes et de la Maison du Boulanger Relance des lots 13-15-16 et 22-.",
+   "buyer": "Service commande publique",
+   "published": "2026-12-18",
+   "deadline": "2027-01-18T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121779",
+   "procedure_id": "77c98860-d7a9-45dc-a5f9-db81fbb37c31",
+   "description": "La Commune de Troyes, la Communauté d’agglomération de Troyes Champagne Métropole, le Centre Municipal d'Action Sociale de Troyes (CMAS) et La Maison du Boulanger ont souhaité à s'associer et constituer un groupement de commandes afin de retenir divers prestataires dans le cadre de besoins transversaux, besoins ainsi mutualisés, en matière de formation des agents de ces différentes entités. Dans ce cadre, la commune…",
+   "departments": [
+    "10"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "79632000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Certiphyto",
+    "Atmosphère explosive (ATEX)",
+    "Risques chimiques",
+    "Accroche, levage et structures"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-122002",
+   "source": "BOAMP",
+   "source_id": "26-122002",
+   "title": "ACTIONS DE FORMATION DANS LE CADRE DE PREPARATIONS OPERATIONNELLES A L'EMPLOI COLLECTIVES (POEC) POUR LES ENTREPRISES AFFILEES A OPCO MOBILITES DANS LES DROM (GUADELOUPE, MARTINIQUE, GUYANE et la REUN",
+   "buyer": "OPCO MOBILITES",
+   "published": "2026-12-18",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122002",
+   "procedure_id": "a7a3e7f0-43ea-4ba4-b227-99d02b4e2fd3",
+   "description": "Le présent marché a pour objet des prestations de formation dans le cadre de la préparation opérationnelle à l'emploi collective (POEC) dans les DROM (Guadeloupe, Martinique, Guyane et La Réunion) permettant à plusieurs demandeurs d'emploi de bénéficier d'une formation nécessaire à l'acquisition des compétences requises pour occuper des emplois correspondant à des besoins identifiés",
+   "departments": [
+    "92"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 2613600.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n°1 - GUADELOUPE : RNCP38101 - TP - Mécanicien de Maintenance Automobile (services de l'automobile)",
+    "Lot n°2 - GUADELOUPE : TP Conducteur de transports en commun sur route - RNCP37878 (Transport routier de voyageurs)",
+    "Lot n°3 - GUADELOUPE : RNCP41532 - TP - Carrossier réparateur (services de l'automobile)",
+    "Lot n°4 - GUADELOUPE : Technicien électromécanicien automobile BLOC 1 & 2 - RNCP 38295BC01 - RNCP 38295BC02 5 (services de l'automobile)",
+    "Lot n°5 - GUYANE : PERMIS D + FIMO (transport routier de voyageurs)",
+    "Lot n°6 - GUYANE : PERMIS C + FIMO (transport routier de marchandises)",
+    "Lot n°7 - LA REUNION : Maintenance des véhicules hybrides et électriques & IRVE (services de l'automobile)",
+    "Lot n°8 - LA REUNION : Maintenance Mécanicien cycles et EDPM (services de l'automobile)",
+    "Lot n°9 - LA REUNION : Mécanicien de Maintenance Automobile - RNCP38101BC01 & RNCP38101BC02 Nord (services de l'automobile)",
+    "Lot n°10 - LA REUNION : Mécanicien de Maintenance Automobile - RNCP38101BC01 & RNCP38101BC02 Sud (services de l'automobile)",
+    "Lot n°11 - LA REUNION : TP - Carrossier réparateur - RNCP41532BC01 (services de l'automobile)",
+    "Lot n°12 - LA REUNION : Maintenance véhicules (bus & autocar) réseau inter-urbain (Transport routier de voyageurs)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:880822-2026",
+   "source": "TED",
+   "source_id": "880822-2026",
+   "title": "ACTIONS DE FORMATION DANS LE CADRE DE PREPARATIONS OPERATIONNELLES A L'EMPLOI COLLECTIVES (POEC) POUR LES ENTREPRISES AFFILEES A OPCO MOBILITES DANS LES DROM (GUADELOUPE, MARTINIQUE, GUYANE et la REUNION)",
+   "buyer": "OPCO MOBILITES",
+   "published": "2026-12-18",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/880822-2026",
+   "procedure_id": "a7a3e7f0-43ea-4ba4-b227-99d02b4e2fd3",
+   "description": "Le présent marché a pour objet des prestations de formation dans le cadre de la préparation opérationnelle à l'emploi collective (POEC) dans les DROM (Guadeloupe, Martinique, Guyane et La Réunion) permettant à plusieurs demandeurs d'emploi de bénéficier d'une formation nécessaire à l'acquisition des compétences requises pour occuper des emplois correspondant à des besoins identifiés",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 2613600.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n°1 - GUADELOUPE : RNCP38101 - TP - Mécanicien de Maintenance Automobile (services de l'automobile)",
+    "Lot n°2 - GUADELOUPE : TP Conducteur de transports en commun sur route - RNCP37878 (Transport routier de voyageurs)",
+    "Lot n°3 - GUADELOUPE : RNCP41532 - TP - Carrossier réparateur (services de l'automobile)",
+    "Lot n°4 - GUADELOUPE : Technicien électromécanicien automobile BLOC 1 & 2 - RNCP 38295BC01 - RNCP 38295BC02 5 (services de l'automobile)",
+    "Lot n°5 - GUYANE : PERMIS D + FIMO (transport routier de voyageurs)",
+    "Lot n°6 - GUYANE : PERMIS C + FIMO (transport routier de marchandises)",
+    "Lot n°7 - LA REUNION : Maintenance des véhicules hybrides et électriques & IRVE (services de l'automobile)",
+    "Lot n°8 - LA REUNION : Maintenance Mécanicien cycles et EDPM (services de l'automobile)",
+    "Lot n°9 - LA REUNION : Mécanicien de Maintenance Automobile - RNCP38101BC01 & RNCP38101BC02 Nord (services de l'automobile)",
+    "Lot n°10 - LA REUNION : Mécanicien de Maintenance Automobile - RNCP38101BC01 & RNCP38101BC02 Sud (services de l'automobile)",
+    "Lot n°11 - LA REUNION : TP - Carrossier réparateur - RNCP41532BC01 (services de l'automobile)",
+    "Lot n°12 - LA REUNION : Maintenance véhicules (bus & autocar) réseau inter-urbain (Transport routier de voyageurs)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:881247-2026",
+   "source": "TED",
+   "source_id": "881247-2026",
+   "title": "Formation en hygiène et sécurité",
+   "buyer": "Commune de Cherbourg-en-Cotentin",
+   "published": "2026-12-18",
+   "deadline": "2027-01-20T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/881247-2026",
+   "procedure_id": "2e0a684e-5cea-4859-9cd2-cbb341fa6af4",
+   "description": "Formation en hygiène et sécurité",
+   "departments": [],
+   "regions": [
+    "Normandie"
+   ],
+   "cpv": [
+    "80530000",
+    "80550000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 105000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Permis de conduire AM, B, C, BE, CE, D, B96, 125 cm3",
+    "Habilitation électriques",
+    "CATEC"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:882342-2026",
+   "source": "TED",
+   "source_id": "882342-2026",
+   "title": "Prestations de formation à destination des agents de la Ville de Troyes, de Troyes Champagne Métropole, du CMAS de Troyes et de la Maison du Boulanger Relance des lots 13-15-16 et 22-.",
+   "buyer": "Commune de Troyes",
+   "published": "2026-12-18",
+   "deadline": "2027-01-18T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/882342-2026",
+   "procedure_id": "77c98860-d7a9-45dc-a5f9-db81fbb37c31",
+   "description": "La Commune de Troyes, la Communauté d’agglomération de Troyes Champagne Métropole, le Centre Municipal d'Action Sociale de Troyes (CMAS) et La Maison du Boulanger ont souhaité à s'associer et constituer un groupement de commandes afin de retenir divers prestataires dans le cadre de besoins transversaux, besoins ainsi mutualisés, en matière de formation des agents de ces différentes entités. Dans ce cadre, la commune…",
+   "departments": [],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "79632000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Certiphyto",
+    "Atmosphère explosive (ATEX)",
+    "Risques chimiques",
+    "Accroche, levage et structures"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:882454-2026",
+   "source": "TED",
+   "source_id": "882454-2026",
+   "title": "FORMATION AU MANAGEMENT, OPERATIONNEL ET ORGANISATIONNEL POUR LES MANAGERS DE LA REGION ILE-DE-FRANCE",
+   "buyer": "Région Ile de France",
+   "published": "2026-12-18",
+   "deadline": "2027-01-18T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/882454-2026",
+   "procedure_id": "e141525b-371c-4361-94a1-32914ca9ff27",
+   "description": "FORMATION AU MANAGEMENT, OPERATIONNEL ET ORGANISATIONNEL POUR LES MANAGERS DE LA REGION ILE-DE-FRANCE",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79632000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
   }
  ]
 }
