@@ -115605,6 +115605,47 @@
    "updated": ""
   },
   {
+   "id": "boamp:26-123053",
+   "source": "BOAMP",
+   "source_id": "26-123053",
+   "title": "Formations action sociale et solidarité",
+   "buyer": "Département de la Haute-Savoie",
+   "published": "2026-12-18",
+   "deadline": "2027-02-05T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123053",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "74"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "1 : Lot n°1 Formation à l'approche systémique. Le travail social, éducatif ou médico-social conduit à rencontrer des personnes en difficulté ou en souffrance…",
+    "3 : Lot n°2 L'approche transculturelle en périnatalité. Comprendre et accompagner les différentes cultures autour du berceau : La culture, les traditions…"
+   ],
+   "updated": ""
+  },
+  {
    "id": "ted:880822-2026",
    "source": "TED",
    "source_id": "880822-2026",

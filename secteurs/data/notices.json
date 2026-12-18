@@ -161042,6 +161042,47 @@
    ]
   },
   {
+   "id": "boamp:26-123207",
+   "source": "BOAMP",
+   "source_id": "26-123207",
+   "title": "La présente consultation concerne : prestation de nettoyage et d'entretien des locaux communaux : - Ecole élémentaire - Ecole maternelle - Périscolaire - Maison du Temps Libre",
+   "buyer": "VILLE DE NANTEUIL-LE-HAUDOUIN",
+   "published": "2026-12-18",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123207",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "60"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
    "id": "ted:880265-2026",
    "source": "TED",
    "source_id": "880265-2026",
