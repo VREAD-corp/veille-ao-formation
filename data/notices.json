@@ -115848,6 +115848,172 @@
     "Animations santé et bien-être en milieu naturel"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-122784",
+   "source": "BOAMP",
+   "source_id": "26-122784",
+   "title": "Formation aux métiers de l'animation pour la ville d'Asnières-sur-Seine",
+   "buyer": "Mairie d'Asnières sur Seine",
+   "published": "2026-12-20",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122784",
+   "procedure_id": "18736c2e-9598-4210-bc7e-290226e3121b",
+   "description": "La mise en oeuvre de formations dans les domaines de l'animation. Formations diplômantes du secteur animation (bafa/bafd) pour les agents de la Ville.",
+   "departments": [
+    "75",
+    "92"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000",
+    "80511000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-122836",
+   "source": "BOAMP",
+   "source_id": "26-122836",
+   "title": "Accord cadre portant sur des prestations d'animation de groups d'analyse des pratiques professionnelles (GAPP).",
+   "buyer": "GROUPEMENT D’INTERET PUBLIC SAMUSOCIAL DE PARIS",
+   "published": "2026-12-20",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122836",
+   "procedure_id": "a66e7e9d-6029-4392-86d3-f21563dcc7df",
+   "description": "Le présent marché a pour objet l’animation de groupes d’analyse des pratiques professionnelles (GAPP) auprès des équipes du Samusocial de Paris.",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-122864",
+   "source": "BOAMP",
+   "source_id": "26-122864",
+   "title": "PROGRAMMATON CAPPEI 2027/2030",
+   "buyer": "Formiris",
+   "published": "2026-12-20",
+   "deadline": "2027-02-15T23:59",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122864",
+   "procedure_id": "949fdae3-10a8-4b7b-94f2-3f2f76d36ed7",
+   "description": "la programmation CAPPEI 2027-2030 de la formation professionnelle continue des enseignants de l'Enseignement privé sous contrat pour les objets suivants :  Conception et réalisation d'actions de formation préparant à la certification CAPPEI  Montée en compétences des tuteurs accompagnant les enseignants qui préparent le CAPPEI",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-123051",
+   "source": "BOAMP",
+   "source_id": "26-123051",
+   "title": "Marché de formations professionnelles à destination des agents des Crous de Créteil, Paris et Versailles",
+   "buyer": "Crous de Paris",
+   "published": "2026-12-20",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123051",
+   "procedure_id": "30604997-5e58-4c20-a6e8-ce26e8e18be9",
+   "description": "Marché mutualisé - groupement de commande entre les 3 Crous franciliens. Durée initiale d'1 an renouvelable 3 fois tacitement dans la limite de 4 ans max. Accord cadre à bons de commande. 14 lots",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80511000",
+    "79632000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Préparation aux concours",
+    "Carrière : évolution professionnelle",
+    "Encadrement",
+    "Gestion des ressources humaines",
+    "Finances et comptabilité",
+    "Bureautique",
+    "Compétences transversales",
+    "Français écrit et oral",
+    "Anglais",
+    "Culture administrative",
+    "Sécurité alimentaire",
+    "Formation culinaires"
+   ],
+   "updated": ""
   }
  ]
 }
