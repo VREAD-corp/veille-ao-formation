@@ -162567,6 +162567,372 @@
    "descriptors": [
     "363"
    ]
+  },
+  {
+   "id": "boamp:26-122558",
+   "source": "BOAMP",
+   "source_id": "26-122558",
+   "title": "Prestations de gardiennage et de surveillance des bâtiments et sites du TO",
+   "buyer": "Communauté d'Agglomération Territoire de la Côte Ouest (974)",
+   "published": "2026-12-20",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122558",
+   "procedure_id": "0e4b8a73-5ee4-4667-9b42-54ba97150920",
+   "description": "La présente consultation a pour objet la réalisation de prestations de gardiennage, de surveillance humaine, de rondes de sécurité, de prévention incendie, de surveillance portuaire, d'intervention sur alarme et de sécurisation des manifestations organisées par le TO (y compris les mesures concrètes proposées pour réduire les impacts environnementaux directement liés à l'exécution du marché notamment l'utilisation…",
+   "departments": [
+    "974"
+   ],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "79713000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 2379036.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138"
+   ]
+  },
+  {
+   "id": "boamp:26-122563",
+   "source": "BOAMP",
+   "source_id": "26-122563",
+   "title": "Prestation d'entretien et de restauration de la végétation sur le périmètre d'intervention du SYMBHI",
+   "buyer": "Syndicat Mixte des Bassins Hydrauliques de l'Isère (SYMBHI)",
+   "published": "2026-12-20",
+   "deadline": "2027-02-08T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122563",
+   "procedure_id": "ab6fbb4d-3371-43be-a3b3-43ab4e8e0044",
+   "description": "Passation d'accords-cadres à bons de commande pour des services d'entretien et de restauration de la végétation sur le périmètre d'intervention du SYMBHI soit principalement aux abords des cours d'eau, sur les zones humides et digues gérés par le SYMBHI.",
+   "departments": [
+    "38"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "UT Drac - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés - Secteurs 1+2",
+    "UT Voironnais - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés Secteur 5",
+    "UT Grésivaudan - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés - Secteurs 6+7",
+    "UT Romanche - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés - Secteur 3",
+    "UT Vercors - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés - Secteur 4",
+    "UT Sud Grésivaudan - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés - Secteur 8",
+    "UT Drac - Gestion de la végétation - Secteur 1 : Matheysine",
+    "UT Drac - Gestion de la végétation - Secteur 2 : Trièves",
+    "UT Romanche - Gestion de la végétation - Secteur 3 : Trièves",
+    "UT Vercors - Gestion de la végétation",
+    "UT Voironnais - Gestion de la végétation",
+    "UT Grésivaudan - Gestion de la végétation - Secteur 6"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "358",
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-122597",
+   "source": "BOAMP",
+   "source_id": "26-122597",
+   "title": "Prestations de nettoyage des locaux et de la vitrerie de l'Université Rennes 2 - Sites de Rennes et Saint-Brieuc",
+   "buyer": "Université Rennes 2",
+   "published": "2026-12-20",
+   "deadline": "2027-02-02T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122597",
+   "procedure_id": "aa910e00-811b-4f23-81b3-457b347d234f",
+   "description": "",
+   "departments": [
+    "22",
+    "29",
+    "35",
+    "53",
+    "56",
+    "72"
+   ],
+   "regions": [
+    "Bretagne",
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90910000",
+    "90911200",
+    "90911300",
+    "90919200",
+    "90919300",
+    "90900000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "363"
+   ]
+  },
+  {
+   "id": "boamp:26-122601",
+   "source": "BOAMP",
+   "source_id": "26-122601",
+   "title": "SERVICE - ORGANISATION D'EVENEMENT - NOUVEAU FESTIVAL 2027-2030 (9 LOTS)",
+   "buyer": "Région Nouvelle-Aquitaine",
+   "published": "2026-12-20",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122601",
+   "procedure_id": "510b3004-7fdf-488d-b1a1-210eef16ee83",
+   "description": "La Région Nouvelle-Aquitaine organise depuis 2017 un événementiel destiné aux lycéens et apprentis de son territoire, le Nouveau Festival. Depuis la troisième édition au printemps 2019, le Nouveau Festival a pris la forme d’un rassemblement unique sur deux jours. Depuis 2022, 2000 à 3000 jeunes sont accueillis chaque année sur le site du rocher de Palmer et bénéficient d’un suivi et d’un accompagnement tout au long…",
+   "departments": [
+    "33"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "79952000",
+    "71700000",
+    "71317200",
+    "90500000",
+    "79710000",
+    "55520000",
+    "55521200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-112520"
+   ],
+   "summary": "",
+   "lots": [
+    "LOCATION ET INSTALLATION DE TENTES/CHAPITEAUX, BARRIERAGE ET PETIT MATERIEL",
+    "MISE A DISPOSITION DE MATERIEL TECHNIQUE, SON, LUMIERE, VIDEO ET BACK LINE",
+    "GESTION DE LA SECURITE ET DES PARKINGS",
+    "GESTION DES DECHETS – SENSIBILISATION AU TRI",
+    "MISE A DISPOSITION, INSTALLATION ET MAINTENANCE DE TOILETTES SECHES",
+    "VERIFICATIONS ELECTRIQUES DU SITE",
+    "MISSIONS DE SECOURISME",
+    "RESTAURATION D’EQUIPE",
+    "LIVRAISON DE REPAS ET DE MATERIELS POUR LA BUVETTE"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "445",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-122612",
+   "source": "BOAMP",
+   "source_id": "26-122612",
+   "title": "Entretien des zones d'activités et désherbage des voiries de La Flèche",
+   "buyer": "Communauté de Communes du Pays Fléchois",
+   "published": "2026-12-20",
+   "deadline": "2027-02-04T18:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122612",
+   "procedure_id": "2de8f5b7-e8c3-41cd-98bd-5ba6cca37ff1",
+   "description": "",
+   "departments": [
+    "72"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 630000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien des zones d'activités",
+    "Désherbage des rues - ZONE A",
+    "Désherbage des rues - ZONE B"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-122673",
+   "source": "BOAMP",
+   "source_id": "26-122673",
+   "title": "Prestations de nettoyage courant des locaux et surfaces vitrées",
+   "buyer": "commune de Petite-Forêt",
+   "published": "2026-12-20",
+   "deadline": "2027-02-02T09:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122673",
+   "procedure_id": "e7e0edb3-3abd-44c1-b966-855387ef2a8e",
+   "description": "Nettoyage des locaux et vitreries",
+   "departments": [
+    "59"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "90919000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "471"
+   ]
+  },
+  {
+   "id": "boamp:26-122687",
+   "source": "BOAMP",
+   "source_id": "26-122687",
+   "title": "Prestations de sûreté et sécurité incendie",
+   "buyer": "Avignon Université",
+   "published": "2026-12-20",
+   "deadline": "2027-02-02T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122687",
+   "procedure_id": "61628202-f2f9-4565-8161-ea45937ea466",
+   "description": "Accord-cadre à bons de commande mono-attributaire de services pour des prestations de sûreté et sécurité incendie, divisé en 3 lots.",
+   "departments": [
+    "13",
+    "30",
+    "84"
+   ],
+   "regions": [
+    "Occitanie",
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "79713000",
+    "79710000",
+    "79714000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-115592"
+   ],
+   "summary": "",
+   "lots": [
+    "Mise à disposition récurrente d'agents SSIAP 1 et 2",
+    "Réalisation de missions ponctuelles de sécurité et de sûreté",
+    "Astreinte téléphonique et interventions"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "332",
+    "138"
+   ]
   }
  ]
 }
