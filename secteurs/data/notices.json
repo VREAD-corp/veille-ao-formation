@@ -163879,6 +163879,138 @@
    ]
   },
   {
+   "id": "boamp:26-123565",
+   "source": "BOAMP",
+   "source_id": "26-123565",
+   "title": "Accord-cadre à bons de commande passé selon une procédure adaptée \"Prestations de gardiennage et de sécurité pour l'édition 2027 de Bordeaux Fête le Vin\"",
+   "buyer": "OFFICE DE TOURISME ET DES CONGRES DE BORDEAUX METROPOLE",
+   "published": "2026-12-21",
+   "deadline": "2027-01-20T14:30",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123565",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "33",
+    "40"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot A : Montage/Démontage",
+    "Lot B : Exploitation"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138"
+   ]
+  },
+  {
+   "id": "boamp:26-123644",
+   "source": "BOAMP",
+   "source_id": "26-123644",
+   "title": "OLD 2027",
+   "buyer": "Commune de Villeneuve lez Avignon",
+   "published": "2026-12-21",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123644",
+   "procedure_id": null,
+   "description": "Entretien du débroussaillement aux abords des voies de circulation",
+   "departments": [
+    "30",
+    "84"
+   ],
+   "regions": [
+    "Occitanie",
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116",
+    "365",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-123719",
+   "source": "BOAMP",
+   "source_id": "26-123719",
+   "title": "Accord Cadre De Prestation De Services Pour La Surveillance Et Securite Du Port De Carnon",
+   "buyer": "Port de Carnon",
+   "published": "2026-12-21",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123719",
+   "procedure_id": null,
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Le contrat est susceptible d'être reconduit dans les conditions du cahier des charges. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction. La prestation consiste essentiellement en la surveillance et la sécurité du port, l'accueil ponctuel en dehors des…",
+   "departments": [
+    "34"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "79710000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "331"
+   ]
+  },
+  {
    "id": "ted:884923-2026",
    "source": "TED",
    "source_id": "884923-2026",

@@ -116053,6 +116053,44 @@
    "updated": ""
   },
   {
+   "id": "boamp:26-123637",
+   "source": "BOAMP",
+   "source_id": "26-123637",
+   "title": "Prestations De Formation Bureautique Et Informatique",
+   "buyer": "Region Centre Val De Loire",
+   "published": "2026-12-21",
+   "deadline": "2027-01-21T09:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123637",
+   "procedure_id": null,
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Le contrat est susceptible d'être reconduit dans les conditions du cahier des charges. Les prestations sont réglées par des prix unitaires. Le marché est reconductible 3 fois par période de 12 mois",
+   "departments": [
+    "45"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "80533100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
    "id": "ted:884934-2026",
    "source": "TED",
    "source_id": "884934-2026",
