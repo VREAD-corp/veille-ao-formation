@@ -116014,6 +116014,275 @@
     "Formation culinaires"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-123254",
+   "source": "BOAMP",
+   "source_id": "26-123254",
+   "title": "Animation de la formation \"Titre Professionnel commis de cuisine \" pour le MiAM de la CMA Hauts-de-France",
+   "buyer": "CMAR Hauts de France",
+   "published": "2026-12-21",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123254",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "59"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [],
+   "procedure": "Procédure NC",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-118960"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:884934-2026",
+   "source": "TED",
+   "source_id": "884934-2026",
+   "title": "Animations nature, patrimoine et santé/bien être dans les Espaces Naturels Sensibles du Département de la Manche - Relance des lots n°4 et 7 de DGERN-289-26",
+   "buyer": "Département de la Manche",
+   "published": "2026-12-21",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/884934-2026",
+   "procedure_id": "834b454c-d5db-4109-8755-5522f31bbe11",
+   "description": "Prestations divisées en 2 lots qui seront traités par marchés séparés et feront l'objet d'un fractionnement à bons de commandes La durée de l'accord-cadre est fixée à 1 an renouvelable 3 fois à compter de sa notification",
+   "departments": [],
+   "regions": [
+    "Normandie"
+   ],
+   "cpv": [
+    "92300000",
+    "92331210",
+    "80400000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 5000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Animations géologie",
+    "Animations santé et bien-être en milieu naturel"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:886038-2026",
+   "source": "TED",
+   "source_id": "886038-2026",
+   "title": "Prestations de formation, d'accompagnement, d'audit, de gouvernance et de sécurisation des usages de l'intelligence artificielle au bénéfice d'UNICANCER, des Centres de lutte contre le cancer et des établissements affiliés",
+   "buyer": "UNICANCER ACHATS",
+   "published": "2026-12-21",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/886038-2026",
+   "procedure_id": "21113e9a-8f10-43fe-b2f8-20e8db57f0ba",
+   "description": "Le marché vise à mettre à disposition des bénéficiaires un socle de prestations leur permettant d'acculturer les professionnels, d'évaluer et maîtriser les risques, d'organiser la gouvernance et la supervision humaine, et de sécuriser les usages de l'IA, sans porter sur l'acquisition de solutions métiers d'IA relevant d'un dispositif distinct. Accord-cadre à bons de commande multi-attributaire par lot (jusqu'à 3…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "72220000",
+    "80500000",
+    "79411000",
+    "72246000",
+    "79212000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Formations à l'IA",
+    "Accompagnement et audit",
+    "Gouvernance",
+    "Sécurisation des usages"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:887283-2026",
+   "source": "TED",
+   "source_id": "887283-2026",
+   "title": "Formation aux métiers de l'animation pour la ville d'Asnières-sur-Seine",
+   "buyer": "Mairie d'Asnières sur Seine",
+   "published": "2026-12-21",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/887283-2026",
+   "procedure_id": "18736c2e-9598-4210-bc7e-290226e3121b",
+   "description": "La mise en oeuvre de formations dans les domaines de l'animation. Formations diplômantes du secteur animation (bafa/bafd) pour les agents de la Ville.",
+   "departments": [
+    "92"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000",
+    "80511000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:887667-2026",
+   "source": "TED",
+   "source_id": "887667-2026",
+   "title": "Accord cadre portant sur des prestations d'animation de groups d'analyse des pratiques professionnelles (GAPP).",
+   "buyer": "GROUPEMENT D’INTERET PUBLIC SAMUSOCIAL DE PARIS",
+   "published": "2026-12-21",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/887667-2026",
+   "procedure_id": "a66e7e9d-6029-4392-86d3-f21563dcc7df",
+   "description": "Le présent marché a pour objet l’animation de groupes d’analyse des pratiques professionnelles (GAPP) auprès des équipes du Samusocial de Paris.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:888283-2026",
+   "source": "TED",
+   "source_id": "888283-2026",
+   "title": "Formation des pompiers du Service de Sauvetage et de Lutte contre l’Incendie des Aéronefs de l'Aéroport Marseille Provence (2 lots)",
+   "buyer": "Société Aéroport Marseille Provence",
+   "published": "2026-12-21",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/888283-2026",
+   "procedure_id": "e2b2023a-b321-479e-a573-9d429fcb7823",
+   "description": "Formation des pompiers du Service de Sauvetage et de Lutte contre l'incendie des Aéronefs Cet accord-cadre comprend : - les formations règlementaires SSLIA initiales et recyclage pour les pompiers d'aérodrome et pour les chefs de manoeuvre, - les formations règlementaires SPRA initiales et recyclage pour les agents de la lutte animalière Au titre des deux lots, Les personnels sont basés sur l'Aéroport Marseille…",
+   "departments": [
+    "13"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "80510000",
+    "80530000",
+    "80340000",
+    "80000000"
+   ],
+   "procedure": "Autre procédure (plusieurs étapes)",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Formation Service de Sauvetage et de Lutte contre l'Incendie des Aéronefs",
+    "Formation de prévention du Risque Animalier"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:888538-2026",
+   "source": "TED",
+   "source_id": "888538-2026",
+   "title": "PROGRAMMATON CAPPEI 2027/2030",
+   "buyer": "Formiris",
+   "published": "2026-12-21",
+   "deadline": "2027-02-15T23:59",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/888538-2026",
+   "procedure_id": "949fdae3-10a8-4b7b-94f2-3f2f76d36ed7",
+   "description": "la programmation CAPPEI 2027-2030 de la formation professionnelle continue des enseignants de l'Enseignement privé sous contrat pour les objets suivants :  Conception et réalisation d'actions de formation préparant à la certification CAPPEI  Montée en compétences des tuteurs accompagnant les enseignants qui préparent le CAPPEI",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
   }
  ]
 }

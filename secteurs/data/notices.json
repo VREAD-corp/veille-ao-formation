@@ -163826,6 +163826,1062 @@
    "descriptors": [
     "239"
    ]
+  },
+  {
+   "id": "boamp:26-123231",
+   "source": "BOAMP",
+   "source_id": "26-123231",
+   "title": "Marché de nettoyage des parties communes intérieures et extérieures et de manipulation des déchets des immeubles du Patrimoine de Marseille Habitat",
+   "buyer": "SAEM MARSEILLE HABITAT",
+   "published": "2026-12-21",
+   "deadline": "2027-01-20T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123231",
+   "procedure_id": "507644eb-fb43-42dd-bf0a-7ac0943869e6",
+   "description": "Le marché concerne des prestations de nettoyage des parties communes intérieures et extérieures ainsi que la manipulation des déchets des immeubles gérés par Marseille Habitat. Le marché est décomposé en 2 lots : Lot n°1 (Antenne Est) et Lot n°2 (Antenne Ouest). Les candidats peuvent présenter une offre pour un, plusieurs ou la totalité des lots",
+   "departments": [
+    "13"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "90911000",
+    "90900000",
+    "90910000",
+    "90918000",
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 222000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Antenne Est",
+    "Antenne Ouest"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "274"
+   ]
+  },
+  {
+   "id": "ted:884923-2026",
+   "source": "TED",
+   "source_id": "884923-2026",
+   "title": "TRAVAUX D'ENTRETIEN DES ESPACES VERTS",
+   "buyer": "Mairie de Villabé",
+   "published": "2026-12-21",
+   "deadline": "2027-01-19T11:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/884923-2026",
+   "procedure_id": "eaa3acac-9596-41bb-8afc-6cafab2de238",
+   "description": "Le marché porte sur l'entretien courant des espaces verts de la commune de Villabé, comprenant la tonte et le fauchage des pelouses, la taille des haies, arbustes et massifs, le désherbage, le ramassage des feuilles et l'entretien du cimetière (lots 1 et 3). Il comprend également des prestations d'élagage et de taille des arbres, de mise en sécurité, d'abattage et de dessouchage (lot 2).",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77310000",
+    "77341000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1: Entretien des espaces verts - secteur géographique 1",
+    "Lot 2 : Elagage des arbres",
+    "Lot 3 : Entretien des espaces verts - secteur géographique 2 (lot réservé)"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:885188-2026",
+   "source": "TED",
+   "source_id": "885188-2026",
+   "title": "Nettoyage des vitres des bâtiments de la CCGP, de la Ville de Pontarlier et de la commune de Vuillecin",
+   "buyer": "Communauté de Communes du Grand Pontarlier",
+   "published": "2026-12-21",
+   "deadline": "2027-01-28T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/885188-2026",
+   "procedure_id": "97f0e498-2c8a-47ad-a5b0-3b966935d19c",
+   "description": "Un groupement de commandes relatif au nettoyage des vitres des bâtiments a été conclu entre la Communauté de Communes du Grand Pontarlier, les communes de Pontarlier et Vuillecin. L'accord-cadre avec maximum est passé en application des articles L2125-1 1°, R. 2162-1 à R. 2162-6, R. 2162-13 et R. 2162-14 du Code de la commande publique. Il donnera lieu à l'émission de bons de commande",
+   "departments": [],
+   "regions": [
+    "Bourgogne-Franche-Comté"
+   ],
+   "cpv": [
+    "90911300"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 226000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:885955-2026",
+   "source": "TED",
+   "source_id": "885955-2026",
+   "title": "Prestations de nettoyage des locaux et de la vitrerie de l'Université Rennes 2 - Sites de Rennes et Saint-Brieuc",
+   "buyer": "Université RENNES 2",
+   "published": "2026-12-21",
+   "deadline": "2027-02-02T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/885955-2026",
+   "procedure_id": "aa910e00-811b-4f23-81b3-457b347d234f",
+   "description": "Prestations de nettoyage des locaux et de la vitrerie de l'Université Rennes 2 - Sites de Rennes et Saint-Brieuc",
+   "departments": [],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "90910000",
+    "90911200",
+    "90911300",
+    "90919200",
+    "90919300",
+    "90900000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services",
+    "Supplies"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:886123-2026",
+   "source": "TED",
+   "source_id": "886123-2026",
+   "title": "Prestations de service de sécurité incendie pour les sites exploités par la SPL Destination les Sables d’Olonne",
+   "buyer": "SPL Destination Les Sables d'Olonne",
+   "published": "2026-12-21",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/886123-2026",
+   "procedure_id": "1e4f444e-7f64-4a83-bd27-41efe328f82c",
+   "description": "Le marché qui sera conclu à la suite de la procédure engagée aura pour objet : prestations de service de sécurité incendie pour les sites exploités par la SPL Destination les Sables d’Olonne.",
+   "departments": [],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "79710000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 550000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:886163-2026",
+   "source": "TED",
+   "source_id": "886163-2026",
+   "title": "Prestation de nettoyage des locaux et de la vitrerie des bâtiments communaux",
+   "buyer": "Commune de Vauréal",
+   "published": "2026-12-21",
+   "deadline": "2027-02-05T10:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/886163-2026",
+   "procedure_id": "e5ac3614-4991-48f6-9c51-a8e403b2a9a8",
+   "description": "Le présent marché a pour objet le nettoyage des locaux des différents bâtiments communaux (bâtiments administratifs, scolaires, structures sportives et culturelles) ainsi que la vitrerie. Le présent marché est décomposé en 4 lots : Lot 1 « Bâtiments administratifs et culturels » Lot 2 « Groupes scolaires » Lot 3 « Equipements sportifs » Lot 4 « Vitrerie » Chaque lot fera l'objet d'une attribution séparée. Les…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90910000",
+    "90919000",
+    "90919300",
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Bâtiments administratifs et culturels",
+    "Groupes scolaires",
+    "Equipements sportifs",
+    "Vitrerie"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:886295-2026",
+   "source": "TED",
+   "source_id": "886295-2026",
+   "title": "Prestation d'entretien et de restauration de la végétation sur le périmètre d'intervention du SYMBHI",
+   "buyer": "Syndicat Mixte des Bassins Hydrauliques de l'Isère (SYMBHI)",
+   "published": "2026-12-21",
+   "deadline": "2027-02-08T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/886295-2026",
+   "procedure_id": "ab6fbb4d-3371-43be-a3b3-43ab4e8e0044",
+   "description": "Passation d'accords-cadres à bons de commande pour des services d'entretien et de restauration de la végétation sur le périmètre d'intervention du SYMBHI soit principalement aux abords des cours d'eau, sur les zones humides et digues gérés par le SYMBHI.",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "UT Drac - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés - Secteurs 1+2",
+    "UT Voironnais - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés Secteur 5",
+    "UT Grésivaudan - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés - Secteurs 6+7",
+    "UT Romanche - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés - Secteur 3",
+    "UT Vercors - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés - Secteur 4",
+    "UT Sud Grésivaudan - Prestations d'entretien et de restauration de la végétation sans intervention d'engins mécanisés - Secteur 8",
+    "UT Drac - Gestion de la végétation - Secteur 1 : Matheysine",
+    "UT Drac - Gestion de la végétation - Secteur 2 : Trièves",
+    "UT Romanche - Gestion de la végétation - Secteur 3 : Trièves",
+    "UT Vercors - Gestion de la végétation",
+    "UT Voironnais - Gestion de la végétation",
+    "UT Grésivaudan - Gestion de la végétation - Secteur 6"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:886412-2026",
+   "source": "TED",
+   "source_id": "886412-2026",
+   "title": "TELEASSISTANCE - Location de transmetteurs à domicile, maintenance du parc de transmetteurs et autres équipements",
+   "buyer": "CCAS d'ORLEANS",
+   "published": "2026-12-21",
+   "deadline": "2027-01-28T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/886412-2026",
+   "procedure_id": "80e11391-ed8a-4b84-ac0c-6c4e77996638",
+   "description": "Les prestations de ce marché concernent la fourniture, la mise en oeuvre et l'exploitation d'un service de téléassistance en faveur des personnes âgées ou de personnes en situation de handicap vivant à leur domicile sur le territoire des communes adhérant à ce groupement de commande. Les prestations donnent lieu à un accord-cadre mono attributaire à bons de commande sans montant minimum et avec un montant maximum…",
+   "departments": [],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "85311100",
+    "79711000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 200000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:886670-2026",
+   "source": "TED",
+   "source_id": "886670-2026",
+   "title": "Surveillance et gardiennage dans le cadre du programme « Dispositif Partenariat pour la Tranquillité » des bailleurs sociaux de la métropole de Lyon et du Rhône",
+   "buyer": "Lyon Métropole Habitat",
+   "published": "2026-12-21",
+   "deadline": "2027-01-21T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/886670-2026",
+   "procedure_id": "da453eea-b334-4be8-83e2-ba57840c4436",
+   "description": "Le contrat porte sur les prestations suivantes : Marche de surveillance et de gardiennage dans le cadre du programme « partenariat pour la tranquillité » des bailleurs sociaux de la métropole de Lyon et du département du Rhône. 2 types de prestations sont concernés : - Veille résidentielle renforcée, - Veille résidentielle active Il s'agit de prestations distinctes et bien identifiées pouvant impliquer des actions…",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "79710000",
+    "79713000",
+    "79714000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 3200000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:886787-2026",
+   "source": "TED",
+   "source_id": "886787-2026",
+   "title": "Prestations de sûreté et sécurité incendie",
+   "buyer": "Avignon Université",
+   "published": "2026-12-21",
+   "deadline": "2027-02-02T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/886787-2026",
+   "procedure_id": "61628202-f2f9-4565-8161-ea45937ea466",
+   "description": "Accord-cadre à bons de commande mono-attributaire de services pour des prestations de sûreté et sécurité incendie, divisé en 3 lots.",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "79713000",
+    "79710000",
+    "79714000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Mise à disposition récurrente d'agents SSIAP 1 et 2",
+    "Réalisation de missions ponctuelles de sécurité et de sûreté",
+    "Astreinte téléphonique et interventions"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:886911-2026",
+   "source": "TED",
+   "source_id": "886911-2026",
+   "title": "Prestations de surveillance humaine, sécurité incendie et gardiennage de propriétés ou biens immeubles affectés aux services de la Métropole de Lyon, et de manifestations organisées par la collectivité",
+   "buyer": "Métropole de Lyon",
+   "published": "2026-12-21",
+   "deadline": "2027-01-27T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/886911-2026",
+   "procedure_id": "2655a035-6f59-4ae3-aefb-fdfe85dda59f",
+   "description": "Le présent marché a pour objet l'exécution de prestations de surveillance humaine, de gardiennage statique, de contrôle d'accès/filtrage Vigipirate, de sécurité mobile, d'interventions sur alarme, de surveillance cynophile, de sécurité incendie et d'assistance à personnes sur l'ensemble des sites et emprises relevant de la Métropole de Lyon. Les prestations sont réparties en quatre lots distincts faisant chacun…",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "79710000",
+    "79713000",
+    "79714000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 19000000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Surveillance, gardiennage et sécurisation en environnement médico-social (MDML, MEOMIE, IDEF et autres bâtiments)",
+    "Sécurisation de l'Hôtel de la Métropole, des Bâtiments Métropolitains et des manifestations institutionnelles, culturelles et sportives",
+    "Surveillance humaine nocturne, rondes mobiles / présence cynophile, interventions sur alarme et gardiennage",
+    "Sécurité incendie, assistance à personne et gardiennage du Centre d'Échanges de Lyon-Perrache (CELP)"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:887516-2026",
+   "source": "TED",
+   "source_id": "887516-2026",
+   "title": "Prestations d'élagage, d'abattages d'arbres et d'entretien d'espaces naturels sensibles",
+   "buyer": "Département des Pyrénées-Atlantiques",
+   "published": "2026-12-21",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/887516-2026",
+   "procedure_id": "53f1dcae-e1f0-436e-b03b-bd5ddbcbed32",
+   "description": "Prestations d'élagage, d'abattages d'arbres et d'entretien d'espaces naturels sensibles",
+   "departments": [],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "77211400",
+    "77211500",
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Elagage, Abattage d'arbres - UTD Basse-Navarre et Soule",
+    "Elagage, Abattage d'arbres - UTD Pau et Est Béarn",
+    "Elagage, Abattage d'arbres - UTD Gaves et Soubestre",
+    "Elagage, Abattage d'arbres - UTD Labourd",
+    "Entretien Espaces Naturels Sensibles (ENS) du Pays basque"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:887701-2026",
+   "source": "TED",
+   "source_id": "887701-2026",
+   "title": "Prestations de nettoyage courant des locaux et surfaces vitrées",
+   "buyer": "commune de Petite-Forêt",
+   "published": "2026-12-21",
+   "deadline": "2027-02-02T09:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/887701-2026",
+   "procedure_id": "e7e0edb3-3abd-44c1-b966-855387ef2a8e",
+   "description": "Nettoyage des locaux et vitreries",
+   "departments": [],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "90919000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:887730-2026",
+   "source": "TED",
+   "source_id": "887730-2026",
+   "title": "Prestations de gardiennage et de surveillance des bâtiments et sites du TO",
+   "buyer": "Communauté d'Agglomération Territoire de la Côte Ouest (974)",
+   "published": "2026-12-21",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/887730-2026",
+   "procedure_id": "0e4b8a73-5ee4-4667-9b42-54ba97150920",
+   "description": "La présente consultation a pour objet la réalisation de prestations de gardiennage, de surveillance humaine, de rondes de sécurité, de prévention incendie, de surveillance portuaire, d'intervention sur alarme et de sécurisation des manifestations organisées par le TO (y compris les mesures concrètes proposées pour réduire les impacts environnementaux directement liés à l'exécution du marché notamment l'utilisation…",
+   "departments": [],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "79713000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 2379036.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:887781-2026",
+   "source": "TED",
+   "source_id": "887781-2026",
+   "title": "Entretien et nettoyage des locaux de Nîmes Université",
+   "buyer": "NIMES UNIVERSITE",
+   "published": "2026-12-21",
+   "deadline": "2027-01-20T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/887781-2026",
+   "procedure_id": "3cce57df-a0bf-497d-bbf8-4b67863917c3",
+   "description": "La consultation a pour objet l’Entretien et le nettoyage des locaux de Nîmes Université.",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:887947-2026",
+   "source": "TED",
+   "source_id": "887947-2026",
+   "title": "Prestations de nettoyage courant des locaux et de la vitrerie des bâtiments communaux",
+   "buyer": "COMMUNE DE SAINT-GREGOIRE",
+   "published": "2026-12-21",
+   "deadline": "2027-01-19T15:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/887947-2026",
+   "procedure_id": "65a6a35f-9cf2-4374-8e3b-9c7355764788",
+   "description": "Montant HT maximum des prestations à bon de commande : 494 400 Euro(s) H.T. Montant HT maximum pour la durée totale du contrat : 1 791 724,42 euro(s) Euro(s) H.T. L'accord-cadre est \"composite\". Il comprend une partie \"marché ordinaire\" et une partie \"accord-cadre à bons de commande\". Chaque lot fera l'objet d'une attribution séparée. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de…",
+   "departments": [],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "90910000",
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1791724.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Equipements petite enfance",
+    "Equipements culturels et associatifs",
+    "Equipements enfance jeunesse",
+    "Equipements sportifs",
+    "Vitreries"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:888101-2026",
+   "source": "TED",
+   "source_id": "888101-2026",
+   "title": "Collecte et valorisation des déchets verts et ligneux de la ville de Paris",
+   "buyer": "Ville de Paris - DFA- SDA",
+   "published": "2026-12-21",
+   "deadline": "2027-02-02T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/888101-2026",
+   "procedure_id": "777fc9fc-e8e3-436f-808a-8019cf8c04bb",
+   "description": "Collecte et valorisation des déchets verts et ligneux de la ville de Paris",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90511100",
+    "77211500",
+    "44613700"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Collecte, transport et valorisation des déchets ligneux issus d'opérations d'entretien des arbres à Paris et en Ile-de-France",
+    "Broyage de gros déchets ligneux à Paris",
+    "Mise à disposition de bennes, collecte et valorisation par compostage industriel des déchets verts"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:888113-2026",
+   "source": "TED",
+   "source_id": "888113-2026",
+   "title": "Prestations de service de sureté pour les évènements organisés par la SPL Destination les Sables d’Olonne",
+   "buyer": "SPL Destination Les Sables d'Olonne",
+   "published": "2026-12-21",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/888113-2026",
+   "procedure_id": "b96d5525-d996-4a92-9e02-f6e7cf10789f",
+   "description": "Le marché qui sera conclu à la suite de la procédure engagée aura pour objet : prestations de service de sureté pour les évènements organisés par la SPL Destination les Sables d’Olonne.",
+   "departments": [],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "79710000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 500000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "LOT 1 : Prestations événements de moins de 1500 personnes",
+    "Lot n°2 – Prestations événements de plus de 1500 personnes"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:888238-2026",
+   "source": "TED",
+   "source_id": "888238-2026",
+   "title": "Prestations de fauchage en bord de voies",
+   "buyer": "Communauté d'agglomération de l'Albigeois",
+   "published": "2026-12-21",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/888238-2026",
+   "procedure_id": "a79b7296-ada6-4233-b39a-3ebdbe1442d5",
+   "description": "Prestations de fauchage en bord de voies",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de fauchage en bord de voies, communes de Marssac sur Tarn et Terssac",
+    "Prestations de fauchage en bord de voies, communes de Lescure d'Albigeois, Arthès et Saint-Juéry",
+    "Prestations de fauchage en bord de voies, communes de Carlus, Le Séquestre et Rouffiac",
+    "Prestations de fauchage en bord de voies, communes de Puygouzon (sans le secteur Montsalvy), Dénat et Albi (secteur Verbial)",
+    "Prestations de fauchage en bord de voies, commune de Fréjairolles"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:889342-2026",
+   "source": "TED",
+   "source_id": "889342-2026",
+   "title": "2026A0305 Entretien des oliveraies des Parcs naturels départementaux : opérations culturales, récolte des olives, trituration et conditionnement de la production d'huile",
+   "buyer": "CG des A-M - Direction de l'Environnement de la Gestion des Risques",
+   "published": "2026-12-21",
+   "deadline": "2027-01-19T15:30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/889342-2026",
+   "procedure_id": "58d646ed-5d69-4cfb-8c89-6dfad91b60b0",
+   "description": "2026A0305 Entretien des oliveraies des Parcs naturels départementaux : opérations culturales, récolte des olives, trituration et conditionnement de la production d'huile",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77313000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Parc naturel départemental du Vinaigrier",
+    "Parc naturel départemental d'Estienne d'Orves"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:889565-2026",
+   "source": "TED",
+   "source_id": "889565-2026",
+   "title": "Entretien des zones d'activités et désherbage des voiries de La Flèche",
+   "buyer": "Communauté de Communes du Pays Fléchois",
+   "published": "2026-12-21",
+   "deadline": "2027-02-04T18:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/889565-2026",
+   "procedure_id": "2de8f5b7-e8c3-41cd-98bd-5ba6cca37ff1",
+   "description": "Entretien des zones d'activités et désherbage des voiries de La Flèche",
+   "departments": [],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 630000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien des zones d'activités",
+    "Désherbage des rues - ZONE A",
+    "Désherbage des rues - ZONE B"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:889683-2026",
+   "source": "TED",
+   "source_id": "889683-2026",
+   "title": "SERVICE - ORGANISATION D'EVENEMENT - NOUVEAU FESTIVAL 2027-2030 (9 LOTS)",
+   "buyer": "Région Nouvelle-Aquitaine",
+   "published": "2026-12-21",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/889683-2026",
+   "procedure_id": "510b3004-7fdf-488d-b1a1-210eef16ee83",
+   "description": "La Région Nouvelle-Aquitaine organise depuis 2017 un événementiel destiné aux lycéens et apprentis de son territoire, le Nouveau Festival. Depuis la troisième édition au printemps 2019, le Nouveau Festival a pris la forme d’un rassemblement unique sur deux jours. Depuis 2022, 2000 à 3000 jeunes sont accueillis chaque année sur le site du rocher de Palmer et bénéficient d’un suivi et d’un accompagnement tout au long…",
+   "departments": [],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "79952000",
+    "71700000",
+    "71317200",
+    "90500000",
+    "79710000",
+    "55520000",
+    "55521200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "LOCATION ET INSTALLATION DE TENTES/CHAPITEAUX, BARRIERAGE ET PETIT MATERIEL",
+    "MISE A DISPOSITION DE MATERIEL TECHNIQUE, SON, LUMIERE, VIDEO ET BACK LINE",
+    "GESTION DE LA SECURITE ET DES PARKINGS",
+    "GESTION DES DECHETS – SENSIBILISATION AU TRI",
+    "MISE A DISPOSITION, INSTALLATION ET MAINTENANCE DE TOILETTES SECHES",
+    "VERIFICATIONS ELECTRIQUES DU SITE",
+    "MISSIONS DE SECOURISME",
+    "RESTAURATION D’EQUIPE",
+    "LIVRAISON DE REPAS ET DE MATERIELS POUR LA BUVETTE"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:889712-2026",
+   "source": "TED",
+   "source_id": "889712-2026",
+   "title": "Prestations de nettoyage des locaux et des vitres pour la Délégation Hauts de France du CNFPT",
+   "buyer": "CNFPT - Direction de l'achat public",
+   "published": "2026-12-21",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/889712-2026",
+   "procedure_id": "4258feac-73f3-4abb-a0f5-09b56dbd6edc",
+   "description": "Les prestations consistent en la mise en oeuvre d'un ensemble d'opérations régulières ou ponctuelles de nettoyage en vue de maintenir les locaux propres. En tant que professionnel du nettoyage, chaque titulaire doit s'adapter à la spécificité des locaux (et doit gérer les moyens à mettre en oeuvre pour parvenir à une qualité optimale de prestation en accord avec la démarche « Développement Durable » du CNFPT…",
+   "departments": [],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "90910000",
+    "90911300",
+    "90919200",
+    "90900000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1630000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de nettoyage des locaux du site de Lille",
+    "Prestations de nettoyage des vitres du site de Lille",
+    "Prestations de nettoyage des locaux du site d'Amiens",
+    "Prestations de nettoyage des vitres du site d'Amiens",
+    "Prestations de nettoyage des locaux du site de Dunkerque"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:889951-2026",
+   "source": "TED",
+   "source_id": "889951-2026",
+   "title": "Entretien de la végétation sur le domaine du Département du Finistère",
+   "buyer": "Département du Finistère",
+   "published": "2026-12-21",
+   "deadline": "2027-02-05T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/889951-2026",
+   "procedure_id": "e480a40b-a80b-488d-853c-3d7e8561f263",
+   "description": "Entretien de la végétation sur le domaine du Département du Finistère",
+   "departments": [],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "77340000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Taille et élagage de la végétation à réaliser sur le territoire de l'ATD du Pays de Morlaix et Centre Finistère",
+    "Taille et élagage de la végétation à réaliser sur le territoire de l'ATD du Pays de Brest",
+    "Taille et élagage de la végétation à réaliser sur le territoire de l'ATD du Pays de Cornouaille Ouest",
+    "Taille et élagage de la végétation à réaliser sur le territoire de l'ATD du Pays de Cornouaille Est (CE Rosporden et Quimperlé)"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
   }
  ]
 }
