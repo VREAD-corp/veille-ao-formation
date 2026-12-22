@@ -116557,6 +116557,177 @@
    "updated": ""
   },
   {
+   "id": "boamp:26-124058",
+   "source": "BOAMP",
+   "source_id": "26-124058",
+   "title": "Formation anglais",
+   "buyer": "SMMPS",
+   "published": "2026-12-22",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124058",
+   "procedure_id": null,
+   "description": "Prestations de formation à l'anglais du personnel non médical",
+   "departments": [
+    "75",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79632000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 01 : Formation à l’anglais en e-learning et blended-learning du personnel non médical (260 apprenants par an + 1 licence institutionnelle)",
+    "Lot 02 : Formation à l’anglais en présentiel du personnel non médical (niveau débutant, 7 groupes par an)"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-124167",
+   "source": "BOAMP",
+   "source_id": "26-124167",
+   "title": "Formation des assistants de service social à la prévention des actes suicidaires",
+   "buyer": "BAMAC",
+   "published": "2026-12-22",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124167",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80561000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-111937"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-124186",
+   "source": "BOAMP",
+   "source_id": "26-124186",
+   "title": "Formation des assistants maternels agréés par le Département de la Somme, pour la 2ème partie de formation après l'accueil d'enfants",
+   "buyer": "Conseil Départemental de la Somme",
+   "published": "2026-12-22",
+   "deadline": "2027-02-01T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124186",
+   "procedure_id": null,
+   "description": "L'accord-cadre sera attribué à un seul opérateur économique. Il sera exécuté par le biais de bons de commande, en application des articles R.2162-2 alinéa 2 et R.2162-4 du Code de la commande publique, dans la limite des minimum et maximum annuels indiqués ci-dessous : - 5 groupes de formation minimum par session de formation ; - 12 groupes de formation maximum par session de formation. Le montant maximum annuel de…",
+   "departments": [
+    "80"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "80530000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-124293",
+   "source": "BOAMP",
+   "source_id": "26-124293",
+   "title": "Le Club Action Entrepreneuriat",
+   "buyer": "Communauté Paris-Saclay",
+   "published": "2026-12-22",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124293",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "91"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80000000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "MINDSET LAB Vision et posture entrepreneuriale",
+    "BUILD LAB Design de l'offre et étude de marché",
+    "BRAND LAB Communication et identité digitale",
+    "SALES LAB Démarche commerciale",
+    "FINANCE LAB Pilotage financier",
+    "IMPACT LAB Pitch & Prise de parole",
+    "LEGAL LAB Juridique",
+    "OFFICE LAB Immobilier d'entreprise",
+    "RH LAB Obligations RH"
+   ],
+   "updated": ""
+  },
+  {
    "id": "ted:891263-2026",
    "source": "TED",
    "source_id": "891263-2026",

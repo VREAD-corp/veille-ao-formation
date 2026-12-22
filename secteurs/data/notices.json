@@ -165298,6 +165298,46 @@
    ]
   },
   {
+   "id": "boamp:26-124342",
+   "source": "BOAMP",
+   "source_id": "26-124342",
+   "title": "Télésurveillance des alarmes anti-intrusion du SAC SPM",
+   "buyer": "SAC-SPM",
+   "published": "2026-12-22",
+   "deadline": "2027-01-21T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124342",
+   "procedure_id": null,
+   "description": "Télésurveillance des alarmes anti-intrusion de l'aérogare et du bloc technique sur le site de l'aéroport Saint-Pierre Pointe-Blanche",
+   "departments": [
+    "975"
+   ],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "415"
+   ]
+  },
+  {
    "id": "ted:890081-2026",
    "source": "TED",
    "source_id": "890081-2026",
