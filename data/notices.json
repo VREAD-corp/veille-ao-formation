@@ -116321,6 +116321,458 @@
    "summary": "",
    "lots": [],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-123252",
+   "source": "BOAMP",
+   "source_id": "26-123252",
+   "title": "L'organisation des séjours de classe de neige pour les élèves des écoles élémentaires de la ville de Gravelines pour les années scolaires 2027-2028, 2028-2029 et 2029-2029",
+   "buyer": "COMMUNE DE GRAVELINES",
+   "published": "2026-12-22",
+   "deadline": "2027-02-01T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123252",
+   "procedure_id": "e82cffad-7f4e-4aac-ab74-46dd46b9d0d5",
+   "description": "Le présent marché a pour objet l'organisation des séjours de classe de neige pour les élèves des écoles élémentaires de la ville de Gravelines pour les années scolaires 2027-2028, 2028-2029 et 2029-2029.",
+   "departments": [
+    "59",
+    "62"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "55242000",
+    "80410000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 750000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-123404",
+   "source": "BOAMP",
+   "source_id": "26-123404",
+   "title": "Entreprendre en BFC 2028-2030",
+   "buyer": "Région Bourgogne-Franche-Comté",
+   "published": "2026-12-22",
+   "deadline": "2027-02-08T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123404",
+   "procedure_id": "efda7cc1-78a3-4229-bbfc-b4b08a44bd77",
+   "description": "",
+   "departments": [
+    "21",
+    "25",
+    "39",
+    "58",
+    "70",
+    "71",
+    "89",
+    "90"
+   ],
+   "regions": [
+    "Bourgogne-Franche-Comté"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "FA-Beaune",
+    "FA Dijon",
+    "FA Montbard",
+    "FA Besançon",
+    "FA Montbéliard",
+    "FA Morteau",
+    "FA Pontarlier",
+    "FA Dole",
+    "FA Lons-le-Saunier",
+    "FA Saint-Claude",
+    "FA Cosne-sur-Loire",
+    "FA Nevers"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-123472",
+   "source": "BOAMP",
+   "source_id": "26-123472",
+   "title": "Accord-cadre relatif à la préparation à la prise de parole médiatique et évènementielle (média training)",
+   "buyer": "Service d'information du Gouvernement",
+   "published": "2026-12-22",
+   "deadline": "2027-02-04T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123472",
+   "procedure_id": "8f9e62fa-dc11-4bb6-96c8-2693ad8d7ac2",
+   "description": "Le présent marché a pour objet des prestations de préparation à la prise de parole publique, qu’elle soit médiatique ou évènementielle.",
+   "departments": [
+    "75",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79416100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-123492",
+   "source": "BOAMP",
+   "source_id": "26-123492",
+   "title": "Achat de services de formation professionnelle au bénéfice des agents du Département-Région de Mayotte",
+   "buyer": "Département-Région de Mayotte",
+   "published": "2026-12-22",
+   "deadline": "2027-01-26T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123492",
+   "procedure_id": "ab79f867-8bc2-4325-88e8-b84bc4eb09bc",
+   "description": "",
+   "departments": [
+    "976"
+   ],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "80530000",
+    "80500000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-112196"
+   ],
+   "summary": "",
+   "lots": [
+    "Lot 1 Management, pilotage et communication stratégique",
+    "Lot 2 Droit administratif et gestion juridique",
+    "Lot 3 Gestion financière et budgétaire",
+    "Lot 4 Ressources humaines et compétences sociales",
+    "Lot 5 Compétences numériques, bureautiques et gestion documentaire",
+    "Lot 6 Formation gestion de crise et service technique",
+    "Lot 7 Formation sécurité habilitation et prestations techniques spécialisées",
+    "Lot 8 Développement territorial, environnement et secteurs spécialisés",
+    "Lot 9 commande publique",
+    "Lot 10 Conservation et valorisation du patrimoine culturel",
+    "Lot 11 Ingénierie de projet et financements européens"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-123989",
+   "source": "BOAMP",
+   "source_id": "26-123989",
+   "title": "Mise en oeuvre de sessions de coaching et d'immersions professionnelles",
+   "buyer": "Grenoble Alpes Metropole",
+   "published": "2026-12-22",
+   "deadline": "2027-01-25T11:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123989",
+   "procedure_id": null,
+   "description": "Le présent marché a pour objectif de favoriser l'insertion professionnelle des demandeurs d'emploi à travers de la remobilisation via du coaching, suivie, dans certains cas, d'immersions en entreprise. Ce marché est composé de 4 lots distincts. Le contrat est susceptible d'être reconduit dans les conditions du cahier des charges.Les prestations sont réglées par des prix unitaires. Chaque lot fera l'objet d'une…",
+   "departments": [
+    "38"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "79998000",
+    "75310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "01 : Action de coaching pour les publics issus d'un quartier prioritaire de la politique de la ville. Action de coaching pour les publics issus d'un quartier…",
+    "02 : Action de coaching pour les publics séniors. Action de coaching pour les publics séniors",
+    "03 : Action de coaching pour les femmes souhaitant travailler dans le Btp. Action de coaching pour les femmes souhaitant travailler dans le Btp",
+    "04 : Réalisation de Périodes de Mise en Situation en Milieu Professionnel (Pmsmp) pour des demandeurs d'emploi de plus de 50 ans et des demandeurs d'emploi…"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:891263-2026",
+   "source": "TED",
+   "source_id": "891263-2026",
+   "title": "Entreprendre en BFC 2028-2030",
+   "buyer": "Région Bourgogne-Franche-Comté",
+   "published": "2026-12-22",
+   "deadline": "2027-02-08T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/891263-2026",
+   "procedure_id": "efda7cc1-78a3-4229-bbfc-b4b08a44bd77",
+   "description": "Entreprendre en BFC 2028-2030",
+   "departments": [],
+   "regions": [
+    "Bourgogne-Franche-Comté"
+   ],
+   "cpv": [
+    "80500000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "FA-Beaune",
+    "FA Dijon",
+    "FA Montbard",
+    "FA Besançon",
+    "FA Montbéliard",
+    "FA Morteau",
+    "FA Pontarlier",
+    "FA Dole",
+    "FA Lons-le-Saunier",
+    "FA Saint-Claude",
+    "FA Cosne-sur-Loire",
+    "FA Nevers"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:892404-2026",
+   "source": "TED",
+   "source_id": "892404-2026",
+   "title": "ORGANISATION DES SÉJOURS DE CLASSE DE NEIGE DES ANNÉES SCOLAIRES 207-2028, 2028-2029 ET 2029-2030",
+   "buyer": "COMMUNE DE GRAVELINES",
+   "published": "2026-12-22",
+   "deadline": "2027-02-01T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892404-2026",
+   "procedure_id": "e82cffad-7f4e-4aac-ab74-46dd46b9d0d5",
+   "description": "Le présent marché a pour objet l'organisation des séjours de classe de neige pour les élèves des écoles élémentaires de la ville de Gravelines pour les années scolaires 2027-2028, 2028-2029 et 2029-2029.",
+   "departments": [],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "55242000",
+    "80410000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 750000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:892676-2026",
+   "source": "TED",
+   "source_id": "892676-2026",
+   "title": "Achat de services de formation professionnelle au bénéfice des agents du Département-Région de Mayotte",
+   "buyer": "Département-Région de Mayotte",
+   "published": "2026-12-22",
+   "deadline": "2027-01-26T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892676-2026",
+   "procedure_id": "ab79f867-8bc2-4325-88e8-b84bc4eb09bc",
+   "description": "Achat de services de formation professionnelle au bénéfice des agents du Département-Région de Mayotte",
+   "departments": [],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "80530000",
+    "80500000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 Management, pilotage et communication stratégique",
+    "Lot 2 Droit administratif et gestion juridique",
+    "Lot 3 Gestion financière et budgétaire",
+    "Lot 4 Ressources humaines et compétences sociales",
+    "Lot 5 Compétences numériques, bureautiques et gestion documentaire",
+    "Lot 6 Formation gestion de crise et service technique",
+    "Lot 7 Formation sécurité habilitation et prestations techniques spécialisées",
+    "Lot 8 Développement territorial, environnement et secteurs spécialisés",
+    "Lot 9 commande publique",
+    "Lot 10 Conservation et valorisation du patrimoine culturel",
+    "Lot 11 Ingénierie de projet et financements européens"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:892847-2026",
+   "source": "TED",
+   "source_id": "892847-2026",
+   "title": "Prestations d'accompagnement, de conseil et d'organisation des relations média et média training pour l'Institut Curie",
+   "buyer": "INSTITUT CURIE",
+   "published": "2026-12-22",
+   "deadline": "2027-02-01T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892847-2026",
+   "procedure_id": "b71b20e8-53a3-4952-942b-515fc4a7a5d1",
+   "description": "La consultation porte sur des prestations d'accompagnement, de conseil et d'organisation des relations média et de média training pour l'Institut Curie. Elle est allotie en deux lots : lot 1 \" Prestations d'accompagnement, de conseil et d'organisation des relations médias \", marché mono-attributaire à prix global et forfaitaire ; lot 2 \" Prestations de média training \", accord-cadre mono-attributaire à bons de…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79416000",
+    "80500000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations d'accompagnement, de conseil et d'organisation des relations médias",
+    "Prestations de média training"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:894380-2026",
+   "source": "TED",
+   "source_id": "894380-2026",
+   "title": "Marché de formations professionnelles à destination des agents des Crous de Créteil, Paris et Versailles",
+   "buyer": "Crous de Paris",
+   "published": "2026-12-22",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/894380-2026",
+   "procedure_id": "30604997-5e58-4c20-a6e8-ce26e8e18be9",
+   "description": "Marché mutualisé - groupement de commande entre les 3 Crous franciliens. Durée initiale d'1 an renouvelable 3 fois tacitement dans la limite de 4 ans max. Accord cadre à bons de commande. 14 lots",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80511000",
+    "79632000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Préparation aux concours",
+    "Carrière : évolution professionnelle",
+    "Encadrement",
+    "Gestion des ressources humaines",
+    "Finances et comptabilité",
+    "Bureautique",
+    "Compétences transversales",
+    "Français écrit et oral",
+    "Anglais",
+    "Culture administrative",
+    "Sécurité alimentaire",
+    "Formation culinaires"
+   ],
+   "updated": ""
   }
  ]
 }

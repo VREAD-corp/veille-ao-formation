@@ -165014,6 +165014,1018 @@
     "espaces-verts"
    ],
    "descriptors": []
+  },
+  {
+   "id": "boamp:26-123246",
+   "source": "BOAMP",
+   "source_id": "26-123246",
+   "title": "Gardiennage des bâtiments du Conseil Départemental du Gard",
+   "buyer": "Conseil départemental du Gard",
+   "published": "2026-12-22",
+   "deadline": "2027-01-08T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123246",
+   "procedure_id": "998b17a1-30cf-43c0-a5e6-7103b294e492",
+   "description": "Accord-cadre avec montant annuel maximum exécuté par l'émission de bons de commande. Les prestations doivent permettre d'assurer la surveillance de l'accès aux bâtiments du Département du Gard, de prévenir, filtrer, intervenir et contrôler toute action suspecte sur le site et le cas échéant (SSIAP), secourir tout individu en difficulté et assurer la sécurité incendie",
+   "departments": [
+    "30"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "79713000",
+    "79710000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 2000000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-109568",
+    "boamp:26-115813"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-123504",
+   "source": "BOAMP",
+   "source_id": "26-123504",
+   "title": "Prestations arboricoles",
+   "buyer": "Ville de Guyancourt",
+   "published": "2026-12-22",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123504",
+   "procedure_id": "27978137-376c-4982-b624-13d53287b2e1",
+   "description": "La présente consultation a pour objet la réalisation de prestations d'élagage, d'abattage et d'essouchage d'arbres situés sur le domaine public et dans les établissements publics de la Ville de Guyancourt",
+   "departments": [
+    "78"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77340000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-123886",
+   "source": "BOAMP",
+   "source_id": "26-123886",
+   "title": "Entretien des espaces verts du service de l’eau et de l’assainissement. Entretien hors roseaux – Faucardage roseaux",
+   "buyer": "Communauté de Communes Porte Océane du Limousin",
+   "published": "2026-12-22",
+   "deadline": "2027-02-04T00:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123886",
+   "procedure_id": null,
+   "description": "Les stipulations de la présente consultation concernent les prestations d'entretien des espaces verts du service de l’eau et de l’assainissement de la CCPOL; l’entretien hors roseaux et l...(voir DCE)",
+   "departments": [
+    "87"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-123903",
+   "source": "BOAMP",
+   "source_id": "26-123903",
+   "title": "nettoyage des batements communaux",
+   "buyer": "Ville de Vineuil (41)",
+   "published": "2026-12-22",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123903",
+   "procedure_id": null,
+   "description": "La présente consultation a pour objet la conclusion d’un accord-cadre mono-attributaire portant sur le nettoyage et l’entretien des locaux des différents bâtiments de la commune de Vineuil.",
+   "departments": [
+    "41"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "90911000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-123933",
+   "source": "BOAMP",
+   "source_id": "26-123933",
+   "title": "Prestations d'entretien des résidences du corps préfectoral de la Charente-Maritime",
+   "buyer": "Préfecture de la Charente - Maritime",
+   "published": "2026-12-22",
+   "deadline": "2027-01-15T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123933",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "16",
+    "17",
+    "33",
+    "79",
+    "85",
+    "86"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine",
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90911100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Résidences La Rochelle",
+    "Résidence Jonzac",
+    "Résidence Saint Jean d'Angély"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-124014",
+   "source": "BOAMP",
+   "source_id": "26-124014",
+   "title": "MAINTENANCE DES ALARMES INTRUSION DE LA VILLE DE BOUGUENAIS ET TELESURVEILLANCE DES BATIMENTS COMMUNAUX",
+   "buyer": "VILLE DE BOUGUENAIS",
+   "published": "2026-12-22",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124014",
+   "procedure_id": null,
+   "description": "Il s'agit d'un marché à prix mixtes conclu de la manière suivante : - Pour le lot 1 - Maintenance des alarmes intrusion de la ville de Bouguenais : * Maintenance préventive : le marché s'exécute par application des prix forfaitaires fixés dans la DPGF * Maintenance curative : le marché s'exécute par application des prix unitaires fixés au BPU, dans la limite d'un montant maximum annuel de commandes fixé à 27 000…",
+   "departments": [
+    "44"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "79714000",
+    "79711000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Maintenance des alarmes intrusion de la ville de Bouguenais",
+    "Télésurveillance des bâtiments communaux"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "5",
+    "196",
+    "415"
+   ]
+  },
+  {
+   "id": "ted:890081-2026",
+   "source": "TED",
+   "source_id": "890081-2026",
+   "title": "Nettoyage écoresponsable des locaux et de la vitrerie des bâtiments communaux de la ville de Viroflay",
+   "buyer": "Commune de Viroflay",
+   "published": "2026-12-22",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/890081-2026",
+   "procedure_id": "1b2f1760-b864-4395-9696-8ef2dea0068c",
+   "description": "Les caractéristiques principales sont détaillées aux pièces de marché",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:890167-2026",
+   "source": "TED",
+   "source_id": "890167-2026",
+   "title": "Prestations de service de sûreté et de surveillance sur les différents sites de l’université Paris 1 Panthéon-Sorbonne",
+   "buyer": "Université Paris 1 Panthéon-Sorbonne",
+   "published": "2026-12-22",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/890167-2026",
+   "procedure_id": "3e9c2ea5-8a9e-47b2-b021-11b81892b5ab",
+   "description": "La consultation concerne les prestations de service de sûreté et de surveillance sur les différents sites de l’université Paris 1 Panthéon-Sorbonne.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79710000",
+    "79713000",
+    "79714000"
+   ],
+   "procedure": "Procédure restreinte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 3360000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "La consultation concerne les prestations de service de sûreté et de surveillance sur les différents sites de l’université Paris 1 Panthéon-Sorbonne. Lot n°1…",
+    "La consultation concerne les prestations de service de sûreté et de surveillance sur les différents sites de l’université Paris 1 Panthéon-Sorbonne. Lot n°2…"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:890333-2026",
+   "source": "TED",
+   "source_id": "890333-2026",
+   "title": "Entretien des espaces verts attenants aux patrimoines d'Orvitis, Hamaris et Domanys (relance des lots 1 à 7 et 14 et 15)",
+   "buyer": "IDELIANS",
+   "published": "2026-12-22",
+   "deadline": "2027-01-19T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/890333-2026",
+   "procedure_id": "7c27fc8f-ac50-418f-8232-d140e5cb5c88",
+   "description": "Entretien des espaces verts attenants aux patrimoines d'Orvitis, Hamaris et Domanys.",
+   "departments": [],
+   "regions": [
+    "Bourgogne-Franche-Comté",
+    "Grand Est"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien des espaces verts pour l'Agence Urbaine d'Orvitis",
+    "Entretien des espaces verts pour l'Agence Est Côte d'Or d'Orvitis.",
+    "Entretien des espaces verts pour l'Agence Sud Côte d'Or d'Orvitis.",
+    "Entretien des espaces verts pour l'Agence Haute Côte d'Or d'Orvitis pour le patrimoine à Montbard, Venarey - Les - Laumes, Vitteaux, Darcey",
+    "Entretien des espaces verts pour l'Agence Haute Côte d'Or d'Orvitis pour le patrimoine à Châtillon sur Seine, Laignes, Fontaines en Duesmois",
+    "Entretien des espaces verts pour l'Agence Haute Côte d'Or d'Orvitis pour le patrimoine à Précy Sous Thil, Rouvray, Toutry, Semur En Auxois, Saulieu, Epoisses",
+    "Entretien des espaces verts dans le secteur Nord du patrimoine d'Hamaris",
+    "Entretien des espaces verts pour l'Agence de Joigny de Domanys",
+    "Entretien des espaces verts pour l'Agence de Sens de Domanys."
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:890417-2026",
+   "source": "TED",
+   "source_id": "890417-2026",
+   "title": "Entretien des espaces verts du parc immobilier de la Société Martiniquaise d'HLM",
+   "buyer": "Société Martiniquaise d'HLM",
+   "published": "2026-12-22",
+   "deadline": "2027-01-26T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/890417-2026",
+   "procedure_id": "0e78eae1-5e56-4064-982d-cd4788c124bb",
+   "description": "Chaque lot fera l'objet d'une attribution séparée",
+   "departments": [],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 01",
+    "Lot 02",
+    "Lot 03",
+    "Lot 04",
+    "Lot 05",
+    "Lot 06",
+    "Lot 07",
+    "Lot 08",
+    "Lot 09",
+    "Lot 10",
+    "Lot 11",
+    "Lot 12"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:890675-2026",
+   "source": "TED",
+   "source_id": "890675-2026",
+   "title": "Marché de service pour l'entretien des espaces verts du Patrimoine immobilier géré par BATIGERE RHÔNE-ALPES en Auvergne Rhône Alpes",
+   "buyer": "BATIGERE RHONES ALPES",
+   "published": "2026-12-22",
+   "deadline": "2027-01-12T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/890675-2026",
+   "procedure_id": "e9c09d47-4558-4613-97b8-4f3add40980c",
+   "description": "La présente consultation est lancée par BATIGERE RHÔNE ALPES - Entreprise Sociale pour l'Habitat. Elle concerne la mise en place d'un accord cadre mixte à prix forfaitaire et à bons de commande pour l'entretien des espaces verts du Patrimoine immobilier géré par BATIGERE RHÔNE-ALPES en Auvergne Rhône Alpes. Les prestations attendues sont détaillées dans le dossier de consultation des entreprises",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Secteur RHONE-OUEST",
+    "Secteur RHONE EST / ISERE",
+    "Secteur LOIRE",
+    "Secteur MAURIENNE"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:890859-2026",
+   "source": "TED",
+   "source_id": "890859-2026",
+   "title": "Prestations de gardiennage, de sécurité, et de surveillance des bâtiments, des évènements et des manifestations publiques du Département Loire-Atlantique",
+   "buyer": "Conseil départemental Loire Atlantique",
+   "published": "2026-12-22",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/890859-2026",
+   "procedure_id": "4eb14330-2ed4-4ebc-bbf4-5e6aab97f3a2",
+   "description": "L'accord-cadre sera exécuté par la conclusion de marchés subséquents et l'émission de bons de commande dans les conditions du cahier des charges. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires et forfaitaires. Le présent accord-cadre a pour objet des prestations de gardiennage et de surveillance, par des agents de sécurité professionnels et qualifiés visant à…",
+   "departments": [],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "79713000",
+    "79714000"
+   ],
+   "procedure": "Procédure restreinte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de gardiennage, de sûreté et de sécurité pour les sites, évènements et manifestations publiques du Département de Loire-Atlantique",
+    "Prestations de télésurveillance des systèmes de sûreté"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:890894-2026",
+   "source": "TED",
+   "source_id": "890894-2026",
+   "title": "Prestations arboricoles",
+   "buyer": "Ville de Guyancourt",
+   "published": "2026-12-22",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/890894-2026",
+   "procedure_id": "27978137-376c-4982-b624-13d53287b2e1",
+   "description": "La présente consultation a pour objet la réalisation de prestations d'élagage, d'abattage et d'essouchage d'arbres situés sur le domaine public et dans les établissements publics de la Ville de Guyancourt",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77340000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:891494-2026",
+   "source": "TED",
+   "source_id": "891494-2026",
+   "title": "Entretien des dépendances de voirie : fauchage et débroussaillage",
+   "buyer": "Rennes Métropole",
+   "published": "2026-12-22",
+   "deadline": "2027-01-28T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/891494-2026",
+   "procedure_id": "00ad7cb9-a313-4909-bb7c-fc0a49726b0d",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires",
+   "departments": [],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1000000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Secteur Plateforme Sud",
+    "Secteur Plateforme Nord-Ouest n°1",
+    "Secteur Plateforme Nord-Ouest n°2",
+    "Secteur Plateforme Nord-Ouest n°3",
+    "Secteur Routes à Grandes Circulation et prestation exceptionnelles"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:891579-2026",
+   "source": "TED",
+   "source_id": "891579-2026",
+   "title": "Prestations de surveillance, gardiennage et sécurisation des sites de SYTRAL Mobilités",
+   "buyer": "SYTRAL Mobilités - TRANSPORT",
+   "published": "2026-12-22",
+   "deadline": "2027-01-11T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/891579-2026",
+   "procedure_id": "356d8811-734d-41ff-860c-38cda22ad1da",
+   "description": "La présente consultation concerne les besoins de SYTRAL mobilités en termes de sécurisation de son patrimoine immobilier. Afin de préserver la sécurité de ces sites, SYTRAL Mobilités entend confier à un prestataire la réalisation de missions de mise en sécurité et de gardiennage par le biais de ces dispositifs : - Le gardiennage des biens par la mise en place de systèmes type télésurveillance et vidéosurveillance…",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "79713000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:891810-2026",
+   "source": "TED",
+   "source_id": "891810-2026",
+   "title": "Mise en œuvre d’un Service de Sécurité Incendie et d’Assistance à Personnes (SSIAP) pour les copropriétés « Plein Ciel 1 et 2 »",
+   "buyer": "Ville de Mulhouse",
+   "published": "2026-12-22",
+   "deadline": "2027-01-27T11:30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/891810-2026",
+   "procedure_id": "0a2029a9-5c66-471e-8630-bd94ea295fb1",
+   "description": "Mise en œuvre d’un Service de Sécurité Incendie et d’Assistance à Personnes (SSIAP) pour les copropriétés « Plein Ciel 1 et 2 »",
+   "departments": [],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "79710000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 380000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:892062-2026",
+   "source": "TED",
+   "source_id": "892062-2026",
+   "title": "Gardiennage des locaux municipaux & surveillance statique et lors d'évènements spécifiques",
+   "buyer": "Ville de Bobigny",
+   "published": "2026-12-22",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892062-2026",
+   "procedure_id": "37ab3faa-8e8b-455a-b8b1-b6dd52b10a21",
+   "description": "La présente consultation porte sur les prestations désignées ci-après : - Gardiennage des locaux municipaux - Surveillance statique et lors d'évènements spécifiques",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79713000",
+    "79710000",
+    "79714000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 Gardiennage de locaux municipaux",
+    "Lot 2 Surveillance statique et lors d’évènements spécifiques"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:892090-2026",
+   "source": "TED",
+   "source_id": "892090-2026",
+   "title": "Entretien d'espaces verts Ville de Nantes",
+   "buyer": "VILLE DE NANTES",
+   "published": "2026-12-22",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892090-2026",
+   "procedure_id": "4e3f86b4-97fc-4c3c-ae88-dfea5741e049",
+   "description": "Entretien d'espaces verts Ville de Nantes",
+   "departments": [],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien d'espaces verts d'accompagnement de collectifs d'habitation - site de Port Boyer (Marché réservé EA-ESAT)",
+    "Entretien d'espaces verts d'accompagnement de voiries et des bâtiments publics TERRITOIRE OUEST et TERRITOIRE NORD",
+    "Entretien d'espaces verts d'accompagnement des voiries et des bâtiments publics - TERRITOIRE SUD/EST et TERRITOIRE CENTRE",
+    "Entretien d'espaces verts de réserves foncières, prairies naturelles et entretien des cimetières",
+    "Prestations d'entretien d'espaces verts - TERRITOIRE NORD et OUEST (Marché réservé SIAE)",
+    "Prestations d'entretien d'espaces verts - TERRITOIRE CENTRE, EST et SUD (Marché réservé SIAE)"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:892136-2026",
+   "source": "TED",
+   "source_id": "892136-2026",
+   "title": "Marché de nettoyage des parties communes intérieures et extérieures et de manipulation des déchets des immeubles du Patrimoine de Marseille Habitat",
+   "buyer": "SAEM MARSEILLE HABITAT",
+   "published": "2026-12-22",
+   "deadline": "2027-01-20T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892136-2026",
+   "procedure_id": "507644eb-fb43-42dd-bf0a-7ac0943869e6",
+   "description": "Le marché concerne des prestations de nettoyage des parties communes intérieures et extérieures ainsi que la manipulation des déchets des immeubles gérés par Marseille Habitat. Le marché est décomposé en 2 lots : Lot n°1 (Antenne Est) et Lot n°2 (Antenne Ouest). Les candidats peuvent présenter une offre pour un, plusieurs ou la totalité des lots",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "90911000",
+    "90900000",
+    "90910000",
+    "90918000",
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 222000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Antenne Est",
+    "Antenne Ouest"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:892340-2026",
+   "source": "TED",
+   "source_id": "892340-2026",
+   "title": "PRESTATIONS D'ENTRETIEN DES ESPACES VERTS DU COMPLEXE SPORTIF GÉRARD PETITFRÈRE DE LA VILLE DE LA FERTÉ-GAUCHER",
+   "buyer": "Commune de La Ferté-Gaucher (77)",
+   "published": "2026-12-22",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892340-2026",
+   "procedure_id": "9c116c6c-775d-4676-a5a4-4719e229b20f",
+   "description": "La présente consultation concerne les prestations régulières et ponctuelles d'entretien agronomique, de régénération et de maintenance paysagère des surfaces sportives engazonnées (terrains d'honneur, annexe et d'entraînement) et de leurs abords au sein du Complexe Sportif Gérard Petitfrère.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77310000",
+    "77342000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 400000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:892793-2026",
+   "source": "TED",
+   "source_id": "892793-2026",
+   "title": "PRESTATION DE NETTOYAGE DE DIVERS BATIMENTS DEPARTEMENTAUX DU MORBIHAN",
+   "buyer": "Conseil Départemental du Morbihan",
+   "published": "2026-12-22",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892793-2026",
+   "procedure_id": "a149dafe-2d28-4435-b3a0-10a89c7c22c5",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction. Prestations de nettoyage de divers bâtiments départementaux du Morbihan",
+   "departments": [],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 3600000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:892995-2026",
+   "source": "TED",
+   "source_id": "892995-2026",
+   "title": "Fauchage des accotements",
+   "buyer": "CC BEAUJOLAIS PIERRES DOREES",
+   "published": "2026-12-22",
+   "deadline": "2027-02-05T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892995-2026",
+   "procedure_id": "4343ed7a-d533-4a5b-9928-4235d91b803d",
+   "description": "Prestations d'entretien relatives au fauchage des accotements, fossés, talus routiers et haies le long des voies communautaires",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77314000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 960000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Secteur nord",
+    "Secteur sud",
+    "Secteur est",
+    "Secteur ouest"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:893012-2026",
+   "source": "TED",
+   "source_id": "893012-2026",
+   "title": "Gardiennage des bâtiments du Conseil Départemental du Gard",
+   "buyer": "Conseil départemental du Gard",
+   "published": "2026-12-22",
+   "deadline": "2027-01-08T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/893012-2026",
+   "procedure_id": "998b17a1-30cf-43c0-a5e6-7103b294e492",
+   "description": "Accord-cadre avec montant annuel maximum exécuté par l'émission de bons de commande. Les prestations doivent permettre d'assurer la surveillance de l'accès aux bâtiments du Département du Gard, de prévenir, filtrer, intervenir et contrôler toute action suspecte sur le site et le cas échéant (SSIAP), secourir tout individu en difficulté et assurer la sécurité incendie",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "79713000",
+    "79710000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 2000000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
   }
  ]
 }
