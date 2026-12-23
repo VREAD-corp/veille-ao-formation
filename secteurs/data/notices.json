@@ -166685,6 +166685,92 @@
    ]
   },
   {
+   "id": "boamp:26-124668",
+   "source": "BOAMP",
+   "source_id": "26-124668",
+   "title": "Faucardage des roseaux sur station de traitement et d'épuration à filtres plantes",
+   "buyer": "CC SOMME SUD OUEST CC SOMME SUD OUEST",
+   "published": "2026-12-23",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124668",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "80"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "77312000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-124734",
+   "source": "BOAMP",
+   "source_id": "26-124734",
+   "title": "27-00001 Prestation de télégestion à distance des parcs de stationnement de la SPL Metz Parkings – accord-cadre mono-attributaire exécuté par bons de commande, avec minimum et maximum",
+   "buyer": "SPL Metz Parkings (57)",
+   "published": "2026-12-23",
+   "deadline": "2027-01-29T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124734",
+   "procedure_id": null,
+   "description": "27-00001 - télégestion à distance des parcs de stationnement de la SPL Metz Parkings",
+   "departments": [
+    "57"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "79711000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "352"
+   ]
+  },
+  {
    "id": "ted:894902-2026",
    "source": "TED",
    "source_id": "894902-2026",
