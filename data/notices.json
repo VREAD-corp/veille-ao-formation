@@ -116944,6 +116944,175 @@
     "Formation culinaires"
    ],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-123854",
+   "source": "BOAMP",
+   "source_id": "26-123854",
+   "title": "Prestations de formations de sûreté et de sécurité aéroportuaire pour les aéroports de Corse",
+   "buyer": "Etablissement Public du Commerce et de l'Industrie de Corse",
+   "published": "2026-12-23",
+   "deadline": "2027-01-25T10:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123854",
+   "procedure_id": "be1ac150-f74f-425c-b006-cbf2dfe0cf96",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction",
+   "departments": [],
+   "regions": [],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 8360000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Formation sûreté - Aéroport d'Ajaccio-Napoléon Bonaparte",
+    "Formation sûreté - Aéroport de Bastia-Poretta",
+    "Formation sûreté - Aéroport de Calvi-Sainte Catherine",
+    "Formation sûreté - Aéroport de Figari-Sud Corse",
+    "Formation circulation et permis piste - Aéroport d'Ajaccio-Napoléon Bonaparte",
+    "Formation circulation et permis piste - Aéroport de Bastia-Poretta",
+    "Formation circulation et permis piste - Aéroport de Calvi-Sainte Catherine",
+    "Formation de circulation et permis piste - Aéroport de Figari-Sud Corse",
+    "Formation premiers secours en équipe - Aéroport d'Ajaccio-Napoléon Bonaparte",
+    "Formation premiers secours en équipe - Aéroport de Bastia-Poretta",
+    "Formation premiers secours en équipe - Aéroport de Calvi-Sainte Catherine",
+    "Formation premiers secours en équipe - Aéroport de Figari-Sud Corse"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-124407",
+   "source": "BOAMP",
+   "source_id": "26-124407",
+   "title": "Formation des assistants de service social à la prévention des actes suicidaires",
+   "buyer": "BAMAC",
+   "published": "2026-12-23",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124407",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80561000"
+   ],
+   "procedure": "Procédure NC",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-111937"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "ted:898136-2026",
+   "source": "TED",
+   "source_id": "898136-2026",
+   "title": "Prestations de formations de sûreté et de sécurité aéroportuaire pour les aéroports de Corse",
+   "buyer": "Etablissement Public du Commerce et de l'Industrie de Corse",
+   "published": "2026-12-23",
+   "deadline": "2027-01-25T10:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/898136-2026",
+   "procedure_id": "be1ac150-f74f-425c-b006-cbf2dfe0cf96",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction",
+   "departments": [],
+   "regions": [
+    "Corse"
+   ],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 8360000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Formation sûreté - Aéroport d'Ajaccio-Napoléon Bonaparte",
+    "Formation sûreté - Aéroport de Bastia-Poretta",
+    "Formation sûreté - Aéroport de Calvi-Sainte Catherine",
+    "Formation sûreté - Aéroport de Figari-Sud Corse",
+    "Formation circulation et permis piste - Aéroport d'Ajaccio-Napoléon Bonaparte",
+    "Formation circulation et permis piste - Aéroport de Bastia-Poretta",
+    "Formation circulation et permis piste - Aéroport de Calvi-Sainte Catherine",
+    "Formation de circulation et permis piste - Aéroport de Figari-Sud Corse",
+    "Formation premiers secours en équipe - Aéroport d'Ajaccio-Napoléon Bonaparte",
+    "Formation premiers secours en équipe - Aéroport de Bastia-Poretta",
+    "Formation premiers secours en équipe - Aéroport de Calvi-Sainte Catherine",
+    "Formation premiers secours en équipe - Aéroport de Figari-Sud Corse"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:899446-2026",
+   "source": "TED",
+   "source_id": "899446-2026",
+   "title": "Programme Management des dirigeants culturels",
+   "buyer": "AFDAS PARIS 20",
+   "published": "2026-12-23",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/899446-2026",
+   "procedure_id": "acb88aa5-72ad-49a8-a5f5-310a83d04417",
+   "description": "Le présent marché a pour objet la mise en uvre complète du « Programme de formation au management à destination des dirigeant(e)s de structures du spectacle vivant » (ci-après « le programme »). Il s'agit d'un programme de formation professionnelle continue certifiant, destiné à trois promotions successives, et comprenant son ingénierie, son déploiement, son animation et sa coordination.",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "80532000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 560000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
   }
  ]
 }

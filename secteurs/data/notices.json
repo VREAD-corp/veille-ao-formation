@@ -166066,6 +166066,1295 @@
     "securite"
    ],
    "descriptors": []
+  },
+  {
+   "id": "boamp:26-123554",
+   "source": "BOAMP",
+   "source_id": "26-123554",
+   "title": "Entretien des espaces verts de Riom Limagne et Volcans",
+   "buyer": "Communauté d'Agglomération Riom Limagne et Volcans",
+   "published": "2026-12-23",
+   "deadline": "2027-02-02T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123554",
+   "procedure_id": "c9be3d41-a0b2-4e7d-897f-644efcdcbd3e",
+   "description": "L'accord-cadre est \"composite\" pour les lots 1 à 3Il comprend une partie \"marché ordinaire\" et une partie \"accord-cadre à bons de commande\". L'accord cadre est à bons de commande pour le lot 4. Chaque lot fera l'objet d'une attribution séparée. Le lot n°1 est réservé aux entreprises adaptées, à des établissements et services d'aide par le travail ou à des structures équivalentes, lorsque plus de 50% des travailleurs…",
+   "departments": [
+    "63"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77310000",
+    "77340000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Secteur Riom Nord et Centre",
+    "Secteur Riom Ouest et Ménétrol",
+    "Autres Secteurs",
+    "Elagage"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-123602",
+   "source": "BOAMP",
+   "source_id": "26-123602",
+   "title": "Nettoyage des parties communes des immeubles et remplacement des gardiens ou agent d'entretien Lot 1 (secteur nord) – 2 (secteur sud) – 5 (secteur centre)",
+   "buyer": "SEM URBAVILEO (62)",
+   "published": "2026-12-23",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123602",
+   "procedure_id": "7c5d3c1a-00c1-4615-b714-10fb449ab08f",
+   "description": "",
+   "departments": [
+    "62"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n°1 - Nettoyage des parties communes et remplacement des gardiens ou agents d'entretien - Secteur Nord",
+    "Lot n°2 - Nettoyage des parties communes et remplacement des gardiens ou agents d'entretien - Secteur Sud",
+    "Lot n°3 - Nettoyage des parties communes et remplacement des gardiens ou agents d'entretien - Secteur Centre"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-123633",
+   "source": "BOAMP",
+   "source_id": "26-123633",
+   "title": "262073/VR/DCAMG-AO-PRESTATIONS DE NETTOYAGE POUR LES BATIMENTS DE LA VILLE DE ROMANS",
+   "buyer": "Ville de Romans sur Isère",
+   "published": "2026-12-23",
+   "deadline": "2027-01-29T11:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123633",
+   "procedure_id": "141d2955-8910-46aa-834c-f22a925dbe78",
+   "description": "Le présent marché a pour objet le nettoyage courant des bâtiments faisant partie du patrimoine bâti de la Ville de Romans",
+   "departments": [
+    "26"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 800000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n°1 Bâtiments administratifs et équipements publics",
+    "Lot n°2 Équipements sportifs, culturels et de proximité"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "274",
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-123639",
+   "source": "BOAMP",
+   "source_id": "26-123639",
+   "title": "ELAGAGE DES ARBRES DE LA DIRECTION DES ROUTES POUR LE SUD DU DEPARTEMENT (PÔLES ROUTIERS SALIES-AURIGNAC-BOULOGNE/GESSE-ST GAUDENS-LUCHON)",
+   "buyer": "Conseil départemental de la Haute-Garonne",
+   "published": "2026-12-23",
+   "deadline": "2027-01-22T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123639",
+   "procedure_id": "f6e35574-cf3b-437a-82d2-d996abe6283e",
+   "description": "L'accord-cadre à prix unitaires sera exécuté par l'émission de bons de commande. La présente consultation relève de la relance du lot 3 d'une précédente consultation déclaré sans suite",
+   "departments": [
+    "31"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "77211500"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 300000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116",
+    "365"
+   ]
+  },
+  {
+   "id": "boamp:26-123706",
+   "source": "BOAMP",
+   "source_id": "26-123706",
+   "title": "26C0065 - PRESTATIONS DE SURVEILLANCE POUR LES SERVICES ET ETABLISSEMENTS GERES PAR LE CCAS - Relance du 25C0062",
+   "buyer": "CCAS de la Ville de Nice",
+   "published": "2026-12-23",
+   "deadline": "2027-01-27T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123706",
+   "procedure_id": "1b801d26-6c13-4f16-ad6f-3754d142b584",
+   "description": "PRESTATIONS DE SURVEILLANCE POUR LES SERVICES ET ETABLISSEMENTS GERES PAR LE CCAS - Relance du 25C0062",
+   "departments": [
+    "06"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "79714000",
+    "79710000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "PRESTATIONS DE SURVEILLANCE POUR LES SERVICES ET ETABLISSEMENTS GERES PAR LE CCAS",
+    "PRESTATIONS DE SURVEILLANCE POUR LES ETABLISSEMENTS DU CCAS DE LA VILLE DE NICE ASSURANT LA DISTRIBUTION ALIMENTAIRE",
+    "Prestations de surveillance pour les établissements du CCAS de la ville de Nice"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "331"
+   ]
+  },
+  {
+   "id": "boamp:26-123736",
+   "source": "BOAMP",
+   "source_id": "26-123736",
+   "title": "Entretien des espaces verts de la ville de Maizières-lès-Metz",
+   "buyer": "Mairie de Maizières-les-Metz",
+   "published": "2026-12-23",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123736",
+   "procedure_id": "b3db768e-c4cd-472b-a841-d593dc3c5d8a",
+   "description": "L'accord-cadre porte sur l'entretien des espaces verts de la Ville de Maizières-lès-Metz",
+   "departments": [
+    "57"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-123752",
+   "source": "BOAMP",
+   "source_id": "26-123752",
+   "title": "NETTOYAGE DE BATIMENTS COMMUNAUX",
+   "buyer": "VILLE DE DRAVEIL",
+   "published": "2026-12-23",
+   "deadline": "2027-01-21T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123752",
+   "procedure_id": "e2342eda-3a15-49f7-bcfe-438b633eb103",
+   "description": "La présente consultation porte sur le nettoyage de bâtiments communaux appartenant à la Ville de Draveil",
+   "departments": [
+    "78",
+    "91",
+    "94",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1200000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-123828",
+   "source": "BOAMP",
+   "source_id": "26-123828",
+   "title": "Entretien et nettoyage des bâtiments communaux d’Izernore",
+   "buyer": "Commune d'Izernore",
+   "published": "2026-12-23",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123828",
+   "procedure_id": "6d232e55-fbe5-4740-9615-1b93dcef9d6e",
+   "description": "Prestations d’entretien et de nettoyage des bâtiments communaux d’Izernore - Lot n°1 : Prestations de nettoyage des locaux - Lot n°2 : Prestations de nettoyage de la vitrerie et des huisseries",
+   "departments": [
+    "01"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestation de nettoyage des locaux",
+    "Prestations de nettoyage de la vitrerie et des huisseries"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "33",
+    "363"
+   ]
+  },
+  {
+   "id": "boamp:26-123913",
+   "source": "BOAMP",
+   "source_id": "26-123913",
+   "title": "Gestion différenciée et entretien des anciennes voies ferrées - Marché réservé - 5 lots",
+   "buyer": "Conseil Départemental du Pas-de-Calais",
+   "published": "2026-12-23",
+   "deadline": "2027-02-03T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123913",
+   "procedure_id": "d5966506-33ee-47f3-9801-950d969cc6fb",
+   "description": "L'objet du marché est de réaliser l'entretien des anciennes voies ferrées en veillant à sécuriser l'itinéraire et à la préservation de la biodiversité",
+   "departments": [
+    "62"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1000000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n°1 - Amplier-Saulty",
+    "Lot n°2 - Avion-Méricourt-Rouvroy",
+    "Lot n°3 - Bruay la Buissière-Diéval",
+    "Lot n°4 - Coulogne-Guînes-Les Attaques",
+    "Lot n°5 - Auxi-Frévent-Ramecourt-Rebreuve"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-123916",
+   "source": "BOAMP",
+   "source_id": "26-123916",
+   "title": "Entretien de débroussaillage, taille, entretien des bordures de voiries et des espaces publics, fauchage, nettoyage des délaissés de voirie et curage de fossés",
+   "buyer": "MAIRIE DE MORIERES LES AVIGNON",
+   "published": "2026-12-23",
+   "deadline": "2027-01-21T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123916",
+   "procedure_id": "a3c0c3f4-f370-49d2-bbe9-4934b6e86db7",
+   "description": "Accord cadre à bons de commande",
+   "departments": [
+    "84"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77314000",
+    "45111220",
+    "77310000",
+    "90470000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 600000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-124017",
+   "source": "BOAMP",
+   "source_id": "26-124017",
+   "title": "Prestations de nettoyage et d’entretien des locaux de l’École nationale supérieure de création industrielle (ENSCI – Les Ateliers)",
+   "buyer": "ENSCI Les Ateliers",
+   "published": "2026-12-23",
+   "deadline": "2027-01-29T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124017",
+   "procedure_id": "24badcbe-52c8-4314-8654-a93074cd4244",
+   "description": "Le présent marché a pour objet la réalisation de prestations de nettoyage et d'entretien des locaux de l'École nationale supérieure de création industrielle (ENSCI – Les Ateliers), située au 48 rue Saint-Sabin, 75011 Paris. Il comprend une partie ordinaire à prix global et forfaitaire portant sur les prestations régulières et récurrentes de nettoyage, ainsi qu'une partie à prix unitaires prenant",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-124047",
+   "source": "BOAMP",
+   "source_id": "26-124047",
+   "title": "Création, requalification et entretien des espaces verts sur le territoire de la ville de Saint-Ouen-sur-Seine",
+   "buyer": "COMMUNE DE ST OUEN-SUR-SEINE",
+   "published": "2026-12-23",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124047",
+   "procedure_id": "fc41e6fa-ce90-4900-8838-72f847154dc2",
+   "description": "Le présent marché porte sur la création, requalification et entretien des espaces verts sur le territoire de la Ville de Saint-Ouen-sur-Seine. Il s'agit d'un accord-cadre mono-attributaire à bons de commande et marchés subséquents. La présente consultation est passée selon une procédure d'appel d'offres ouvert conformément à l’article R 2124-1 et R 2124-2-1° du Code de la Commande Publique. Il est décomposé en 2…",
+   "departments": [
+    "93"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77310000",
+    "85300000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n° 1 Création, requalification et entretien des espaces verts sur le territoire de la Ville de Saint-Ouen-sur-Seine",
+    "Lot n° 2 : Marché réservé pour des travaux de petit entretien d’espaces verts sur le territoire de Saint-Ouen-sur-Seine"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-124434",
+   "source": "BOAMP",
+   "source_id": "26-124434",
+   "title": "Entretien des espaces verts de la commune",
+   "buyer": "COMMUNE BAVAY",
+   "published": "2026-12-23",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124434",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "59"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien et tonte des espaces verts (hors stade)",
+    "Taille de haies et entretien pieds de haie",
+    "Entretien et tonte des terrains du stade de football"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "ted:894902-2026",
+   "source": "TED",
+   "source_id": "894902-2026",
+   "title": "Entretien des espaces verts de la ville de Maizières-lès-Metz",
+   "buyer": "Mairie de Maizières-les-Metz",
+   "published": "2026-12-23",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/894902-2026",
+   "procedure_id": "b3db768e-c4cd-472b-a841-d593dc3c5d8a",
+   "description": "L'accord-cadre porte sur l'entretien des espaces verts de la Ville de Maizières-lès-Metz",
+   "departments": [],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:894912-2026",
+   "source": "TED",
+   "source_id": "894912-2026",
+   "title": "Entretien de débroussaillage, taille, entretien des bordures de voiries et des espaces publics, fauchage, nettoyage des délaissés de voirie et curage de fossés",
+   "buyer": "MAIRIE DE MORIERES LES AVIGNON",
+   "published": "2026-12-23",
+   "deadline": "2027-01-21T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/894912-2026",
+   "procedure_id": "a3c0c3f4-f370-49d2-bbe9-4934b6e86db7",
+   "description": "Accord cadre à bons de commande",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "77314000",
+    "45111220",
+    "77310000",
+    "90470000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 600000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:894986-2026",
+   "source": "TED",
+   "source_id": "894986-2026",
+   "title": "Entretien et nettoyage des bâtiments communaux d’Izernore",
+   "buyer": "Commune d'Izernore",
+   "published": "2026-12-23",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/894986-2026",
+   "procedure_id": "6d232e55-fbe5-4740-9615-1b93dcef9d6e",
+   "description": "Prestations d’entretien et de nettoyage des bâtiments communaux d’Izernore - Lot n°1 : Prestations de nettoyage des locaux - Lot n°2 : Prestations de nettoyage de la vitrerie et des huisseries",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestation de nettoyage des locaux",
+    "Prestations de nettoyage de la vitrerie et des huisseries"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:895459-2026",
+   "source": "TED",
+   "source_id": "895459-2026",
+   "title": "Prestations de nettoyage du patrimoine de VOSGELIS - Années 2027 à 2031",
+   "buyer": "ESTORIA",
+   "published": "2026-12-23",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/895459-2026",
+   "procedure_id": "62738a98-1fed-4cfb-b6af-81060eb16957",
+   "description": "Il s'agit d'un accord-cadre renouvelable en raison du caractère récurrent des prestations L'accord-cadre avec maximum est passé en application des articles L2125-1 1°, R. 2162-1 à R. 2162-6, R. 2162-13 et R. 2162-14 du Code de la commande publique. Il donnera lieu à l'émission de bons de commande. Chaque accord-cadre sera attribué à un seul opérateur économique.",
+   "departments": [],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Communs agence d'Epinal",
+    "Communs agence de Mirecourt",
+    "Communs agence de Neufchãteau",
+    "Communs agence de Remiremont secteur 1",
+    "Communs agence de Remiremont secteur 2",
+    "Communs agence de Saint-Dié-des-Vosges",
+    "Logements agence d'Epinal",
+    "Logements agence de Mirecourt",
+    "Logements agence de Neufchãteau",
+    "Logements agence de Remiremont",
+    "Logements agence de Saint-Dié-des-Vosges",
+    "Communs et logements agence de Haguenau"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:895581-2026",
+   "source": "TED",
+   "source_id": "895581-2026",
+   "title": "Prestation de gardiennage sécurité incendie pour le parc IGH d'ICF habitat",
+   "buyer": "ICF HABITAT SOCIAL SA D'HLM",
+   "published": "2026-12-23",
+   "deadline": "2027-02-01T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/895581-2026",
+   "procedure_id": "5d66aec2-511b-47aa-889c-4a4cd7cd07a2",
+   "description": "Les prestations sont réglées par des prix unitaires et forfaitaires. La présente consultation porte sur une prestation de gardiennage sécurité incendie sur le parc IGH d'ICF Habitat Social",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "79713000",
+    "75250000",
+    "79710000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 6300000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:895585-2026",
+   "source": "TED",
+   "source_id": "895585-2026",
+   "title": "Gestion différenciée et entretien des anciennes voies ferrées - Marché réservé - 5 lots",
+   "buyer": "Conseil Départemental du Pas-de-Calais",
+   "published": "2026-12-23",
+   "deadline": "2027-02-03T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/895585-2026",
+   "procedure_id": "d5966506-33ee-47f3-9801-950d969cc6fb",
+   "description": "L'objet du marché est de réaliser l'entretien des anciennes voies ferrées en veillant à sécuriser l'itinéraire et à la préservation de la biodiversité",
+   "departments": [],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1000000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n°1 - Amplier-Saulty",
+    "Lot n°2 - Avion-Méricourt-Rouvroy",
+    "Lot n°3 - Bruay la Buissière-Diéval",
+    "Lot n°4 - Coulogne-Guînes-Les Attaques",
+    "Lot n°5 - Auxi-Frévent-Ramecourt-Rebreuve"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:895785-2026",
+   "source": "TED",
+   "source_id": "895785-2026",
+   "title": "Entretien des espaces verts",
+   "buyer": "Ouest Aveyron Communauté",
+   "published": "2026-12-23",
+   "deadline": "2027-01-29T11:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/895785-2026",
+   "procedure_id": "e3685cbf-0560-4d8d-957c-f8c879c81793",
+   "description": "Le présent règlement de la consultation a pour objet de définir les modalités de passation de l'accord-cadre mono-attributaire relatif à l'entretien des espaces verts d'Ouest Aveyron Communauté. Cet accord-cadre est conclu conformément aux dispositions du code de la commande publique, notamment ses articles R.2162-1 à R.2162-14. Les prestations concernent l'entretien des espaces verts, incluant notamment la tonte…",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 360000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:896178-2026",
+   "source": "TED",
+   "source_id": "896178-2026",
+   "title": "NETTOYAGE DE BATIMENTS COMMUNAUX",
+   "buyer": "VILLE DE DRAVEIL",
+   "published": "2026-12-23",
+   "deadline": "2027-01-21T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/896178-2026",
+   "procedure_id": "e2342eda-3a15-49f7-bcfe-438b633eb103",
+   "description": "La présente consultation porte sur le nettoyage de bâtiments communaux appartenant à la Ville de Draveil",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1200000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:896255-2026",
+   "source": "TED",
+   "source_id": "896255-2026",
+   "title": "26C0065 - PRESTATIONS DE SURVEILLANCE POUR LES SERVICES ET ETABLISSEMENTS GERES PAR LE CCAS - Relance du 25C0062",
+   "buyer": "CCAS de la Ville de Nice",
+   "published": "2026-12-23",
+   "deadline": "2027-01-27T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/896255-2026",
+   "procedure_id": "1b801d26-6c13-4f16-ad6f-3754d142b584",
+   "description": "PRESTATIONS DE SURVEILLANCE POUR LES SERVICES ET ETABLISSEMENTS GERES PAR LE CCAS - Relance du 25C0062",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "79714000",
+    "79710000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "PRESTATIONS DE SURVEILLANCE POUR LES SERVICES ET ETABLISSEMENTS GERES PAR LE CCAS",
+    "PRESTATIONS DE SURVEILLANCE POUR LES ETABLISSEMENTS DU CCAS DE LA VILLE DE NICE ASSURANT LA DISTRIBUTION ALIMENTAIRE"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:896618-2026",
+   "source": "TED",
+   "source_id": "896618-2026",
+   "title": "Appel à candidature pour prestations de nettoyage des locaux tertiaires du chantier EPR2 de Gravelines",
+   "buyer": "EDF SA",
+   "published": "2026-12-23",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/896618-2026",
+   "procedure_id": "35896207-c18d-4996-aee1-9bca17b6b062",
+   "description": "L'objet du marché porte sur les prestations de nettoyage des locaux tertiaires du chantier. Le marché sera sous la forme d'un accord cadre d'une durée de 8 ans, décomposé en une durée ferme de 4 ans, et 2 périodes optionnelles de 2 ans chacune.",
+   "departments": [],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "90910000",
+    "90920000"
+   ],
+   "procedure": "Autre procédure (plusieurs étapes)",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:896661-2026",
+   "source": "TED",
+   "source_id": "896661-2026",
+   "title": "Nettoyage des parties communes des immeubles et remplacement des gardiens ou agent d'entretien Lot 1 (secteur nord) – 2 (secteur sud) – 5 (secteur centre)",
+   "buyer": "SEM URBAVILEO (62)",
+   "published": "2026-12-23",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/896661-2026",
+   "procedure_id": "7c5d3c1a-00c1-4615-b714-10fb449ab08f",
+   "description": "Nettoyage des parties communes des immeubles et remplacement des gardiens ou agent d'entretien Lot 1 (secteur nord) – 2 (secteur sud) – 5 (secteur centre)",
+   "departments": [],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n°1 - Nettoyage des parties communes et remplacement des gardiens ou agents d'entretien - Secteur Nord",
+    "Lot n°2 - Nettoyage des parties communes et remplacement des gardiens ou agents d'entretien - Secteur Sud",
+    "Lot n°3 - Nettoyage des parties communes et remplacement des gardiens ou agents d'entretien - Secteur Centre"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:896774-2026",
+   "source": "TED",
+   "source_id": "896774-2026",
+   "title": "262073/VR/DCAMG-AO-PRESTATIONS DE NETTOYAGE POUR LES BATIMENTS DE LA VILLE DE ROMANS",
+   "buyer": "Ville de Romans sur Isère",
+   "published": "2026-12-23",
+   "deadline": "2027-01-29T11:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/896774-2026",
+   "procedure_id": "141d2955-8910-46aa-834c-f22a925dbe78",
+   "description": "Le présent marché a pour objet le nettoyage courant des bâtiments faisant partie du patrimoine bâti de la Ville de Romans",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 800000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n°1 Bâtiments administratifs et équipements publics",
+    "Lot n°2 Équipements sportifs, culturels et de proximité"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:897040-2026",
+   "source": "TED",
+   "source_id": "897040-2026",
+   "title": "Entretien des espaces verts de Riom Limagne et Volcans",
+   "buyer": "Communauté d'Agglomération Riom Limagne et Volcans",
+   "published": "2026-12-23",
+   "deadline": "2027-02-02T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/897040-2026",
+   "procedure_id": "c9be3d41-a0b2-4e7d-897f-644efcdcbd3e",
+   "description": "L'accord-cadre est \"composite\" pour les lots 1 à 3Il comprend une partie \"marché ordinaire\" et une partie \"accord-cadre à bons de commande\". L'accord cadre est à bons de commande pour le lot 4. Chaque lot fera l'objet d'une attribution séparée. Le lot n°1 est réservé aux entreprises adaptées, à des établissements et services d'aide par le travail ou à des structures équivalentes, lorsque plus de 50% des travailleurs…",
+   "departments": [],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77310000",
+    "77340000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Secteur Riom Nord et Centre",
+    "Secteur Riom Ouest et Ménétrol",
+    "Autres Secteurs",
+    "Elagage"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:897918-2026",
+   "source": "TED",
+   "source_id": "897918-2026",
+   "title": "Création, requalification et entretien des espaces verts sur le territoire de la ville de Saint-Ouen-sur-Seine",
+   "buyer": "Commune de Saint-Ouen-sur-Seine",
+   "published": "2026-12-23",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/897918-2026",
+   "procedure_id": "fc41e6fa-ce90-4900-8838-72f847154dc2",
+   "description": "Le présent marché porte sur la création, requalification et entretien des espaces verts sur le territoire de la Ville de Saint-Ouen-sur-Seine. Il s'agit d'un accord-cadre mono-attributaire à bons de commande et marchés subséquents. La présente consultation est passée selon une procédure d'appel d'offres ouvert conformément à l’article R 2124-1 et R 2124-2-1° du Code de la Commande Publique. Il est décomposé en 2…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77310000",
+    "85300000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot n° 1 Création, requalification et entretien des espaces verts sur le territoire de la Ville de Saint-Ouen-sur-Seine",
+    "Lot n° 2 : Marché réservé pour des travaux de petit entretien d’espaces verts sur le territoire de Saint-Ouen-sur-Seine"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:898006-2026",
+   "source": "TED",
+   "source_id": "898006-2026",
+   "title": "ELAGAGE DES ARBRES DE LA DIRECTION DES ROUTES POUR LE SUD DU DEPARTEMENT (PÔLES ROUTIERS SALIES-AURIGNAC-BOULOGNE/GESSE-ST GAUDENS-LUCHON)",
+   "buyer": "Conseil départemental de la Haute-Garonne",
+   "published": "2026-12-23",
+   "deadline": "2027-01-22T16:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/898006-2026",
+   "procedure_id": "f6e35574-cf3b-437a-82d2-d996abe6283e",
+   "description": "L'accord-cadre à prix unitaires sera exécuté par l'émission de bons de commande. La présente consultation relève de la relance du lot 3 d'une précédente consultation déclaré sans suite",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "77211500"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 300000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:898280-2026",
+   "source": "TED",
+   "source_id": "898280-2026",
+   "title": "Marché de nettoyage des locaux de l'ENSCI – Les Ateliers",
+   "buyer": "ENSCI LES ATELIERS",
+   "published": "2026-12-23",
+   "deadline": "2027-01-29T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/898280-2026",
+   "procedure_id": "24badcbe-52c8-4314-8654-a93074cd4244",
+   "description": "Le présent marché a pour objet la réalisation de prestations de nettoyage et d'entretien des locaux de l'École nationale supérieure de création industrielle (ENSCI – Les Ateliers), située au 48 rue Saint-Sabin, 75011 Paris. Il comprend une partie ordinaire à prix global et forfaitaire portant sur les prestations régulières et récurrentes de nettoyage, ainsi qu'une partie à prix unitaires prenant",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
   }
  ]
 }
