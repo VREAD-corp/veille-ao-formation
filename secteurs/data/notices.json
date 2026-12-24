@@ -167925,6 +167925,47 @@
    ]
   },
   {
+   "id": "boamp:26-124988",
+   "source": "BOAMP",
+   "source_id": "26-124988",
+   "title": "Travaux d'entretien, de création des espaces verts sur le territoire de la Communauté d'agglomération Paris - Saclay (Secteur C)",
+   "buyer": "Communauté Paris-Saclay",
+   "published": "2026-12-24",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124988",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "91"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-123170"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
    "id": "ted:900334-2026",
    "source": "TED",
    "source_id": "900334-2026",
