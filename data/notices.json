@@ -117113,6 +117113,45 @@
    "summary": "",
    "lots": [],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-124560",
+   "source": "BOAMP",
+   "source_id": "26-124560",
+   "title": "Acquisition, maintenance de défibrillateurs",
+   "buyer": "Agglomération Roissy Pays de France",
+   "published": "2026-12-24",
+   "deadline": "2027-01-13T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124560",
+   "procedure_id": "4967f924-eb4e-4376-9f3a-afe25171193a",
+   "description": "Les stipulations de la présente consultation concernent l'acquisition de défibrillateurs automatisés externes ou semi automatiques, dont leur installation concerne les bâtiments intercommunaux et municipaux ou sur la voie publique, incluant leur mise en service et la formation associée, ainsi que leur maintenance ou remplacement dans le respect légal du décret n°2018-1186 du 19 décembre 2018 relatif aux…",
+   "departments": [
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "50324200",
+    "33182100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 726000.0,
+   "status": "rectificatif",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-112600"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": ""
   }
  ]
 }
