@@ -168556,6 +168556,300 @@
     "espaces-verts"
    ],
    "descriptors": []
+  },
+  {
+   "id": "boamp:26-124645",
+   "source": "BOAMP",
+   "source_id": "26-124645",
+   "title": "Prestations multiservices à l'école européenne de Strasbourg (Accueil et nettoyage des locaux)",
+   "buyer": "Ville de Strasbourg",
+   "published": "2026-12-25",
+   "deadline": "2027-02-09T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124645",
+   "procedure_id": "a3fcbefc-c2fc-4c29-b8cb-4ca3676a554d",
+   "description": "Les prestations sont réglées par des prix unitaires et forfaitaires",
+   "departments": [
+    "67"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "90911000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-124728",
+   "source": "BOAMP",
+   "source_id": "26-124728",
+   "title": "Le marché a pour objet l’exécution de prestations de nettoiement, de désherbage alternatif, de ramassage des sacs de déchets et d’enlèvement d’affichage et de graffitis sur Nanterre",
+   "buyer": "Commune de Nanterre",
+   "published": "2026-12-25",
+   "deadline": "2027-01-28T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124728",
+   "procedure_id": "e65da8c1-99bf-4de9-9b6c-a0fb589b64d8",
+   "description": "La présente consultation a pour objet l’exécution de prestations de nettoiement, de désherbage alternatif, de ramassage des sacs de déchets et d’enlèvement d’affichage et de graffitis afin d’assurer la propreté des voies et des espaces publics de la Ville de Nanterre.",
+   "departments": [
+    "75",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90600000",
+    "77312100",
+    "90690000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 9200000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de nettoiement manuel des voies et espaces publics sur le territoire de Nanterre",
+    "Prestations de désherbage alternatif sur le territoire de Nanterre",
+    "Prestations d’enlèvement de graffitis et d’affichage sauvages sur le territoire de Nanterre"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "240"
+   ]
+  },
+  {
+   "id": "boamp:26-124751",
+   "source": "BOAMP",
+   "source_id": "26-124751",
+   "title": "Prestations de nettoyage des locaux et des vitres pour les besoins du SDIS03",
+   "buyer": "Service Départemental d'Incendie et de Secours de l'Allier",
+   "published": "2026-12-25",
+   "deadline": "2027-01-22T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124751",
+   "procedure_id": "50bd6906-66ae-4801-80c1-1a3a200274f2",
+   "description": "",
+   "departments": [
+    "03"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90910000",
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Etat-major du SDIS de l'Allier",
+    "Centre de formation à l'incendie et aux secours",
+    "Hélistation Gérard Dériot",
+    "Centre de secours principal de Moulins",
+    "Centre de secours principal de Montluçon",
+    "Centre de secours principal de Vichy",
+    "Nettoyage des vitreries et brise soleil"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-124755",
+   "source": "BOAMP",
+   "source_id": "26-124755",
+   "title": "Entretien des espaces verts",
+   "buyer": "Communauté d'Agglomération Villefranche Beaujolais Saone",
+   "published": "2026-12-25",
+   "deadline": "2027-02-02T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124755",
+   "procedure_id": "bbe762fd-01e2-4059-9c6d-2f6eedb2f825",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs. Pour le lot n°1, le montant maximum de l'accord-cadre est de 167 500 euro(s) HT par période soit 670 000 euro(s) HT pour la durée totale du contrat. Pour le lot n°2, le montant maximum de l'accord-cadre est de…",
+   "departments": [
+    "69"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "77310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 850000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Entretien des espaces verts et trottoirs le long des voiries d'intérêt communautaire en ZAE",
+    "Entretien des espaces verts dans les ouvrages de rétention d'ouvrage et d'assainissement"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-124784",
+   "source": "BOAMP",
+   "source_id": "26-124784",
+   "title": "Accord-cadre portant sur des prestations liées à l'exploitation des bâtiments - Sites Nantais",
+   "buyer": "AUDENCIA EESC",
+   "published": "2026-12-25",
+   "deadline": "2027-02-05T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124784",
+   "procedure_id": "1133d710-6bad-431f-9653-40420f869c01",
+   "description": "L'accord-cadre dont les attendus techniques sont décrits au cahier des charges, sera conclu pour sa durée totale (reconductions comprises) : - sans montant minimum - avec un montant maximum définis dans les pièces contractuelles et indiqué pour chacun des lots pour le présent avis Il est composé de deux lots : - prestations de nettoyage des locaux et de la vitrerie (lot 01) - prestations de gardiennage et de…",
+   "departments": [
+    "44"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90900000",
+    "71700000",
+    "79713000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de nettoyage des locaux et de la vitrerie d'Audencia sites nantais",
+    "Prestations de gardiennage et de sécurité incendie d'Audencia sites nantais"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage",
+    "securite"
+   ],
+   "descriptors": [
+    "239",
+    "138"
+   ]
+  },
+  {
+   "id": "boamp:26-124800",
+   "source": "BOAMP",
+   "source_id": "26-124800",
+   "title": "NETTOYAGE DES LOCAUX",
+   "buyer": "SDIS 60",
+   "published": "2026-12-25",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124800",
+   "procedure_id": "6e66ed39-7ad4-4cf8-9cc2-91651ad0bbf7",
+   "description": "",
+   "departments": [
+    "60"
+   ],
+   "regions": [
+    "Hauts-de-France"
+   ],
+   "cpv": [
+    "90911200",
+    "90910000",
+    "90900000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
   }
  ]
 }
