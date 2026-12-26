@@ -117152,6 +117152,42 @@
    "summary": "",
    "lots": [],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-124811",
+   "source": "BOAMP",
+   "source_id": "26-124811",
+   "title": "Apprentissage du français à destination des parents d'élèves dans les écoles publiques de la ville de Strasbourg",
+   "buyer": "Ville de Strasbourg",
+   "published": "2026-12-26",
+   "deadline": "2027-01-26T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124811",
+   "procedure_id": "f7afc49a-2bec-414c-91ed-9f5022fcc8e3",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent les options (prestations similaires et reconductions). Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction. Dans le cadre de son projet éducatif, la Ville de Strasbourg souhaite renforcer…",
+   "departments": [
+    "67"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "80400000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1400000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
   }
  ]
 }

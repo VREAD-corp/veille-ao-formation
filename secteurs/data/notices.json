@@ -168850,6 +168850,99 @@
    "descriptors": [
     "239"
    ]
+  },
+  {
+   "id": "boamp:26-124820",
+   "source": "BOAMP",
+   "source_id": "26-124820",
+   "title": "Prestations de gardiennage sécurisation à l'occasion des Fêtes de Bayonne 2027 - Relance lot 5 : Gardiennage sécurisation Bâtiments et parkings",
+   "buyer": "Commune de Bayonne",
+   "published": "2026-12-26",
+   "deadline": "2027-02-02T15:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124820",
+   "procedure_id": "8669c463-40a2-4a73-91e0-af3a305b98e8",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Le montant maximum de l'accord-cadre s'élève à 117 000,00 euro(s) HT. Les prestations sont réglées par des prix unitaires",
+   "departments": [
+    "64"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "75240000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 106000.0,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138"
+   ]
+  },
+  {
+   "id": "boamp:26-124888",
+   "source": "BOAMP",
+   "source_id": "26-124888",
+   "title": "Prestations de tranquillité publique, de surveillances événementielles et de médiation sociale",
+   "buyer": "Commune de Coulaines",
+   "published": "2026-12-26",
+   "deadline": "2027-01-18T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124888",
+   "procedure_id": "98b9b5dc-dbe2-418f-8e34-d84b2855916a",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Le présent accord-cadre a pour objet la réalisation de missions concourant à la tranquillité publique, à la sécurisation d'événements communaux, ainsi qu'au déploiement d'actions de médiation et de prévention sur le territoire de la Ville de…",
+   "departments": [
+    "72"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "79714000",
+    "79952100",
+    "85311300",
+    "85310000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Surveillance et sécurisation des manifestations et événements municipaux, associatifs et culturels",
+    "Médiation de tranquillité publique par présence pédestre",
+    "Médiation sociale par présence pédestre"
+   ],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "331"
+   ]
   }
  ]
 }
