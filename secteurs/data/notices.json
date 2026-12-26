@@ -168943,6 +168943,101 @@
    "descriptors": [
     "331"
    ]
+  },
+  {
+   "id": "boamp:26-124965",
+   "source": "BOAMP",
+   "source_id": "26-124965",
+   "title": "Faucardage du Lac d'Auron, du Canal et des Plans d'eau de la Ville de Bourges",
+   "buyer": "Ville Bourges",
+   "published": "2026-12-26",
+   "deadline": "2027-01-25T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124965",
+   "procedure_id": "1998549d-a90d-4d55-9b2b-f8828deded52",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Faucardage du lac d'Auron, du canal et des plans d'eau de la ville de Bourges",
+   "departments": [
+    "18"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "90700000",
+    "77314000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "LOT 1",
+    "LOT 2"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116",
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-124969",
+   "source": "BOAMP",
+   "source_id": "26-124969",
+   "title": "Marché de prestation de nettoyage des locaux et des vitreries des sites de la CPAM de la LOIRE",
+   "buyer": "CPAM DE LA LOIRE",
+   "published": "2026-12-26",
+   "deadline": "2027-02-12T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124969",
+   "procedure_id": "19f25f79-c59f-415b-b654-552179ab7141",
+   "description": "Le marché a pour objet les prestations de nettoyage et d'entretien des locaux et des vitreries des sites de la Caisse Primaire d'Assurance Maladie de la Loire (CPAM de la Loire). Les caractéristiques techniques des locaux, surfaces et prestations affiliées sont plus amplement détaillées au sein des Cahiers des Clauses Techniques Particulières (CCTP). Le présent Cahier des Clauses Administratives Particulière (CCAP)…",
+   "departments": [
+    "42"
+   ],
+   "regions": [
+    "Auvergne-Rhône-Alpes"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1180272.34,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Nettoyage des locaux administratifs, médicaux, médico-sociaux, médico-administratifs et vitreries",
+    "Nettoyage des salles et armoires informatiques"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
   }
  ]
 }
