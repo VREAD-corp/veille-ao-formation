@@ -169698,6 +169698,49 @@
    ]
   },
   {
+   "id": "boamp:26-125521",
+   "source": "BOAMP",
+   "source_id": "26-125521",
+   "title": "NETTOYAGE ET ENTRETIEN DE BÂTIMENTS COMMUNAUX",
+   "buyer": "Commune VIERZON",
+   "published": "2026-12-29",
+   "deadline": "2027-02-11T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125521",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "18"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
    "id": "ted:906105-2026",
    "source": "TED",
    "source_id": "906105-2026",
