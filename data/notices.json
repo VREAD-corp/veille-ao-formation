@@ -117222,6 +117222,42 @@
    "summary": "",
    "lots": [],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-125473",
+   "source": "BOAMP",
+   "source_id": "26-125473",
+   "title": "Présence de La Réunion au Salon VivaTech 2027 - Lot 1 - Coaching des entreprises réunionnaises",
+   "buyer": "Région Réunion",
+   "published": "2026-12-29",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125473",
+   "procedure_id": null,
+   "description": "La consultation a pour objet de mettre en place un programme de coaching B2B sur 8 jours maximum (pas forcément consécutifs et pouvant être divisés en demi-journées) pour préparer les 5 à 8 entreprises de la délégation aux échanges commerciaux et aux rencontres professionnelles qui se dérouleront en lien avec le Salon Vivatech 2027.",
+   "departments": [
+    "974"
+   ],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "79998000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
   }
  ]
 }

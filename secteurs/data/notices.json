@@ -169594,6 +169594,110 @@
    "descriptors": []
   },
   {
+   "id": "boamp:26-125094",
+   "source": "BOAMP",
+   "source_id": "26-125094",
+   "title": "ENTRETIEN ET NETTOYAGE DES LOCAUX DES SERVICES DEPARTEMENTAUX DE SAÔNE-ET-LOIRE",
+   "buyer": "DEPARTEMENT DE SAONE-ET-LOIRE",
+   "published": "2026-12-29",
+   "deadline": "2027-02-11T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125094",
+   "procedure_id": "adf00e30-abc6-411d-8cc6-37916e705af7",
+   "description": "",
+   "departments": [
+    "71"
+   ],
+   "regions": [
+    "Bourgogne-Franche-Comté"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "LOT N°1 : ARCHIVES DEPARTEMENTALES A MACON",
+    "LOT N°2 : CENTRE EDEN A CUISERY",
+    "LOT N°3 : DIRECTION DE LA LECTURE PUBLIQUE A CHARNAY-LES-MACON",
+    "LOT N°4 : LAB71 A DOMPIERRE-LES-ORMES",
+    "LOT N°5 : GROTTES A AZE",
+    "LOT N°6 : MAISON DEPARTEMENTALE DES SOLIDARITES A BOURBON-LANCY",
+    "LOT N°7 : MAISON DEPATEMENTALE DES SOLIDARITES A MARCIGNY",
+    "LOT N° 8 : MAISON DEPARTEMENTALE DES SOLIDARITES A MONTCEAU-LES-MINES",
+    "LOT N°9 : SITES DE PARAY-LE-MONIAL",
+    "LOT N°10 : MAISON DEPARTEMENTALE DES SOLIDARITES A PIERRE-DE-BRESSE",
+    "LOT N°11 : MAISON DEPARTEMENTALE DES SOLIDARITES A SENNECEY-LE-GRAND",
+    "LOT N°12 : MAISON DEPARTEMENTALE DES SOLIDARITES A TOURNUS"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-125184",
+   "source": "BOAMP",
+   "source_id": "26-125184",
+   "title": "26V0141AOO - Prestations de nettoiement des espaces verts du territoire Nord de la Ville de Toulouse",
+   "buyer": "Ville de Toulouse",
+   "published": "2026-12-29",
+   "deadline": "2027-01-15T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125184",
+   "procedure_id": "7555919f-87fa-4021-8919-e33ce68d9158",
+   "description": "Les prestations sont réglées par des prix unitaires et forfaitaires. L'accord-cadre a pour objet : - le nettoiement et enlèvement systématique de tous les déchets (quel qu'en soit sa nature) visibles sur l'espace public, déposés sur et dans les aires végétalisées, notamment dans les bacs à fleurs, les espaces verts non clos d'accompagnement de voirie, - le nettoiement systématique des parties aériennes des avaloirs…",
+   "departments": [
+    "31"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-119190"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage",
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
    "id": "ted:906105-2026",
    "source": "TED",
    "source_id": "906105-2026",
