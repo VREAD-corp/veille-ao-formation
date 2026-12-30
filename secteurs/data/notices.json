@@ -169871,6 +169871,372 @@
     "nettoyage"
    ],
    "descriptors": []
+  },
+  {
+   "id": "boamp:26-125354",
+   "source": "BOAMP",
+   "source_id": "26-125354",
+   "title": "26GHT64 - Entretien des espaces verts pour les établissements du GHT du Cher",
+   "buyer": "GHT du cher",
+   "published": "2026-12-30",
+   "deadline": "2027-02-08T11:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125354",
+   "procedure_id": "009e603d-38a9-490b-a3dd-c731898a2790",
+   "description": "L'entretien des espaces verts, l'élagage et l'évacuation des déchets verts pour les établissements du GHT 18.",
+   "departments": [
+    "18"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "77310000",
+    "45452100",
+    "77341000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1360000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "ENTRETIEN ESPACES VERTS - ZONE SUD DU CHER",
+    "ENTRETIEN ESPACES VERTS - Centre Hospitalier Jacques Cœur",
+    "Prestations d'abattage d'arbres, élagage et taille de haies",
+    "ENTRETIEN ESPACES VERTS - CH George Sand",
+    "ENTRETIEN ESPACES VERTS - CH Vierzon"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "boamp:26-125441",
+   "source": "BOAMP",
+   "source_id": "26-125441",
+   "title": "PRESTATIONS DE NETTOYAGE DES LOCAUX ET DE LA VITRERIE SUR LES SITES DE LA VILLE DE CHAMBRAY LES TOURS",
+   "buyer": "MAIRIE DE CHAMBRAY LES TOURS",
+   "published": "2026-12-30",
+   "deadline": "2027-01-14T08:30",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125441",
+   "procedure_id": "be98ac6a-023f-4acc-b7f9-79fccb5c046c",
+   "description": "",
+   "departments": [
+    "37"
+   ],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "90910000",
+    "90911300",
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-114957",
+    "boamp:26-124132"
+   ],
+   "summary": "",
+   "lots": [
+    "LOT 1 : Entretien des locaux dans les établissements scolaires, centre de Loisirs, Pôle Culturel, Yves RENAULT, Piscine Municipale et Gymnase DANGUILLAUME",
+    "LOT 2 : Entretien des locaux dans les bâtiments administratifs, culturels et sportifs",
+    "LOT 3 : Entretien de la vitrerie dans les établissements scolaires, administratifs, culturels et sportifs"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "363"
+   ]
+  },
+  {
+   "id": "boamp:26-125457",
+   "source": "BOAMP",
+   "source_id": "26-125457",
+   "title": "Nettoyage des quartiers de la ville d'Allonnes - Durée de 4 ans",
+   "buyer": "Le Mans Métropole",
+   "published": "2026-12-30",
+   "deadline": "2027-01-12T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125457",
+   "procedure_id": "e43472a2-c438-478b-932f-85a9e0ebb0ad",
+   "description": "Accord-cadre à bons de commande avec un montant minimum de 300 000 euro(s) H.T. et un montant maximum de 600 000 euro(s) H.T. Les prestations sont réglées par des prix unitaires. Délai maximum d'exécution des bons de commande : 12 mois",
+   "departments": [
+    "72"
+   ],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 465000.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-117687"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "240"
+   ]
+  },
+  {
+   "id": "boamp:26-125703",
+   "source": "BOAMP",
+   "source_id": "26-125703",
+   "title": "Prestations d'entretien ménager et de nettoyage des bâtiments communaux",
+   "buyer": "Commune d'ARES",
+   "published": "2026-12-30",
+   "deadline": null,
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125703",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "33"
+   ],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [],
+   "procedure": "Procédure NC",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-120290"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "ted:908691-2026",
+   "source": "TED",
+   "source_id": "908691-2026",
+   "title": "PRESTATIONS DE NETTOYAGE DES LOCAUX ET DE LA VITRERIE SUR LES SITES DE LA VILLE DE CHAMBRAY LES TOURS",
+   "buyer": "MAIRIE DE CHAMBRAY LES TOURS",
+   "published": "2026-12-30",
+   "deadline": "2027-01-14T08:30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/908691-2026",
+   "procedure_id": "be98ac6a-023f-4acc-b7f9-79fccb5c046c",
+   "description": "PRESTATIONS DE NETTOYAGE DES LOCAUX ET DE LA VITRERIE SUR LES SITES DE LA VILLE DE CHAMBRAY LES TOURS",
+   "departments": [],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "90910000",
+    "90911300",
+    "90911200"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "LOT 1 : Entretien des locaux dans les établissements scolaires, centre de Loisirs, Pôle Culturel, Yves RENAULT, Piscine Municipale et Gymnase DANGUILLAUME",
+    "LOT 2 : Entretien des locaux dans les bâtiments administratifs, culturels et sportifs",
+    "LOT 3 : Entretien de la vitrerie dans les établissements scolaires, administratifs, culturels et sportifs"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:908837-2026",
+   "source": "TED",
+   "source_id": "908837-2026",
+   "title": "Nettoyage des quartiers de la ville d'Allonnes - Durée de 4 ans",
+   "buyer": "Le Mans Métropole",
+   "published": "2026-12-30",
+   "deadline": "2027-01-12T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/908837-2026",
+   "procedure_id": "e43472a2-c438-478b-932f-85a9e0ebb0ad",
+   "description": "Accord-cadre à bons de commande avec un montant minimum de 300 000 euro(s) H.T. et un montant maximum de 600 000 euro(s) H.T. Les prestations sont réglées par des prix unitaires. Délai maximum d'exécution des bons de commande : 12 mois",
+   "departments": [],
+   "regions": [
+    "Pays de la Loire"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 465000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:909648-2026",
+   "source": "TED",
+   "source_id": "909648-2026",
+   "title": "26GHT64 - Entretien des espaces verts pour les établissements du GHT du Cher",
+   "buyer": "GHT du cher",
+   "published": "2026-12-30",
+   "deadline": "2027-02-08T11:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/909648-2026",
+   "procedure_id": "009e603d-38a9-490b-a3dd-c731898a2790",
+   "description": "L'entretien des espaces verts, l'élagage et l'évacuation des déchets verts pour les établissements du GHT 18.",
+   "departments": [],
+   "regions": [
+    "Centre-Val de Loire"
+   ],
+   "cpv": [
+    "77310000",
+    "45452100",
+    "77341000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1360000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "ENTRETIEN ESPACES VERTS - ZONE SUD DU CHER",
+    "ENTRETIEN ESPACES VERTS - Centre Hospitalier Jacques Cœur",
+    "Prestations d'abattage d'arbres, élagage et taille de haies",
+    "ENTRETIEN ESPACES VERTS - CH George Sand",
+    "ENTRETIEN ESPACES VERTS - CH Vierzon"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:910552-2026",
+   "source": "TED",
+   "source_id": "910552-2026",
+   "title": "Marché public de service d'entretien des espaces verts du patrimoine de Sète Thau Habitat",
+   "buyer": "SETE THAU HABITAT OPH",
+   "published": "2026-12-30",
+   "deadline": "2027-02-22T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/910552-2026",
+   "procedure_id": "5c3e161d-8efc-4667-a476-5bd5d33d466b",
+   "description": "Les prestations comprennent l'entretien des pelouses, surfaces enherbées, arbres, massifs, haies, allées, toitures végétalisées, ramassage des déchets, lutte contre les parasites, et suivi des systèmes d'arrosage automatique. Lieu d'exécution : Patrimoine de Sète Thau Habitat OPH. Le prix est global et forfaitaire pour chaque lot. Le marché fait l'objet de 2 lots géographiques",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "77310000",
+    "77342000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 480000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Territoire Bassin de Thau",
+    "Territoires Centre et Mer & Etang"
+   ],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
   }
  ]
 }

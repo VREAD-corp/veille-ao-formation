@@ -117258,6 +117258,158 @@
    "summary": "",
    "lots": [],
    "updated": ""
+  },
+  {
+   "id": "boamp:26-125266",
+   "source": "BOAMP",
+   "source_id": "26-125266",
+   "title": "Prestations de sous-traitance pédagogique pour le site de Miramas de l'École de la Deuxième Chance de Marseille",
+   "buyer": "Ecole de la 2e Chance de Marseille",
+   "published": "2026-12-30",
+   "deadline": "2027-01-18T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125266",
+   "procedure_id": "2dfd42e5-80bb-4b74-b780-351ffa3305a4",
+   "description": "Le présent marché a pour objet la réalisation de prestations de sous-traitance pédagogique auprès des stagiaires de l'École de la Deuxième Chance de Marseille, sur son site de Miramas. Les prestations comprennent notamment l'accompagnement des stagiaires dans leurs apprentissages, l'accompagnement à l'utilisation de la plateforme numérique UP2C ainsi que la préparation et l'animation d'ateliers pédagogiques, en…",
+   "departments": [
+    "13"
+   ],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "80400000",
+    "39162100"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 200000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
+  },
+  {
+   "id": "boamp:26-125330",
+   "source": "BOAMP",
+   "source_id": "26-125330",
+   "title": "Prestations de formations des personnels des services de sauvetage et de lutte contre l'incendie des aéronefs (RFFS) et des services de prévention du risque animalier (SPRA) des aéroports de Corse",
+   "buyer": "Etablissement Public du Commerce et de l'Industrie de Corse",
+   "published": "2026-12-30",
+   "deadline": "2027-02-02T10:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125330",
+   "procedure_id": "1f460547-3ca7-48ee-b61a-91c736472ec0",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction",
+   "departments": [],
+   "regions": [],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 3200000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Aéroport d'Ajaccio-Napoléon Bonaparte",
+    "Aéroport de Bastia-Poretta",
+    "Aéroport de Calvi-Sainte Catherine",
+    "Aéroport de Figari-Sud Corse"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:908322-2026",
+   "source": "TED",
+   "source_id": "908322-2026",
+   "title": "Prestations de formations des personnels des services de sauvetage et de lutte contre l'incendie des aéronefs (RFFS) et des services de prévention du risque animalier (SPRA) des aéroports de Corse",
+   "buyer": "Etablissement Public du Commerce et de l'Industrie de Corse",
+   "published": "2026-12-30",
+   "deadline": "2027-02-02T10:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/908322-2026",
+   "procedure_id": "1f460547-3ca7-48ee-b61a-91c736472ec0",
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction",
+   "departments": [],
+   "regions": [
+    "Corse"
+   ],
+   "cpv": [
+    "80511000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 3200000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Aéroport d'Ajaccio-Napoléon Bonaparte",
+    "Aéroport de Bastia-Poretta",
+    "Aéroport de Calvi-Sainte Catherine",
+    "Aéroport de Figari-Sud Corse"
+   ],
+   "updated": ""
+  },
+  {
+   "id": "ted:908559-2026",
+   "source": "TED",
+   "source_id": "908559-2026",
+   "title": "Prestations de sous-traitance pédagogique pour le site de Miramas de l'École de la Deuxième Chance de Marseille",
+   "buyer": "Ecole de la 2e Chance de Marseille",
+   "published": "2026-12-30",
+   "deadline": "2027-01-18T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/908559-2026",
+   "procedure_id": "2dfd42e5-80bb-4b74-b780-351ffa3305a4",
+   "description": "Le présent marché a pour objet la réalisation de prestations de sous-traitance pédagogique auprès des stagiaires de l'École de la Deuxième Chance de Marseille, sur son site de Miramas. Les prestations comprennent notamment l'accompagnement des stagiaires dans leurs apprentissages, l'accompagnement à l'utilisation de la plateforme numérique UP2C ainsi que la préparation et l'animation d'ateliers pédagogiques, en…",
+   "departments": [],
+   "regions": [
+    "Provence-Alpes-Côte d'Azur"
+   ],
+   "cpv": [
+    "80400000",
+    "39162100"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 200000.0,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": ""
   }
  ]
 }
