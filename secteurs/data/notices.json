@@ -170237,6 +170237,696 @@
     "espaces-verts"
    ],
    "descriptors": []
+  },
+  {
+   "id": "boamp:26-125549",
+   "source": "BOAMP",
+   "source_id": "26-125549",
+   "title": "Prestations de nettoyage des locaux et vitreries de la Régie des Eaux de Montpellier Méditerranée Métropole",
+   "buyer": "Régie des eaux de Montpellier Méditerranée Métropole",
+   "published": "2026-12-31",
+   "deadline": "2027-02-01T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125549",
+   "procedure_id": "9f4985a5-de44-4002-8f7b-49a4b0f306a2",
+   "description": "Le présent marché a pour objet la réalisation de prestations de nettoyage et d'entretien des locaux et des surfaces vitrées de la Régie des Eaux de Montpellier Méditerranée Métropole.",
+   "departments": [
+    "34"
+   ],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de nettoyage des locaux",
+    "​​​Prestations de nettoyage des surfaces vitrées ​"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "363"
+   ]
+  },
+  {
+   "id": "boamp:26-125583",
+   "source": "BOAMP",
+   "source_id": "26-125583",
+   "title": "Prestations de nettoyage des vitres intérieures et extérieures de façades de certains bâtiments de la Ville",
+   "buyer": "Ville d'Issy-les-Moulineaux",
+   "published": "2026-12-31",
+   "deadline": "2027-02-01T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125583",
+   "procedure_id": "3a5d440e-6500-48bf-805b-ab6cc89393c9",
+   "description": "La présente consultation a pour objet les prestations de nettoyage des vitres intérieures et extérieures de façades de certains bâtiments de la Ville. Le présent marché est passé sous la forme d'une procédure d'appel d'offres ouvert, conformément aux dispositions des articles L.2124-2, R.2124-2, R.2161-2 à R.2161-5 du Code de la commande publique. Le marché n'est pas décomposé en tranches. Il n'est pas alloti au…",
+   "departments": [
+    "92"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "363"
+   ]
+  },
+  {
+   "id": "boamp:26-125625",
+   "source": "BOAMP",
+   "source_id": "26-125625",
+   "title": "Prestations de nettoyage de bâtiments gérés par Paris Musées :",
+   "buyer": "Paris Musées",
+   "published": "2026-12-31",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125625",
+   "procedure_id": "537b7d35-81a1-41f7-af49-d9fd1543ce3c",
+   "description": "Prestations de nettoyage de bâtiments gérés par Paris Musées : Lot n° 1 : Nettoyage des locaux du musée Carnavalet - Histoire de Paris et de la Crypte archéologique de l'île de la Cité. Lot n° 2 : Nettoyage des locaux du musée d'Art Moderne de la Ville de Paris (MAM), du musée Cognacq-Jay, du Palais Galliera, de la maison de Victor Hugo (MVH), de la maison de Balzac Lot n° 3 : Nettoyage des locaux du Petit Palais…",
+   "departments": [
+    "75"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200",
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 Nettoyage des locaux du musée Carnavalet – Histoire de Paris et de la Crypte archéologique de l’île de la Cité.",
+    "Lot 2 Nettoyage des locaux du musée d’Art Moderne de la Ville de Paris (MAM), du musée Cognacq-Jay, du Palais Galliera, de la maison de Victor Hugo (MVH), de…",
+    "Lot 3 Nettoyage des locaux du Petit Palais, du musée Cernuschi et du musée de la Vie romantique"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "274"
+   ]
+  },
+  {
+   "id": "boamp:26-125632",
+   "source": "BOAMP",
+   "source_id": "26-125632",
+   "title": "Le contrat a pour objet le nettoyage des locaux de l'IMFPA La présente consultation constitue la reprise de la consultation n°S-PF-1903498, relative au même marché, interrompue à la suite d'une e",
+   "buyer": "IMFPA",
+   "published": "2026-12-31",
+   "deadline": "2027-01-25T17:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125632",
+   "procedure_id": "7a5ed451-4e32-4558-8a99-640a71c3ecb0",
+   "description": "Le titulaire devra assurer les prestations de nettoyage, d'entretien, d'hygiène et de maintien en état de propreté des locaux et espaces concernés par le marché, sur l'ensemble des sites de l'IMFPA. Les prestations devront permettre de maintenir les locaux dans un état constant de propreté, d'hygiène, de salubrité et de présentation compatible avec leur destination, leur fréquentation et leur utilisation. Le…",
+   "departments": [
+    "972"
+   ],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-124557"
+   ],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239"
+   ]
+  },
+  {
+   "id": "boamp:26-125650",
+   "source": "BOAMP",
+   "source_id": "26-125650",
+   "title": "Prestations de veille de nuit pour le pôle hébergement - Logement du CCAS de la ville d'Auxerre",
+   "buyer": "Centre communal d'action sociale",
+   "published": "2026-12-31",
+   "deadline": "2027-02-01T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125650",
+   "procedure_id": "dd0a393a-9c6c-4364-bd51-6fa30077866a",
+   "description": "",
+   "departments": [
+    "89"
+   ],
+   "regions": [
+    "Bourgogne-Franche-Comté"
+   ],
+   "cpv": [
+    "79713000",
+    "79710000"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": [
+    "138",
+    "331"
+   ]
+  },
+  {
+   "id": "boamp:26-125709",
+   "source": "BOAMP",
+   "source_id": "26-125709",
+   "title": "Prestations de nettoyage courant des locaux et de la vitrerie des bâtiments communaux",
+   "buyer": "COMMUNE DE SAINT-GREGOIRE",
+   "published": "2026-12-31",
+   "deadline": "2027-01-19T15:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125709",
+   "procedure_id": "65a6a35f-9cf2-4374-8e3b-9c7355764788",
+   "description": "Montant HT maximum des prestations à bon de commande : 494 400 Euro(s) H.T. Montant HT maximum pour la durée totale du contrat : 1 791 724,42 euro(s) Euro(s) H.T. L'accord-cadre est \"composite\". Il comprend une partie \"marché ordinaire\" et une partie \"accord-cadre à bons de commande\". Chaque lot fera l'objet d'une attribution séparée. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de…",
+   "departments": [
+    "35"
+   ],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "90910000",
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1791724.0,
+   "status": "rectificatif",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [
+    "boamp:26-122801"
+   ],
+   "summary": "",
+   "lots": [
+    "Equipements petite enfance",
+    "Equipements culturels et associatifs",
+    "Equipements enfance jeunesse",
+    "Equipements sportifs",
+    "Vitreries"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "363"
+   ]
+  },
+  {
+   "id": "boamp:26-125946",
+   "source": "BOAMP",
+   "source_id": "26-125946",
+   "title": "Entretien des espaces verts des Bords de Seine de Meulan-en-Yvelines, du square Raymond Bézart au terrain de boules, et tonte de la place Isidore Crespin.",
+   "buyer": "Commune de MEULAN-EN-YVELINES",
+   "published": "2026-12-31",
+   "deadline": "2027-01-26T16:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125946",
+   "procedure_id": null,
+   "description": "",
+   "departments": [
+    "78",
+    "95"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [],
+   "procedure": "Procédure Adaptée",
+   "family": "Marchés <90 k€ (MAPA)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": [
+    "116"
+   ]
+  },
+  {
+   "id": "ted:910971-2026",
+   "source": "TED",
+   "source_id": "910971-2026",
+   "title": "Prestations de veille de nuit pour le pôle hébergement - Logement du CCAS de la ville d'Auxerre",
+   "buyer": "Centre communal d'action sociale",
+   "published": "2026-12-31",
+   "deadline": "2027-02-01T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/910971-2026",
+   "procedure_id": "dd0a393a-9c6c-4364-bd51-6fa30077866a",
+   "description": "Prestations de veille de nuit pour le pôle hébergement - Logement du CCAS de la ville d'Auxerre",
+   "departments": [],
+   "regions": [
+    "Bourgogne-Franche-Comté"
+   ],
+   "cpv": [
+    "79713000",
+    "79710000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "securite"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:911010-2026",
+   "source": "TED",
+   "source_id": "911010-2026",
+   "title": "Prestations de nettoyage des locaux et vitreries de la Régie des Eaux de Montpellier Méditerranée Métropole",
+   "buyer": "Régie des eaux de Montpellier Méditerranée Métropole",
+   "published": "2026-12-31",
+   "deadline": "2027-02-01T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/911010-2026",
+   "procedure_id": "9f4985a5-de44-4002-8f7b-49a4b0f306a2",
+   "description": "Le présent marché a pour objet la réalisation de prestations de nettoyage et d'entretien des locaux et des surfaces vitrées de la Régie des Eaux de Montpellier Méditerranée Métropole.",
+   "departments": [],
+   "regions": [
+    "Occitanie"
+   ],
+   "cpv": [
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Prestations de nettoyage des locaux",
+    "​​​Prestations de nettoyage des surfaces vitrées ​"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:911224-2026",
+   "source": "TED",
+   "source_id": "911224-2026",
+   "title": "Prestations de nettoyage courant des locaux et de la vitrerie des bâtiments communaux",
+   "buyer": "COMMUNE DE SAINT-GREGOIRE",
+   "published": "2026-12-31",
+   "deadline": "2027-01-19T15:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/911224-2026",
+   "procedure_id": "65a6a35f-9cf2-4374-8e3b-9c7355764788",
+   "description": "Montant HT maximum des prestations à bon de commande : 494 400 Euro(s) H.T. Montant HT maximum pour la durée totale du contrat : 1 791 724,42 euro(s) Euro(s) H.T. L'accord-cadre est \"composite\". Il comprend une partie \"marché ordinaire\" et une partie \"accord-cadre à bons de commande\". Chaque lot fera l'objet d'une attribution séparée. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de…",
+   "departments": [],
+   "regions": [
+    "Bretagne"
+   ],
+   "cpv": [
+    "90910000",
+    "90911200",
+    "90911300"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 1791724.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Equipements petite enfance",
+    "Equipements culturels et associatifs",
+    "Equipements enfance jeunesse",
+    "Equipements sportifs",
+    "Vitreries"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:911680-2026",
+   "source": "TED",
+   "source_id": "911680-2026",
+   "title": "Elagage par DRONE aux abords des réseaux HTA/BT",
+   "buyer": "Enedis SA",
+   "published": "2026-12-31",
+   "deadline": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/911680-2026",
+   "procedure_id": "e880d8b5-cb0a-4d89-858b-b724d16ea82c",
+   "description": "Réalisation d'élagage par DRONE sélectif aux abords des réseaux HTA/BT sous tension.",
+   "departments": [
+    "92"
+   ],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "77211500",
+    "77341000",
+    "34711200"
+   ],
+   "procedure": "Procédure négociée avec mise en concurrence",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": 13000000.0,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "espaces-verts"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:911764-2026",
+   "source": "TED",
+   "source_id": "911764-2026",
+   "title": "Travaux d'aménagement du pôle portuaire",
+   "buyer": "Communauté de communes MACS",
+   "published": "2026-12-31",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/911764-2026",
+   "procedure_id": "da6ace1b-d64f-4abd-b583-36cfd4b108bc",
+   "description": "Travaux d'aménagement du pôle portuaire de la Communauté de communes MACS",
+   "departments": [],
+   "regions": [
+    "Nouvelle-Aquitaine"
+   ],
+   "cpv": [
+    "45200000",
+    "45421140",
+    "45400000",
+    "45421000",
+    "45311000",
+    "45421131",
+    "45430000",
+    "45442110",
+    "45112500",
+    "45112710",
+    "45223220",
+    "45261000",
+    "45111100",
+    "45261420",
+    "45244000",
+    "45330000",
+    "90910000"
+   ],
+   "procedure": "Autre procédure (une étape)",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Works",
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "VRD",
+    "Carenage",
+    "Démolition bâtiment",
+    "Gros œuvre",
+    "CHARPENTE BOIS COUVERTURE",
+    "ETANCHEITE",
+    "MENUISERIES EXTERIEURES",
+    "PLÂTRERIE",
+    "MENUISERIES INTERIEURES",
+    "REVETEMENT DE SOLS DURS FAIENCES ETANCHEITE",
+    "PEINTURE EXTERIEURE ET INTERIEURE",
+    "SERRURERIE"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:911912-2026",
+   "source": "TED",
+   "source_id": "911912-2026",
+   "title": "Prestations de nettoyage des vitres intérieures et extérieures de façades de certains bâtiments de la Ville",
+   "buyer": "Ville d'Issy-les-Moulineaux",
+   "published": "2026-12-31",
+   "deadline": "2027-02-01T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/911912-2026",
+   "procedure_id": "3a5d440e-6500-48bf-805b-ab6cc89393c9",
+   "description": "La présente consultation a pour objet les prestations de nettoyage des vitres intérieures et extérieures de façades de certains bâtiments de la Ville. Le présent marché est passé sous la forme d'une procédure d'appel d'offres ouvert, conformément aux dispositions des articles L.2124-2, R.2124-2, R.2161-2 à R.2161-5 du Code de la commande publique. Le marché n'est pas décomposé en tranches. Il n'est pas alloti au…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911300"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:912711-2026",
+   "source": "TED",
+   "source_id": "912711-2026",
+   "title": "Le contrat a pour objet le nettoyage des locaux de l'IMFPA.? La présente consultation constitue la relance de la consultation n° S-PF-1903498, portant sur le même objet, qui a été interrompue à la suite d'une erreur de manipulation sur le profil acheteur.? Elle est publiée sous un nouveau numéro de consultation",
+   "buyer": "IMFPA",
+   "published": "2026-12-31",
+   "deadline": "2027-01-25T17:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/912711-2026",
+   "procedure_id": "7a5ed451-4e32-4558-8a99-640a71c3ecb0",
+   "description": "Le titulaire devra assurer les prestations de nettoyage, d'entretien, d'hygiène et de maintien en état de propreté des locaux et espaces concernés par le marché, sur l'ensemble des sites de l'IMFPA. Les prestations devront permettre de maintenir les locaux dans un état constant de propreté, d'hygiène, de salubrité et de présentation compatible avec leur destination, leur fréquentation et leur utilisation. Le…",
+   "departments": [],
+   "regions": [
+    "Outre-mer"
+   ],
+   "cpv": [
+    "90910000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
+  },
+  {
+   "id": "ted:912977-2026",
+   "source": "TED",
+   "source_id": "912977-2026",
+   "title": "Prestations de nettoyage de bâtiments gérés par Paris Musées :",
+   "buyer": "Paris Musées",
+   "published": "2026-12-31",
+   "deadline": "2027-01-29T12:00",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/912977-2026",
+   "procedure_id": "537b7d35-81a1-41f7-af49-d9fd1543ce3c",
+   "description": "Prestations de nettoyage de bâtiments gérés par Paris Musées : Lot n° 1 : Nettoyage des locaux du musée Carnavalet - Histoire de Paris et de la Crypte archéologique de l'île de la Cité. Lot n° 2 : Nettoyage des locaux du musée d'Art Moderne de la Ville de Paris (MAM), du musée Cognacq-Jay, du Palais Galliera, de la maison de Victor Hugo (MVH), de la maison de Balzac Lot n° 3 : Nettoyage des locaux du Petit Palais…",
+   "departments": [],
+   "regions": [
+    "Île-de-France"
+   ],
+   "cpv": [
+    "90911200",
+    "90910000"
+   ],
+   "procedure": "Procédure ouverte",
+   "family": "Marchés européens (TED)",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "Lot 1 Nettoyage des locaux du musée Carnavalet – Histoire de Paris et de la Crypte archéologique de l’île de la Cité.",
+    "Lot 2 Nettoyage des locaux du musée d’Art Moderne de la Ville de Paris (MAM), du musée Cognacq-Jay, du Palais Galliera, de la maison de Victor Hugo (MVH), de…",
+    "Lot 3 Nettoyage des locaux du Petit Palais, du musée Cernuschi et du musée de la Vie romantique"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": []
   }
  ]
 }
