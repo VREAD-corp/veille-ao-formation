@@ -170567,6 +170567,54 @@
    ]
   },
   {
+   "id": "boamp:26-126019",
+   "source": "BOAMP",
+   "source_id": "26-126019",
+   "title": "Marche D'Insertion Sociale Et Professionnelle Pour Des Prestations De Nettoyage Des Locaux Municipaux Et Des Vitres",
+   "buyer": "Mairie de Metz",
+   "published": "2026-12-31",
+   "deadline": "2027-02-01T12:00",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-126019",
+   "procedure_id": null,
+   "description": "Le marché d'insertion sociale et professionnelle a pour objet des prestations de nettoyage des locaux et/ou des vitres des bâtiments municipaux suivants situés à Metz Borny : - Centre social et culturel Marie Judlin, - Centre social et culturel Petit Bois. Marché de services passé en Procédure adaptée ouverte (Article R2123-1 3° - Services sociaux et autres services spécifiques du Code de la commande publique) Le…",
+   "departments": [
+    "57"
+   ],
+   "regions": [
+    "Grand Est"
+   ],
+   "cpv": [
+    "90911200"
+   ],
+   "procedure": "Procédure Ouverte",
+   "family": "Marchés entre 90 k€ et seuils européens",
+   "contract_types": [
+    "Services"
+   ],
+   "estimated_value": null,
+   "status": "initial",
+   "match": [
+    "cpv",
+    "descripteur",
+    "mot-cle"
+   ],
+   "alt_urls": {},
+   "supersedes": [],
+   "summary": "",
+   "lots": [
+    "1 : Lot n°1 : Centre social et culturel Marie Judlin à Borny. Lot n°1 : Centre social et culturel Marie Judlin à Borny",
+    "2 : Lot n°2 : Centre social et culturel Petit Bois à Borny. Lot n°2 : Centre social et culturel Petit Bois à Borny"
+   ],
+   "updated": "",
+   "niches": [
+    "nettoyage"
+   ],
+   "descriptors": [
+    "239",
+    "274"
+   ]
+  },
+  {
    "id": "ted:910971-2026",
    "source": "TED",
    "source_id": "910971-2026",
