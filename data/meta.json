@@ -1,11 +1,11 @@
 {
  "last_success": {
-  "BOAMP": "2027-01-01 14:57 (heure de Paris)",
-  "TED": "2027-01-01 14:57 (heure de Paris)"
+  "BOAMP": "2027-01-01 23:52 (heure de Paris)",
+  "TED": "2027-01-01 23:52 (heure de Paris)"
  },
  "last_run_ok": {
   "BOAMP": true,
   "TED": true
  },
- "updated_at": "2027-01-01T13:57:19+00:00"
+ "updated_at": "2027-01-01T22:52:42+00:00"
 }
